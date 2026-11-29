@@ -37,7 +37,7 @@ Iris traded the cards back. Pip bought a magazine. Ruth bought a tea next door a
 "story": """
 A customer returned a paperback with the corner of page one hundred torn off. Iris did not mind gently used books, but she wanted to know whether it had happened in the shop before the sale or afterward.
 
-The buyer was Edna Voss, who swore the corner had been whole when she left the shop the day before. She had noticed the tear that morning at choir practice when she opened to her bookmark.
+The buyer was Edna Voss, who was sure she had not torn it herself, though she had not looked at that page before she left the shop the day before. She had noticed the tear that morning at choir practice when she opened to her bookmark.
 
 Theo remembered three people handling that very paperback the previous afternoon, when it was still a shelf copy.
 
@@ -117,25 +117,23 @@ Harper said she had meant to bring the book by in person and had dropped it in t
 "title": 'The Umbrella Stand Switch',
 "kind": 'story',
 "story": """
-The umbrella stand by the door of Willow Quill Books held three umbrellas on a wet afternoon: Iris's own navy one, Nora's yellow one on loan again, and a stranger's black one with a carved duck-head handle.
+On a wet afternoon the umbrella stand by the door of Willow Quill Books was crowded. Iris's own navy umbrella was there, and Nora's yellow one, on loan again. Mabel Finch had come in at three and pushed her plain black umbrella in beside them. A few minutes later an elderly gentleman added his own black umbrella, which had a carved duck-head handle, and wandered off to the gardening shelf.
 
-At five o'clock a woman in a green coat hurried in, grabbed the duck-head umbrella, and hurried out. Two minutes later an elderly man came in looking damp and confused.
+At four the rain eased for a moment. Mabel, chatting to Theo about knitting, reached into the stand without looking down, took a black umbrella, and hurried out to catch the gap in the weather.
 
-"Someone has taken my duck-head umbrella," he said. "I left it while I browsed gardening."
+At five o'clock the elderly gentleman went to the stand and frowned. "Someone has taken my duck-head umbrella," he said. "I left it here while I browsed gardening."
 
-Iris looked at the stand. Navy, yellow, and a plain black umbrella with a plastic handle remained. The plain black one had a luggage tag that said Property of Mabel Finch.
-
-Mabel arrived moments later, dry under a different umbrella. "I took the wrong one when I left an hour ago," she said. "Mine is the plain black with the tag. I brought this duck-head back as soon as I noticed."
-
-The elderly man took his duck-head with relief. The woman in the green coat was gone. Theo ran to the corner and saw her under a plain black umbrella, already turning back toward the shop with a sheepish look. She had grabbed Mabel's tagged umbrella after Mabel had taken the duck-head, and now everyone could sort it out.
+Iris looked at the stand. Navy, yellow, and a plain black umbrella with a plastic handle remained. The plain black one had a luggage tag that said Property of Mabel Finch. Theo said nobody else had taken an umbrella from the stand all afternoon.
 """,
-"ask": 'Whose umbrella ended up with whom, and how was it resolved?',
+"ask": 'Where is the duck-head umbrella, and how did it go missing?',
 "solution": """
-Mabel accidentally took the elderly man's duck-head umbrella, leaving her own tagged plain black one. The woman in the green coat then took Mabel's tagged umbrella, thinking it was hers or simply grabbing the remaining black one. Mabel returned the duck-head when she noticed. The green-coated woman returned Mabel's tagged umbrella. Iris's navy and Nora's yellow never moved.
+Mabel Finch has it. She took it by mistake.
 
-Iris put a small sign on the stand: Please check the handle. The elderly man bought a gardening book. Mabel bought nothing but a dry pair of socks from her bag for the man, who refused them with a laugh. The duck-head umbrella became a shop legend, and Iris refused three offers to buy a fake one for the window.
+Both umbrellas were black. When Mabel reached into the stand at four without looking down, she took the elderly gentleman's duck-head umbrella instead of her own. Her plain black umbrella, with the tag that says Property of Mabel Finch, is still in the stand, and nobody else took an umbrella all afternoon. Iris's navy one and Nora's yellow one never moved.
+
+Mabel arrived moments later, dry under the duck-head umbrella and pink with embarrassment. "I knew the handle felt odd," she said. The two black umbrellas went back to their owners, and Iris put a small sign on the stand: Please check the handle. The elderly gentleman bought a gardening book, and the duck-head umbrella became a small shop legend.
 """,
-"keys": ['Property of Mabel Finch', 'brought this duck-head back', 'plain black umbrella with a plastic handle'],
+"keys": ['Property of Mabel Finch', 'reached into the stand without looking down', 'plain black umbrella with a plastic handle', 'nobody else had taken an umbrella'],
 },
 {
 "title": 'The Cookbook Stain',
@@ -201,7 +199,7 @@ Three people had keys to the back room where the reserve shelf stood: Iris, Theo
 
 Ruth arrived early on Tuesday, saw the empty shelf, and looked stricken. "I moved the Quiet Orchard stack to the school crate by the back door yesterday evening after Theo left," she said. "The crate goes to the school first thing with Benji. I thought Owen knew, because last term we did it the same way. I should have written on the clipboard."
 
-Iris checked the school crate bay. It was empty. Benji Crowe had already collected it on his morning mail run, which also carried school parcels, and his log at the counter showed School crate — Quiet Orchard x twenty, initialled.
+Iris checked the school crate bay. It was empty. Benji Crowe had already collected it on his morning mail run, which also carried school parcels, and his log at the counter showed School crate, The Quiet Orchard, twenty copies, initialled.
 
 Owen arrived a little later, heard the story, and laughed with his hands on his hips. "The school rang me an hour ago. The books are on my desk. I came here out of habit, and because I wanted a coffee next door. Mystery solved before I even asked."
 """,
@@ -229,7 +227,7 @@ Harper said, "I did not take it. Clara took it."
 
 Edna said, "I did not take it. Harper did not take it."
 
-Here are the facts again. Exactly one person took the notebook for a short time. Each of the four statements-pairs contains exactly one truth and exactly one fib. Who took the notebook?
+Here are the facts again. Exactly one person took the notebook for a short time. Each person's pair of claims contains exactly one truth and exactly one fib. Who took the notebook?
 """,
 "ask": "Who took the guest poet's notebook for those twenty minutes?",
 "solution": """
@@ -257,11 +255,11 @@ Sam Quinn had signed for a delivery of seed catalogues meant for the gardening w
 
 Linnea Shaw had wrapped a gift bouquet for a customer at Iris's request, standing at the counter with ribbon and scissors, and had purple ribbon dye on her fingers from a wedding order at the florist shop that morning.
 
-Iris looked at the fingerprint. It was purple and slightly glittery, the same glitter Linnea mixed into her ribbon dye for wedding orders. Linnea's left thumb still sparkled when she waved. And the stamp pad's lid had a matching glittery purple thumbprint on the underside, as if someone had pressed it shut with a dyed hand after opening it to look at the novelty of a bookshop stamp.
+Iris looked at the fingerprint. It was purple and slightly glittery, the same glitter Linnea mixed into her ribbon dye for wedding orders. Linnea's left thumb still sparkled when she waved. And the stamp pad's lid had a matching glittery purple thumbprint on its edge, right where someone would push to flip it open.
 """,
 "ask": 'Who opened the stamp pad after Theo closed it?',
 "solution": """
-Linnea Shaw opened it out of curiosity while wrapping the bouquet at the counter, then pressed the lid shut with her glittery purple thumb. She had only wanted to see the date backwards on the rubber.
+Linnea Shaw opened it out of curiosity while wrapping the bouquet at the counter, leaving her glittery purple thumbprint on the lid's edge, and then forgot to close it again. She had only wanted to see the date backwards on the rubber.
 
 Greta left no purple. Sam left soil, not purple glitter. The glitter dye and the lid print match Linnea.
 
@@ -355,7 +353,7 @@ Pip Marlowe had sat there with paints from Jules's class and a jar of water, wor
 
 Clara Moss had sat there reading and left a yellow sticky with a poem draft.
 
-Iris looked at the painted willow. The green was the same shade Jules mixed for Pip's class that week, and the brushwork matched the tiny canvas drying on Jules's studio windowsill next door, which Pip had shown Iris that morning. On the back of the handmade bookmark, in very small letters, was To Iris and Theo — Pip.
+Iris looked at the painted willow. The green was the same shade Jules mixed for Pip's class that week, and the brushwork matched the tiny canvas drying on the windowsill of Jules's studio down the lane, which Pip had shown Iris that morning. On the back of the handmade bookmark, in very small letters, was To Iris and Theo — Pip.
 """,
 "ask": 'Who left the handmade willow bookmark?',
 "solution": """

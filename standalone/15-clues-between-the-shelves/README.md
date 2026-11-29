@@ -8,12 +8,12 @@
 |---|---|
 | Format | **Kindle ebook** (EPUB 3, reflowable, text only) + DOCX for Kindle Create · **audio-first** |
 | Cases | **28** cozy bookshop mini-mysteries (24 observation/clue + 4 text-logic) |
-| Length | **11,768 words** (about 78 minutes of audio at 150 words a minute) |
+| Length | **11,836 words** (about 79 minutes of audio at 150 words a minute) |
 | Audience | Adults who like gentle solve-it-yourself mysteries (listening or reading) |
 | Author | **Blake La Pierre** |
 | Series | none (standalone 15, not Frostwood; not a Tidewhistle sequel) |
 | Price | **$3.99** USD (70% royalty option) |
-| Delivery fee (est.) | **$0.04** (EPUB 276,892 bytes × $0.15/MB) |
+| Delivery fee (est.) | **$0.04** (EPUB 276,886 bytes × $0.15/MB) |
 | Royalty (est.) | 0.70 x 3.99 - 0.04 = 2.75 = **$2.75** per sale on Amazon.com |
 | KDP Select | **OFF recommended** so Google Play can auto-narrate later |
 
@@ -154,6 +154,8 @@ In the online Previewer (and on your phone after publishing):
 All people and places are imaginary.
 
 ## 7. Audio (Sunday routine)
+
+Full narration plan, platform rules (re-checked 2026-11-29) and a 3.5-minute sample of Case One: [audio/README.md](audio/README.md).
 
 - **Virtual Voice** (Audible, Amazon-only): once the ebook is live, look on your KDP Bookshelf for **"Add Audible audiobook with virtual voice"** (invite-only).
 - **Google Play auto-narration**: only if the ebook is **not** in KDP Select. Keep Select **OFF**.

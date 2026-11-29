@@ -54,13 +54,13 @@ Open the door. The sign says Open, the kettle is on, and Iris has kept a case fo
 ## Pricing
 - List price: **$3.99**
 - Royalty plan: **70%**
-- Delivery fee estimate: **$0.04** (EPUB 276,892 bytes × $0.15/MB; KDP measures its own converted file, so the real fee may differ by a cent or two)
+- Delivery fee estimate: **$0.04** (EPUB 276,886 bytes × $0.15/MB; KDP measures its own converted file, so the real fee may differ by a cent or two)
 - Estimated royalty: **$2.75** = 0.70 x 3.99 - 0.04 = 2.75 per sale on Amazon.com
 - KDP Select: **OFF recommended** for later Google Play audio
 
 ## Content
 - **28** cozy bookshop mini-mysteries, each ending *Can you solve it?*, then *Think about it...*, then the solution
-- **11,768 words** total
+- **11,836 words** total
 - 24 observation/clue stories + 4 text-logic (Reading Circle Seats; The Moved Map; The Queue at Closing; Poetry Night Fib)
 - Setting: Willow Quill Books on Maple Lane (Iris Quill, Theo Vale, Quill the cat, and the regulars)
 - Non-violent: missing books, mis-shelved clues, borrowed items, mixed-up orders, small fibs, lost bookmarks, swapped tote bags. Nobody is hurt.

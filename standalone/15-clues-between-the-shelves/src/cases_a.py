@@ -67,7 +67,7 @@ Saturday mornings at Willow Quill Books were busy. Iris kept a basket by the doo
 
 "This is not my tote," she said. "Mine is canvas with a blue stripe. This one is canvas with a green stripe."
 
-Theo checked the basket. Two totes remained, both canvas, one blue-striped and one green-striped, sitting side by side where someone had set them down together.
+Theo looked at the tote in her hand and then at the basket. Only two totes had been left there that morning, both canvas, one blue-striped and one green-striped, set down side by side.
 
 Ruth's blue-striped tote held a knitting magazine, a packet of peppermints, and a library card with her name. The green-striped tote held a seed catalogue, a pair of muddy gardening gloves, and a shopping list that began with rose feed and ended with a reminder to return a book about espaliered apples.
 
@@ -77,7 +77,7 @@ Iris looked at both bags again. The blue-striped tote's handles were clean. The 
 """,
 "ask": 'Whose tote is whose, and did anybody swap them on purpose?',
 "solution": """
-The blue-striped tote is Ruth's and the green-striped tote is Sam's. Nobody swapped them on purpose. They simply set them down side by side and each picked up the wrong one later.
+The blue-striped tote is Ruth's and the green-striped tote is Sam's. Nobody swapped them on purpose. The two canvas totes looked almost alike and sat side by side in the basket, so Ruth simply reached for the wrong stripe.
 
 Ruth's library card and cafe peppermint-tea receipt sit in the blue-striped tote, and her shoes are clean, matching the clean handles. Sam's seed catalogue, muddy gloves, rose-feed list and muddy boots match the green-striped tote with soil on the handles.
 
@@ -89,29 +89,29 @@ Iris handed each person the right bag. Sam laughed and bought the espalier book.
 "title": 'The Missing First Edition',
 "kind": 'story',
 "story": """
-Iris kept a locked glass case near the counter for special books. Inside it sat a first edition of River Light, signed by the author on the title page. On Monday morning the case was locked, the key was on Iris's ring, and River Light was gone.
+Iris kept a locked glass case near the counter for special books. Inside it sat a first edition of River Light, signed by the author on the title page. On Monday morning the case was still locked and the key was on Iris's ring. But when Iris opened the case to dust it, the River Light inside had no signature at all. It was an ordinary later printing.
 
-Theo had opened the shop. He swore he had not touched the case. The lock showed no scratch. The key had never left Iris's ring overnight, and Iris had locked up herself on Sunday evening with the book still inside.
+Theo had opened the shop. He said he had not opened the case that morning. The lock showed no scratch. The key had never left Iris's ring overnight, and Iris had locked up herself on Sunday evening without looking closely at the book inside.
 
 Three people had been near the case on Sunday afternoon.
 
 Greta Holm from the bakery had leaned on the case while she waited for a gift wrap, and she had left fingerprints of icing sugar on the glass. The sugar prints were still there on Monday, undisturbed.
 
-Marcus Lee, the architect, had asked to see the first edition. Iris had unlocked the case, handed him the book, watched him read the signature, and locked it back herself. Marcus paid for a different book and left.
+Marcus Lee, the architect, had asked to see the first edition. Iris had unlocked the case and handed him the book, and then the phone rang in the back room. When Marcus had finished admiring the signature, Theo took the book back from him, set it down on the counter for a moment, and then slipped it into the case for Iris to lock when she returned. Marcus paid for a different book and left.
 
-Harper Blythe, the travel writer, had browsed nearby and asked Theo whether signed copies ever went on silent auction for the village fair. Theo said Iris handled all of that.
+Harper Blythe, the travel writer, had bought an ordinary later printing of River Light that same afternoon as a gift for her sister. Theo had been wrapping it in brown paper on the counter when Marcus finished. Harper had a bus to catch, so Theo put her parcel on the holds shelf for her to collect on Monday.
 
-Iris looked at the case again. The velvet pad where River Light had rested still held the book's rectangular dent. Beside that dent was a second, fainter dent, the same size, as if another book of the same footprint had sat there recently. On the holds shelf, wrapped in brown paper with Harper's name on it, Iris found a book of the same thickness. She unwrapped a corner. It was a later printing of River Light, unsigned. And in the glass case, pushed to the very back under the velvet fold, she found a yellow sticky that said Hold for Harper — silent auction pledge, in Theo's handwriting.
+Iris looked at the unsigned copy in the case. Tucked inside its front cover was a yellow sticky in Theo's handwriting that said Harper — gift wrap. On the holds shelf sat a brown-paper parcel with Harper's name on it, exactly the same size as River Light.
 """,
 "ask": 'Where is the signed first edition, and what happened?',
 "solution": """
-The signed first edition is in Harper Blythe's brown-paper hold on the holds shelf. Theo had wrapped it for the village fair silent auction and set Harper's unsigned later printing in the case as a temporary stand-in, meaning to tell Iris on Monday, then forgotten.
+The signed first edition is wrapped up in Harper Blythe's brown-paper parcel on the holds shelf, and Harper's ordinary copy is in the glass case.
 
-Greta only left icing sugar on the glass and never opened the case. Marcus was handed the book by Iris and watched while she locked it away. The second dent and Theo's sticky under the velvet show the planned swap for the auction pledge.
+For a moment on Sunday afternoon, two copies of River Light sat on the counter together: the signed one Marcus had just handed back, and Harper's later printing waiting to be wrapped. From the outside they looked exactly alike. Theo picked up the wrong one, wrapped the signed first edition for Harper, and slipped her later printing into the case, with his gift-wrap sticky still tucked inside it. Iris locked the case that evening without opening the book. Greta only left icing sugar on the glass, and Marcus handed the book back and left.
 
-Iris unlocked the hold, confirmed the signature, laughed with relief, and wrote a proper auction card. Harper got credit for the pledge. The later printing went back to the shelves. Theo got a reminder note on the till: tell Iris before you rearrange the glass case. The silent auction raised a happy sum for the village fair, and Harper wrote a travel essay about bookshop pledges.
+Iris unwrapped the parcel, found the author's signature on the title page, and laughed with relief. She swapped the two copies back, rewrapped Harper's gift, and set the first edition safely in the case. Theo got a reminder note on the till: Open the cover before you wrap. Harper collected her parcel on Monday afternoon and never knew how close her sister had come to a very special present.
 """,
-"keys": ['second, fainter dent', 'Hold for Harper', 'later printing of River Light, unsigned'],
+"keys": ['the River Light inside had no signature', 'Harper — gift wrap', 'exactly the same size as River Light', 'wrapping it in brown paper on the counter'],
 },
 {
 "title": 'The Wrong Order Slip',
@@ -221,7 +221,7 @@ Dot Bramble wrote it.
 
 Sam wrote nothing. Theo wrote Edna's hold himself in pencil on a pink slip. The cream note is blue fountain-pen ink on Dot's own embossed sample cards, which matches Dot writing at the counter while Iris was busy.
 
-Iris rang Dot, who laughed and said she had meant to sign it and been distracted by the gift wrap. The memoir went on hold under Dot's name, to be paid on Friday as promised. Dot paid on Friday as promised and bought a second garden memoir for the antique-shop window.
+Iris rang Dot, who laughed and said she had meant to sign it and been distracted by the gift wrap. The memoir went on hold under Dot's name. Dot paid on Friday as promised and bought a second garden memoir for the antique-shop window.
 """,
 "keys": ['fountain pen with blue ink', 'embossed antique-shop mark', 'cream paper matched the small stack'],
 },
@@ -265,7 +265,7 @@ Two parcels sat on the shelf labelled Pearl and Owen. Iris opened a corner of th
 
 Nora said she had come in early that morning to return Iris's umbrella and had tidied the holds shelf because the parcels were leaning. She had set them upright. She swore she had not opened them.
 
-Iris looked at the marker labels. Theo always wrote with the shop's black marker. The Pearl label was black. The Owen label was black too. But under the Owen label, a corner of an older label peeked out, and when Iris peeled it back she found Theo's original Owen written underneath, and under the Pearl label she found Theo's original Pearl. Both current top labels were in a slightly different hand, with a rounder O.
+Iris looked at the marker labels. Theo always wrote with the shop's black marker. The Pearl label was black. The Owen label was black too. But under the Owen label, a corner of an older label peeked out, and when Iris peeled it back she found Theo's original label underneath, and it said Pearl. Under the Pearl label she found Theo's original label too, and it said Owen. Both current top labels were in a slightly different hand, with a rounder O.
 
 Nora's cafe chalk menu used that same rounder O every morning.
 """,
@@ -293,7 +293,7 @@ Jules Wren had come on Saturday afternoon to photograph spine colours for a coll
 
 Harper Blythe had come late Saturday and asked Theo, who was alone closing, whether she could look at the oversized travel atlases. Theo had been counting the till and told her the ladder was free if she was careful.
 
-Iris looked at the dusty handprints. They were small, with a smudge of blue paint on the right print's index finger. Jules had been teaching an art class that morning and still had a fleck of blue paint on her right index finger. Harper's hands were clean. And the cathedral-windows book, when Iris opened it, had a receipt from Jules's usual art-supply shop tucked in as a page marker, dated Saturday afternoon.
+Iris looked at the dusty handprints. They were small, with a smudge of blue paint on the right print's index finger. Theo remembered that Jules had come straight from teaching her Saturday morning art class, with a fleck of blue paint on her right index finger. Harper's hands were clean. And the cathedral-windows book, when Iris opened it, had a receipt from Jules's usual art-supply shop tucked in as a page marker, dated Saturday afternoon.
 """,
 "ask": 'Who left the ladder and the oversized book out of place?',
 "solution": """
@@ -373,7 +373,7 @@ Owen Hart had borrowed them to check a footnote in a history hardback, then walk
 
 Clara Moss had sat in the window seat writing, then asked if she could borrow the spare glasses for a moment to check a line break. Theo had looked at the case and found it empty, so Clara had managed without, squinting cheerfully.
 
-Iris checked the poetry shelf. No glasses. She checked the case. Empty. She looked at Owen's shirt pocket, where a blue earpiece was peeking out above a fountain pen. Owen patted his pocket, pulled out the spare reading glasses, and groaned so loudly that Quill the cat flicked an ear from the mystery shelf.
+Iris checked the poetry shelf. No glasses. She checked the case. Empty. She looked at Owen's shirt pocket, where the blue arm of a pair of glasses was peeking out above a fountain pen. Owen patted his pocket, pulled out the spare reading glasses, and groaned so loudly that Quill the cat flicked an ear from the mystery shelf.
 """,
 "ask": 'Who has the spare reading glasses?',
 "solution": """
@@ -383,6 +383,6 @@ Mabel left them on the poetry shelf, but they were not there by three, and Owen 
 
 Owen returned them with an apology and a promise to pat his pockets before leaving. Iris stuck a bright tag on the blue case that said Please put me back, and Mabel bought the knitting book without needing the spare pair a second time. Clara said her squinting poem was better for the struggle.
 """,
-"keys": ['blue earpiece was peeking out', 'walked to the till wearing them', 'found it empty'],
+"keys": ['blue arm of a pair of glasses', 'walked to the till wearing them', 'found it empty'],
 },
 ]
