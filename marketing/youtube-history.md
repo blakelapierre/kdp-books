@@ -1246,3 +1246,13 @@ Channel Shorts list: **2963** views (+3 vs 2960) on 98 posts. Wide videos: **802
 
 ### TikTok (@shortmysterycases)
 Public total **5058** views (**+3** vs 5055) on 79 posts. Newest: Tidewhistle book promo 0 (still), Stories We Keep Short 91 (0), C30 answer 79 / P1 106 (75%), C28 114/165 (69%), C27 98/207 (47%). No new posts since Nov 19. Review / Only me not checked.
+
+## 2026-11-30, ~6:30 PM PT (public counts only)
+
+Studio/TikTok Studio not opened (usage-saving, public yt-dlp pulls in `/workspace/tidewhistle-stats/2026-11-30/`); compared with the Nov 26 check.
+
+### YouTube
+Channel Shorts list: **2965** views (+2 vs 2963) on 98 posts. Wide videos: **8028** (+1) on 134. Book-promo unchanged: Tidewhistle promo Short 38, Stories We Keep Short 40, Porch Swing Crosswords 2, Advent Door 1 P2 279. Subscribers, traffic, retention, comments: not available without Studio.
+
+### TikTok (@shortmysterycases)
+Public total **5064** views (**+6** vs 5058) on 79 posts. Tidewhistle book promo still 0, Stories We Keep 91, C30 answer 79 / P1 106 (75%). No new posts since Nov 19. Review / Only me not checked.
