@@ -100,6 +100,7 @@ Current books:
 | 11 | *Chimneys of Frostwood*: 100 Skyscrapers Logic Puzzles (Easy to Expert) | Skyscrapers / Towers (hardcover) | Draft, print-ready hardcover. Not yet published or submitted to KDP | 88 | $17.99 | $3.99 | [11-chimneys-of-frostwood/README.md](series/frostwood/11-chimneys-of-frostwood/README.md) |
 | 13 | *The Fibbers of Frostwood*: 120 Truth-Teller and Fibber Logic Puzzles (Kindle) | Truth-tellers and fibbers / knights and knaves (no grids) | Draft, ebook-ready. Not yet published or submitted to KDP | — (ebook) | $3.99 | $2.65† | [13-the-fibbers-of-frostwood/README.md](series/frostwood/13-the-fibbers-of-frostwood/README.md) |
 | 14 | *The Icicles of Frostwood*: 160 Futoshiki Logic Puzzles (Easy to Expert) | Futoshiki / More or Less (paperback) | Draft, print-ready paperback. Not yet published or submitted to KDP | 160 | $9.99 | $3.07 | [14-icicles-of-frostwood/README.md](series/frostwood/14-icicles-of-frostwood/README.md) |
+| 17 | *Frosted Windows of Frostwood*: 160 Hitori Logic Puzzles (Easy to Expert) | Hitori (paperback) | Draft, print-ready paperback. Not yet published or submitted to KDP | 160 | $9.99 | $3.07 | [17-frosted-windows-of-frostwood/README.md](series/frostwood/17-frosted-windows-of-frostwood/README.md) |
 
 ### Standalone ([standalone/](standalone/))
 
@@ -243,6 +244,17 @@ python3 verify.py     # independent SAT + backtracking (fut_bt.py) uniqueness ch
 python3 illustrations.py   # draw the ink illustrations -> ../illustrations/*.png (deterministic)
 python3 build.py      # -> ../frostwood-14-icicles-of-frostwood-interior.pdf and ../build-info.json (worked-example text is in build.py)
 python3 cover.py      # -> ../frostwood-14-icicles-of-frostwood-cover.pdf, ../cover-info.json and ../tmp/ guides PDF
+python3 check_margins.py   # no ink outside the text area / near the trim
+python3 docs.py       # -> ../README.md and ../listing.md
+cd ../../../..
+
+# Book 17: Frosted Windows of Frostwood (paperback)
+cd series/frostwood/17-frosted-windows-of-frostwood/src
+PYTHONHASHSEED=0 python3 master.py   # generate, harden and grade the 160 Hitori puzzles -> ../data.json (~3 min on 6 workers; hitori.py is the logic grader + SAT check, gen.py sets the bands)
+PYTHONHASHSEED=0 python3 verify.py   # independent SAT + backtracking (hit_bt.py) uniqueness check under the full rules + band fit -> ../verification.md
+python3 illustrations.py   # draw the ink illustrations -> ../illustrations/*.png (deterministic)
+python3 build.py      # -> ../frostwood-17-frosted-windows-of-frostwood-interior.pdf and ../build-info.json (worked-example text is in build.py)
+python3 cover.py      # -> ../frostwood-17-frosted-windows-of-frostwood-cover.pdf, ../cover-info.json and ../tmp/ guides PDF
 python3 check_margins.py   # no ink outside the text area / near the trim
 python3 docs.py       # -> ../README.md and ../listing.md
 cd ../../../..
