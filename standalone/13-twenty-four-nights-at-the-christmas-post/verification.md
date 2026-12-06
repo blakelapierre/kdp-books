@@ -4,7 +4,7 @@
 - Night Seventeen (Secret Santa) checked by trying every possible draw: exactly one fits the clues
 - Night Nineteen (wreath) checked: the twelfth house counting down from number twenty-one is number ten
 - Nights (mysteries): 24 (each with its clue phrases present in the story before the question, then Can you solve it, Think about it, solution)
-- Word count (whole book): 12,562
+- Word count (whole book): 12,564
 - Words per night: 375 to 642
 - Digits in body text: none
 - Violent or crime vocabulary (murder, kill, dead, blood, weapon, steal, thief, crime and similar): none

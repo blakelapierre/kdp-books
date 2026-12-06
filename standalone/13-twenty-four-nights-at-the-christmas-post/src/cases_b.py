@@ -161,9 +161,9 @@ And of course, Wren knew whose name she had drawn herself, but she was keeping t
 """,
 "ask": "Who drew whose name in the Secret Santa?",
 "solution": """
-Grandma Nell drew Uncle Rafe. Uncle Rafe drew Walt. Grandpa Walt drew Wren. And Wren drew Grandma Nell.
+Grandma Nell drew Uncle Rafe. Uncle Rafe drew Grandpa Walt. Grandpa Walt drew Wren. And Wren drew Grandma Nell.
 
-Here is how it works out. Uncle Rafe's slip began with a W, so it said either Walt or Wren, and he said it definitely wasn't Wren. So Uncle Rafe drew Walt.
+Here is how it works out. Uncle Rafe's slip began with a W, so it said either Walt or Wren, and he said it definitely wasn't Wren. So Uncle Rafe drew Grandpa Walt.
 
 Grandma Nell drew Uncle Rafe. Now look at Grandpa Walt. He can't draw himself, he didn't draw Grandma Nell, and Uncle Rafe was already drawn by Grandma Nell. So Grandpa Walt must have drawn Wren.
 
@@ -211,7 +211,7 @@ The snowflake in Door Eighteen had the letter I. Tonight's snowflake letter is I
 "title": "The Wreath on the Wrong Door",
 "letter": "N",
 "story": """
-On the nineteenth day, Mrs. Okafor sent her new nephew, Sam, out to deliver a wreath. Sam had arrived in Bellwick the evening before and didn't know the village at all.
+On the nineteenth day, Mrs. Okafor sent her nephew, Sam, out to deliver a wreath. Sam had arrived in Bellwick the evening before and didn't know the village at all.
 
 "Take it to the Fosters," she told him. "On Ivy Row. It's number twelve. Half the numbers have fallen off the doors, so just count the houses. Start at the post office end and count twelve. You can't miss it."
 
@@ -364,7 +364,7 @@ The snowflake in Door Twenty-Three had the letter S. Tonight's snowflake letter 
 "keys": ["a torch for going on night walks", "very heavy for its size", "rattled with a quick clattering sound", "there was a small click", "the wrapping paper glowed a little"],
 },
 {
-"title": "Christmas Eve: The Snowflake Writer",
+"title": "Christmas Eve and the Snowflake Writer",
 "letter": "S",
 "story": """
 On Christmas Eve, the post office closed at noon, and the whole village came to the green to sing carols around the tree with the golden star. Before they went, Wren laid out all of her clues on the kitchen table.

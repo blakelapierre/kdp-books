@@ -10,12 +10,12 @@
 |---|---|
 | Format | **Kindle ebook** (EPUB 3, reflowable, text only) + DOCX for Kindle Create · **audio-first** |
 | Nights | **24** Christmas mini-mysteries, one per chapter (December 1 to Christmas Eve) |
-| Length | **12,562 words** (about 84 minutes of audio at 150 words a minute) |
+| Length | **12,564 words** (about 84 minutes of audio at 150 words a minute) |
 | Audience | Kids about 7 to 12 and their families (bedtime, advent countdown) |
 | Author | **Blake La Pierre** |
 | Series | none (standalone 13, not Frostwood) |
 | Price | **$3.99** USD (70% royalty option) |
-| Delivery fee (est.) | **$0.05** (EPUB 319,016 bytes × $0.15/MB) |
+| Delivery fee (est.) | **$0.05** (EPUB 319,018 bytes × $0.15/MB) |
 | Royalty (est.) | 0.70 x 3.99 - 0.05 = 2.74 = **$2.74** per sale on Amazon.com |
 | KDP Select | **OFF recommended** so Google Play can auto-narrate later |
 
@@ -156,6 +156,7 @@ All people and places are imaginary.
 
 ## 7. Audio (Sunday routine)
 
+- **Full audio plan, pronunciation list, platform rules re-checked 2026-12-06, and a Night One sample MP3:** [audio/README.md](audio/README.md)
 - **Virtual Voice** (Audible, Amazon-only): once the ebook is live, look on your KDP Bookshelf for **"Add Audible audiobook with virtual voice"** (invite-only).
 - **Google Play auto-narration**: only if the ebook is **not** in KDP Select. Keep Select **OFF**.
 - Each *Think about it...* line is followed by "Take a moment to talk it over, or pause here if you are listening." Leave a two-to-three second gap there in narration.
