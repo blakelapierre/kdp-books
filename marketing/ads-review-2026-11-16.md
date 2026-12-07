@@ -217,3 +217,19 @@ Adspirer reports the Exact campaign's product ad as SERVING, so the block is els
 4. **Timing:** the holiday plan tapers Advent ads to $5/day on Dec 16 and pauses them about Dec 21. If nothing serves by mid-December, skip Advent ads this year and put effort into organic posts and the Frostwood winter books.
 
 **Adspirer quota:** started at **3 / 15**. This check-in used 7 quota calls (2 campaign performance, 1 search terms, 1 campaign list, 1 keyword list, 2 product-ad lists). Ended at **10 / 15** (5 remaining). Resets **2026-12-19**.
+
+## Changes applied 2026-12-07
+
+Blake approved the changes ("can you make the changes", then "make the changes in the full write up"). Applied via Adspirer (`profile_id` 427992898389565) about 3:46 PM PT. No budgets were changed. Amazon Ads console was not signed into.
+
+| # | Change | Target | Result |
+|---|---|---|---|
+| 1 | Enable (resume) Oct 18 auto – Advent only | Campaign `47473767889736` | **Succeeded** ("Updated: 1"). Bid and budget unchanged. |
+| 2 | Raise Exact keyword `advent calendar` bid $0.80 → **$0.90** | Keyword `37846314815487` in `Exact - Advent Clock HC` `49035542833902` (Exact, ENABLED) | **Succeeded** ("Succeeded: 1", returned bid 0.9). Other Exact keywords ($0.50) and budget unchanged. |
+| 3 | Pause Auto - Stories We Keep HC, Auto - Porch Swing Crosswords PB, Auto - Bridges of Frostwood PB | Campaigns `278315951110803`, `153725246462664`, `112094854265272` (one batched call) | **Succeeded** ("Updated: 3"). |
+
+**Full write-up check:** the Recommendations in "Check-in 2026-12-07" contain no further change that Adspirer can make. Recommendation 1 (Blake checks billing / status messages in the Ads console) and recommendation 4 (Dec 16 taper / Dec 21 pause timing) stay with Blake.
+
+**Caveat:** `resume_amazon_campaigns` enables only the campaign, not its ad groups or ads. On Dec 7 the Oct 18 Advent auto's product ad was ENABLED (NOT_SERVING only because the campaign was paused), and on Nov 19 its ad group was ENABLED, so it should serve now. That was not re-verified, to save quota. Note also that `advent calendar` is still a negative exact on this auto, so that term is bid on only by the Exact campaign.
+
+**Adspirer quota:** 12 / 15 used after these writes, **3 remaining**. Resets **2026-12-19**.
