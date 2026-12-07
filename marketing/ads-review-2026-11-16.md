@@ -205,7 +205,7 @@ Identical to the Nov 16 review: 10,597 impressions, 14 clicks, **$12.66 spend**,
 
 Adspirer reports the Exact campaign's product ad as SERVING, so the block is elsewhere. Blake should check in the Ads console:
 1. **Billing:** a declined card or failed payment stops all delivery.
-2. **Advent Clock hardcover availability** around the ad's serving (e.g. out of stock on Nov 30 it showed in stock, but check).
+2. **Advent Clock hardcover availability** (the Dec 7 sales check showed it In Stock, so this is unlikely).
 3. **Exact bids too low** to win "advent calendar" auctions in December; the winning auto CPC on that term was about $0.94, and the Exact bid is $0.80 (dynamic bids – down only can lower it further).
 4. Account-level status or ad moderation.
 
