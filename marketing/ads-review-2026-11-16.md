@@ -150,3 +150,70 @@ The remaining default-bid changes from the 2026-11-17 approval were applied afte
 **Exact campaign check:** `Exact - Advent Clock HC` (`49035542833902`) is already **ENABLED** (daily budget $5, MANUAL targeting). It was left paused on 2026-11-17 and was not changed in this run. Because it is on, the term "advent calendar" is being bid on there, and it remains a negative exact on the Oct 18 Advent auto.
 
 **Adspirer quota:** started this apply at **0 / 15**. This apply used 3 quota calls (2 lists + 1 write). `list_tools`, `get_tool_schema`, and `get_usage_status` are free. Ended at **3 / 15** (12 remaining). Resets **2026-12-19**.
+
+## Check-in 2026-12-07
+
+Read-only check-in. Nothing was changed: no bids, budgets, keywords, negatives, or campaign states. Pulled via Adspirer (`profile_id` 427992898389565) about 3:40 PM PT.
+
+**Headline: the ads have delivered nothing since Nov 17, and the only campaign that ever sold (the Oct 18 Advent-only auto) is now PAUSED.**
+
+### Campaign status (list_amazon_campaigns, today)
+
+| Campaign | Campaign ID | State today | Daily budget | Type | Product ad effective state |
+|---|---|---|---|---|---|
+| Oct 18 auto – Advent only | `47473767889736` | **PAUSED** (was enabled on Nov 19) | $5 | AUTO | NOT_SERVING (campaign paused) |
+| Oct 18 auto – 7 ASINs | `277628141714115` | PAUSED | $5 | AUTO | NOT_SERVING |
+| Auto - Advent Clock HC | `161403826749231` | PAUSED | $4 | AUTO | — |
+| Exact - Advent Clock HC | `49035542833902` | ENABLED | $5 | MANUAL | SERVING |
+| Auto - Stories We Keep HC | `278315951110803` | ENABLED | $2 | AUTO | SERVING |
+| Auto - Porch Swing Crosswords PB | `153725246462664` | ENABLED | $2 | AUTO | SERVING |
+| Auto - Bridges of Frostwood PB | `112094854265272` | ENABLED | $2 | AUTO | SERVING |
+
+Exact campaign keywords (all ENABLED): `advent calendar` Exact $0.80; `advent calendar for adults` Exact $0.50; `book advent calendar` Exact $0.50.
+
+Who paused the Oct 18 Advent-only auto, and when, is not known from here; it was not paused in the Nov 17 or Nov 19 changes.
+
+### Performance since the Nov 17 changes (2026-11-17 → 2026-12-06)
+
+| Campaign | State | Impr | Clicks | Spend | Orders | Sales | ACOS | CPC |
+|---|---|---|---|---|---|---|---|---|
+| Oct 18 auto – Advent only `47473767889736` | PAUSED | 0 | 0 | $0.00 | 0 | $0.00 | — | — |
+| Exact - Advent Clock HC `49035542833902` | ENABLED | 0 | 0 | $0.00 | 0 | $0.00 | — | — |
+| Auto - Stories We Keep HC `278315951110803` | ENABLED | 0 | 0 | $0.00 | 0 | $0.00 | — | — |
+| Auto - Porch Swing Crosswords PB `153725246462664` | ENABLED | 0 | 0 | $0.00 | 0 | $0.00 | — | — |
+| Auto - Bridges of Frostwood PB `112094854265272` | ENABLED | 0 | 0 | $0.00 | 0 | $0.00 | — | — |
+| Oct 18 auto – 7 ASINs `277628141714115` | PAUSED | 0 | 0 | $0.00 | 0 | $0.00 | — | — |
+| Auto - Advent Clock HC `161403826749231` | PAUSED | 0 | 0 | $0.00 | 0 | $0.00 | — | — |
+| **Total** | | **0** | **0** | **$0.00** | **0** | **$0.00** | — | — |
+
+Search terms 2026-11-17 → 2026-12-06: none ("no activity in this range"), for the Exact and Advent auto campaigns included.
+
+### Lifetime (2026-10-01 → 2026-12-07)
+
+Identical to the Nov 16 review: 10,597 impressions, 14 clicks, **$12.66 spend**, **2 orders**, **$35.98 sales**, 35.2% ACOS, 2.84 ROAS. By campaign: Oct 18 Advent-only auto 9,750 impr / 13 clicks / $12.51 / $35.98 (34.8% ACOS, CPC $0.96); 7-ASIN auto 703 / 1 / $0.15; newer Advent auto 71 / 0 / $0; Stories 49 / 0 / $0; Porch Swing 13 / 0 / $0; Bridges 11 / 0 / $0; **Exact 0 / 0 / $0**.
+
+**Spend vs royalty since Nov 17:** $0 spent, 0 ad orders, about $0 royalty from ads. Lifetime: $12.66 spent vs about $7.98 royalty (2 × about $3.99), a net loss of about $4.68.
+
+### What's working / wasting
+
+- Nothing is working right now because nothing is delivering. The Exact campaign, which holds the only proven term ("advent calendar", both lifetime sales), has had **zero impressions** since it was enabled around Nov 18–19.
+- The Oct 18 Advent-only auto, the only campaign that ever got clicks and sales, is paused.
+- No spend is being wasted, because there is no spend at all.
+- Public rank context only (not ad data): Advent Clock BSR in Books went #159,721 (Nov 23) → #901,633 (Nov 30) → #1,711,798 (Dec 7). The Nov 23 spike came while ads were not spending, so those sales were likely organic or from promos.
+
+### Likely causes to check (not diagnosed)
+
+Adspirer reports the Exact campaign's product ad as SERVING, so the block is elsewhere. Blake should check in the Ads console:
+1. **Billing:** a declined card or failed payment stops all delivery.
+2. **Advent Clock hardcover availability** around the ad's serving (e.g. out of stock on Nov 30 it showed in stock, but check).
+3. **Exact bids too low** to win "advent calendar" auctions in December; the winning auto CPC on that term was about $0.94, and the Exact bid is $0.80 (dynamic bids – down only can lower it further).
+4. Account-level status or ad moderation.
+
+### Recommendations (not applied; need Blake's yes)
+
+1. **Blake checks billing and campaign status messages in the Ads console** before any bid change. If billing is fine, the next suspect is bid level.
+2. **Pause the three non-selling autos** (Stories `278315951110803`, Porch Swing `153725246462664`, Bridges `112094854265272`). They are enabled but have never had a click; pausing them costs nothing and tidies the account. (Optional.)
+3. **If delivery is restored, consider raising the Exact `advent calendar` bid** from $0.80 to about $0.90–$1.00 to be competitive, with no budget increase. Break-even CPC at 22.2% ACOS and a ~14% conversion rate (2 orders / 14 clicks) is about $0.89, so keep a close eye on it.
+4. **Timing:** the holiday plan tapers Advent ads to $5/day on Dec 16 and pauses them about Dec 21. If nothing serves by mid-December, skip Advent ads this year and put effort into organic posts and the Frostwood winter books.
+
+**Adspirer quota:** started at **3 / 15**. This check-in used 7 quota calls (2 campaign performance, 1 search terms, 1 campaign list, 1 keyword list, 2 product-ad lists). Ended at **10 / 15** (5 remaining). Resets **2026-12-19**.
