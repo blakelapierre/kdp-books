@@ -1,0 +1,40 @@
+{
+  "title": "The Scales of Frostwood",
+  "slug": "18-the-scales-of-frostwood",
+  "format": "Kindle ebook (EPUB 3)",
+  "author": "Blake La Pierre",
+  "series": "A Frostwood Puzzle Book",
+  "series_number": 18,
+  "seed": 20261210,
+  "pythonhashseed": 0,
+  "total_puzzles": 120,
+  "counts": {
+    "Easy": 30,
+    "Medium": 30,
+    "Hard": 30,
+    "Expert": 30
+  },
+  "price_usd": 3.99,
+  "royalty_option": "70%",
+  "delivery_fee_usd_per_mb": 0.15,
+  "epub_bytes": 1002875,
+  "epub_mb_rounded_kb": 0.957,
+  "delivery_fee_usd": 0.14,
+  "royalty_usd": 2.65,
+  "royalty_math": "0.70 \u00d7 3.99 \u2212 0.14 = 2.65",
+  "cover_px": [
+    1600,
+    2560
+  ],
+  "cover_bytes": 225478,
+  "files": {
+    "epub": "frostwood-18-the-scales-of-frostwood.epub",
+    "cover": "frostwood-18-the-scales-of-frostwood-cover.jpg",
+    "phone_copies": [
+      "ebook-frostwood-18-the-scales-of-frostwood.epub",
+      "cover-frostwood-18-the-scales-of-frostwood.jpg"
+    ]
+  },
+  "epubcheck": "PASS Messages: 0 fatals / 0 errors / 0 warnings / 0 infos",
+  "rebuild": "cd src && PYTHONHASHSEED=0 python3 master.py  (optional: EPUBCHECK_JAR=/path/epubcheck.jar JAVA=/path/java)"
+}

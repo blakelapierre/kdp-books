@@ -101,6 +101,7 @@ Current books:
 | 13 | *The Fibbers of Frostwood*: 120 Truth-Teller and Fibber Logic Puzzles (Kindle) | Truth-tellers and fibbers / knights and knaves (no grids) | Draft, ebook-ready. Not yet published or submitted to KDP | — (ebook) | $3.99 | $2.65† | [13-the-fibbers-of-frostwood/README.md](series/frostwood/13-the-fibbers-of-frostwood/README.md) |
 | 14 | *The Icicles of Frostwood*: 160 Futoshiki Logic Puzzles (Easy to Expert) | Futoshiki / More or Less (paperback) | Draft, print-ready paperback. Not yet published or submitted to KDP | 160 | $9.99 | $3.07 | [14-icicles-of-frostwood/README.md](series/frostwood/14-icicles-of-frostwood/README.md) |
 | 17 | *Frosted Windows of Frostwood*: 160 Hitori Logic Puzzles (Easy to Expert) | Hitori (paperback) | Draft, print-ready paperback. Not yet published or submitted to KDP | 160 | $9.99 | $3.07 | [17-frosted-windows-of-frostwood/README.md](series/frostwood/17-frosted-windows-of-frostwood/README.md) |
+| 18 | *The Scales of Frostwood*: 120 Balance Scale Logic Puzzles (Kindle) | Balance scale / weighing logic (no grids) | Draft, ebook-ready. Not yet published or submitted to KDP | — (ebook) | $3.99 | $2.65† | [18-the-scales-of-frostwood/README.md](series/frostwood/18-the-scales-of-frostwood/README.md) |
 
 ### Standalone ([standalone/](standalone/))
 
@@ -257,6 +258,12 @@ python3 build.py      # -> ../frostwood-17-frosted-windows-of-frostwood-interior
 python3 cover.py      # -> ../frostwood-17-frosted-windows-of-frostwood-cover.pdf, ../cover-info.json and ../tmp/ guides PDF
 python3 check_margins.py   # no ink outside the text area / near the trim
 python3 docs.py       # -> ../README.md and ../listing.md
+cd ../../../..
+
+# Book 18: The Scales of Frostwood (Kindle ebook)
+cd series/frostwood/18-the-scales-of-frostwood/src
+PYTHONHASHSEED=0 python3 master.py   # gen.py (scales.py model + peel/combine rater) -> verify.py (independent: parses the printed English, exact fraction solve, 1-30 oz brute force, own fewest-combines search) -> illustrations -> cover JPG -> EPUB -> phone copies (~30 s; optional EPUBCHECK_JAR/JAVA env vars run EPUBCheck)
+python3 previews.py   # phone-size screenshots -> ../previews/ (needs google-chrome)
 cd ../../../..
 
 # Standalone: The Advent Clock
