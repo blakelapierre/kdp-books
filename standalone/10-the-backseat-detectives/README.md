@@ -8,12 +8,12 @@
 |---|---|
 | Format | **Kindle ebook** (EPUB 3, reflowable, text only) + DOCX for Kindle Create · **audio-first** |
 | Cases | **24** road-trip mini-mysteries, one per chapter |
-| Length | **11,409 words** (about 75 to 80 minutes of audio) |
+| Length | **11,436 words** (about 75 to 80 minutes of audio) |
 | Audience | Kids about 7 to 12 and their families (car rides, bedtime) |
 | Author | **Blake La Pierre** |
 | Series | none (standalone 10, not Frostwood) |
 | Price | **$3.99** USD (70% royalty option) |
-| Delivery fee (est.) | **$0.04** (EPUB 276,168 bytes ≈ 0.26 MB × $0.15/MB) |
+| Delivery fee (est.) | **$0.04** (EPUB 276,218 bytes ≈ 0.26 MB × $0.15/MB) |
 | Royalty (est.) | 0.70 × 3.99 − 0.04 = **$2.75** per sale on Amazon.com |
 | KDP Select | **OFF recommended** so Google Play can auto-narrate later |
 
@@ -141,7 +141,7 @@ In the online Previewer (and on your phone after publishing):
 | Mr. Penrose | PEN-rohz |
 | Barnaby (the garage-sale dog) | BAR-nuh-bee |
 | Wesley | WEZ-lee |
-| Rosa Vance | ROH-zuh VANSS |
+| Maggie Vance | MAG-ee VANSS |
 | chlorine | KLOR-een |
 | tortoiseshell | TOR-tus-shell |
 | marmalade | MAR-muh-layd |
@@ -150,6 +150,8 @@ In the online Previewer (and on your phone after publishing):
 All towns and businesses are imaginary.
 
 ## 7. Audio (Sunday routine)
+
+Full narration plan, platform rules (re-checked 2026-12-13) and a sample of Case One: [audio/README.md](audio/README.md).
 
 - **Virtual Voice** (Audible, Amazon-only): once the ebook is live, look on your KDP Bookshelf for **"Add Audible audiobook with virtual voice"** (invite-only).
 - **Google Play auto-narration**: only if the ebook is **not** in KDP Select. Keep Select **OFF**.

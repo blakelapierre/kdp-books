@@ -25,7 +25,7 @@ def paras(text):
 HOW_TO = """
 Meet the Backseat Detectives.
 
-June is eleven. She notices everything: a smear of icing, a crooked sticker, a feather on a windowsill. Theo is eight. He asks about everything, and sometimes his questions crack a case wide open. Every summer they ride in the back of Biscuit, their grandparents' cream-coloured camper van, for a long, slow road trip with Grandpa Gus at the wheel, Grandma Rosie with the map and the snacks, and Pickles the dog asleep on whoever's feet are nearest.
+June is eleven. She notices everything: a smear of icing, a crooked sticker, a feather on a windowsill. Theo is eight. He asks about everything, and sometimes his questions crack a case wide open. Every summer they ride in the back of Biscuit, their grandparents' cream-colored camper van, for a long, slow road trip with Grandpa Gus at the wheel, Grandma Rosie with the map and the snacks, and Pickles the dog asleep on whoever's feet are nearest.
 
 Somehow, wherever Biscuit stops, there is a small mystery waiting. A missing pie. A lost ticket. A price tag in the wrong place. Nothing frightening ever happens, and nobody is ever hurt. These are the kind of puzzles you could find at any gas station, diner or campground, if you kept your eyes open.
 
@@ -51,7 +51,7 @@ June, Theo, Grandpa Gus, Grandma Rosie, Pickles the dog and Biscuit the camper v
 CLOSING = """
 Biscuit is parked in the driveway again, with sand in the floor mats and a sticky spot on the steering wheel that will never quite come off. Pickles is asleep. Grandma Rosie is wearing her new locket. And somewhere in the back seat, two detectives are already planning next summer.
 
-Thank you for riding along. If these cases made the miles go faster, a short review on Amazon would mean a great deal. It helps other families find the book, and it tells me the Backseat Detectives should hit the road again.
+Thank you for riding along. If these cases made the miles go faster, a short review wherever you found this book would mean a great deal. It helps other families find the book, and it tells me the Backseat Detectives should hit the road again.
 
 Until then, keep your eyes open. There is a small mystery waiting at every stop.
 """

@@ -55,13 +55,13 @@ Buckle up, keep your eyes open, and see if you can beat June to the answer.
 ## Pricing
 - List price: **$3.99**
 - Royalty plan: **70%**
-- Delivery fee estimate: **$0.04** (EPUB 276,168 bytes ≈ 0.26 MB × $0.15/MB; KDP measures its own converted file, so the real fee may differ by a cent or two)
+- Delivery fee estimate: **$0.04** (EPUB 276,218 bytes ≈ 0.26 MB × $0.15/MB; KDP measures its own converted file, so the real fee may differ by a cent or two)
 - Estimated royalty: **$2.75** = 0.70 × 3.99 − 0.04 per sale on Amazon.com
 - KDP Select: **OFF recommended** for later Google Play audio
 
 ## Content
 - **24** cozy road-trip mini-mysteries, one per chapter, each ending *Can you solve it?* → *Think about it...* → solution
-- **11,409 words** total
+- **11,436 words** total
 - Cases: The Last Cinnamon Roll; The Sunglasses at the Gas Station; The Pie on the Windowsill; The Jam Jar Mix-Up; The Prints by the Lighthouse Door; The Marshmallow Mystery; The Corn Maze Shortcut; The Puppy at the Market; The Green Door; The Ferry Ticket; Closed on Mondays; The Two Red Coolers; The Book That Smelled Like a Pool; The Button in the Lemonade Jar; The Snow Globe and the Train; The Clock in the Mirror; The Wet Umbrella; The Pink Mustache; The Tall Tale Contest; The Lantern Left On; The Sandcastle and the Tide; The Garage Sale Price Tags; The Upside-Down Map; The Biggest Surprise
 - Non-violent: missing snacks, swapped labels, lost tickets, mix-ups. Nobody is hurt and there are no villains.
 - Characters: June (eleven), Theo (eight), Grandpa Gus, Grandma Rosie, Pickles the dog, Biscuit the camper van

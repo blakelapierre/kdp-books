@@ -41,7 +41,7 @@ The older sister, Hazel, was counting the money in the jar. "That's odd," she sa
 
 "Someone paid with a button," said the younger sister, Ivy. "Without meaning to, I bet. It feels just like a coin if you grab it from your pocket."
 
-Only three customers had stopped since the jar was last emptied. Ivy remembered all of them. One was a woman jogging past in a running vest with a zip, and no buttons at all. One was a boy on a bicycle wearing a T-shirt. And one was an old gentleman walking a small dog, in a brown knitted cardigan, who had dropped his coins into the jar without looking, because the dog was pulling on the lead.
+Only three customers had stopped since the jar was last emptied. Ivy remembered all of them. One was a woman jogging past in a running vest with a zipper, and no buttons at all. One was a boy on a bicycle wearing a T-shirt. And one was an old gentleman walking a small dog, in a brown knitted cardigan, who had dropped his coins into the jar without looking, because the dog was pulling on the leash.
 
 "He went that way," said Ivy, pointing down the road. "He walks his dog to the park every afternoon."
 
@@ -51,11 +51,11 @@ The family drove slowly along the road toward the park. There on a bench sat the
 "solution": """
 The old gentleman in the brown cardigan.
 
-The button in the jar was a wooden button. The jogger's vest had a zip and no buttons, and the boy wore a T-shirt. The old gentleman wore a cardigan with wooden buttons down the front, and one button was missing, leaving a spot with loose threads. He had dropped his coins into the jar without looking, because his dog was pulling, and a loose button that had fallen into his pocket went in with them.
+The button in the jar was a wooden button. The jogger's vest had a zipper and no buttons, and the boy wore a T-shirt. The old gentleman wore a cardigan with wooden buttons down the front, and one button was missing, leaving a spot with loose threads. He had dropped his coins into the jar without looking, because his dog was pulling, and a loose button that had fallen into his pocket went in with them.
 
 The gentleman laughed when June held out the button. He paid Hazel and Ivy their fifty cents, and then another fifty for a cup of lemonade for himself, and he asked Grandma Rosie if she happened to have a needle and thread. She did.
 """,
-"keys": ["a wooden button with four little holes", "brown knitted cardigan", "an empty spot with a few loose threads", "running vest with a zip"],
+"keys": ["a wooden button with four little holes", "brown knitted cardigan", "an empty spot with a few loose threads", "running vest with a zipper"],
 },
 {
 "title": "The Snow Globe and the Train",
@@ -87,7 +87,7 @@ Mrs. Holloway apologized to the boy and gave him a discount on his reindeer. The
 {
 "title": "The Clock in the Mirror",
 "story": """
-Further along the mountain road was an antique shop full of old clocks, teapots and rocking chairs. On the counter was a sign: Sold, Music Box, to the First Customer This Morning. The music box was beautiful, painted with roses, and it played a waltz.
+Farther along the mountain road was an antique shop full of old clocks, teapots and rocking chairs. On the counter was a sign: Sold, Music Box, to the First Customer This Morning. The music box was beautiful, painted with roses, and it played a waltz.
 
 Two customers were arguing politely at the counter. Both said they had come in first and had paid for the music box. The shop owner, Mr. Penrose, had been in the back room all morning mending a chair, and his young helper had sold the box but had forgotten to write down the name.
 
@@ -109,16 +109,16 @@ She really came in at a quarter to nine, so she was the first customer.
 
 The woman read the clock in the mirror, and a mirror flips the clock from left to right. The minute hand she saw pointing at the three was really pointing at the nine, which means forty-five minutes past the hour. The hour hand she saw just past the three was really just before the nine. So a quarter past three in the mirror was really a quarter to nine on the real clock. The shop opened at half past eight, so she came in at a quarter to nine, half an hour before the man in the bow tie came in at nine fifteen.
 
-The woman got the music box. The man in the bow tie bought a second one from the back room, with violets instead of roses, and said he liked it better anyway. Mr. Penrose moved the clock so that people could read it the right way round.
+The woman got the music box. The man in the bow tie bought a second one from the back room, with violets instead of roses, and said he liked it better anyway. Mr. Penrose moved the clock so that people could read it the right way around.
 """,
 "keys": ["a quarter past three", "We opened at half past eight", "flipped around like writing seen backwards", "nine fifteen"],
 },
 {
 "title": "The Wet Umbrella",
 "story": """
-On a grey morning the family stopped at a bus station café for hot chocolate. Outside, a soft rain was falling. By the door was a bench, and on the bench lay a green umbrella with a curved wooden handle.
+On a gray morning the family stopped at a bus station café for hot chocolate. Outside, a soft rain was falling. By the door was a bench, and on the bench lay a green umbrella with a curved wooden handle.
 
-Two travellers came up to the bench at the same moment, and both reached for it.
+Two travelers came up to the bench at the same moment, and both reached for it.
 
 "That's mine," said a young woman with a suitcase.
 
@@ -149,7 +149,7 @@ The young woman checked her suitcase, and there in a side pocket was her own gre
 "story": """
 After a long drive, the family stopped at an ice cream stand shaped like a giant cone. Theo chose strawberry, June chose mint chocolate chip, Grandma Rosie chose coffee, and Grandpa Gus said he wasn't hungry and didn't want any.
 
-Theo was holding his strawberry cone when his shoelace came undone. "Can somebody hold this?" he asked, and he set the cone in the holder on the little picnic table, where everyone was sitting. He bent down and spent a long time tying a double knot, because he was practising.
+Theo was holding his strawberry cone when his shoelace came undone. "Can somebody hold this?" he asked, and he set the cone in the holder on the little picnic table, where everyone was sitting. He bent down and spent a long time tying a double knot, because he was practicing.
 
 When he stood up, half of the strawberry ice cream was gone. Just the bottom part was left in the cone, with a neat, round scoop shape missing from the top.
 
@@ -159,17 +159,17 @@ June looked around the table. Grandma Rosie was eating her coffee ice cream, whi
 
 Grandpa Gus was reading a map, holding it up in front of his face. He lowered it. "Not me," he said. "I told you, I'm not hungry."
 
-But June noticed something. Grandpa Gus had a big grey mustache that he was very proud of. And the bottom edge of it, right in the middle, was now a soft pale pink, the exact colour of strawberry ice cream. There was a little pink drip on the map too.
+But June noticed something. Grandpa Gus had a big gray mustache that he was very proud of. And the bottom edge of it, right in the middle, was now a soft pale pink, the exact color of strawberry ice cream. There was a little pink drip on the map too.
 """,
 "ask": "Who ate Theo's ice cream?",
 "solution": """
 Grandpa Gus did, again.
 
-Grandma Rosie had coffee ice cream, which is light brown, and hers was nearly all still there. June had green mint. Pickles was asleep under the van, tied to the bumper, too far from the table. Theo's ice cream was strawberry, and Grandpa Gus's grey mustache had turned pale pink at the edge, with a pink drip on the map he was hiding behind.
+Grandma Rosie had coffee ice cream, which is light brown, and hers was nearly all still there. June had green mint. Pickles was asleep under the van, tied to the bumper, too far from the table. Theo's ice cream was strawberry, and Grandpa Gus's gray mustache had turned pale pink at the edge, with a pink drip on the map he was hiding behind.
 
 Grandpa laughed so hard his map shook. "I only wanted a taste," he said. "Then the taste got bigger." He bought Theo a brand new double scoop, and he bought himself a strawberry cone too, and this time he admitted that he was a little bit hungry after all.
 """,
-"keys": ["soft pale pink, the exact colour of strawberry ice cream", "tied to the bumper", "coffee ice cream, which was light brown"],
+"keys": ["soft pale pink, the exact color of strawberry ice cream", "tied to the bumper", "coffee ice cream, which was light brown"],
 },
 {
 "title": "The Tall Tale Contest",
@@ -190,7 +190,7 @@ June thought about which way the sun rises, and where penguins live in the wild,
 "solution": """
 The boy's story about the owl is the true one.
 
-The sun always rises in the east and sets in the west. The man said the dock faces west, and that he watched the sun come up right in front of him. That is impossible. From a west-facing dock you could watch the sun set, but never rise. Penguins live in the wild only in the southern half of the world, mostly near cold seas, and never in pine woods beside a lake like this one, so that story was impossible too. Owls are awake and hooting at night, so an owl at midnight is completely ordinary.
+The sun always rises in the east and sets in the west. The man said the dock faces west, and that he watched the sun come up right in front of him. That is impossible. From a west-facing dock you could watch the sun set, but never rise. Almost all wild penguins live in the southern half of the world, mostly near cold seas, and never in pine woods beside a lake like this one, so that story was impossible too. Owls are awake and hooting at night, so an owl at midnight is completely ordinary.
 
 The boy won the contest and a bag of marshmallows. Theo said the penguin story should win a prize for best impossible thing, and the woman in the red scarf agreed, and gave him a penguin sticker.
 """,
@@ -205,7 +205,7 @@ In the morning, Grandpa Gus picked up June's lantern to take it to the van. He c
 
 "Somebody left this on all night," said Grandpa. "Those were brand new batteries yesterday."
 
-June looked surprised. "I turned it off at nine," she said. "Right when Grandma said. I'd just got to chapter six of my mystery book, where the clue about the key turns up. I stopped right there."
+June looked surprised. "I turned it off at nine," she said. "Right when Grandma said. I'd just gotten to chapter six of my mystery book, where the clue about the key turns up. I stopped right there."
 
 Theo said, "I turned mine off at nine too. And I didn't touch June's."
 
@@ -223,7 +223,7 @@ June said she stopped reading at chapter six, where the clue about the key turns
 
 June turned pink and admitted that the book was too exciting to stop, and that she must have fallen asleep with the lantern still glowing. Grandpa Gus bought new batteries at the camp store, and Grandma Rosie said the next mystery book would stay in the van overnight, which June said was very cruel, but fair.
 """,
-"keys": ["I'd just got to chapter six", "I loved the ending", "tucked inside the back cover"],
+"keys": ["I'd just gotten to chapter six", "I loved the ending", "tucked inside the back cover"],
 },
 {
 "title": "The Sandcastle and the Tide",
@@ -236,7 +236,7 @@ When they came back an hour later, their castle was gone. The towers had melted 
 
 Two boys were kicking a ball near the volleyball net, quite a way up the beach. A girl was flying a kite near the dunes. Nobody was near where the castle had been.
 
-June looked around. The sand where the castle had been was smooth and shiny and flat, with no footprints on it at all, not one. Just in front of it, on the dry side, ran a long wavy line of seaweed and little shells, stretching all along the beach. When they built the castle at one o'clock, that line of seaweed hadn't been there. The water had been much further out.
+June looked around. The sand where the castle had been was smooth and shiny and flat, with no footprints on it at all, not one. Just in front of it, on the dry side, ran a long wavy line of seaweed and little shells, stretching all along the beach. When they built the castle at one o'clock, that line of seaweed hadn't been there. The water had been much farther out.
 
 A sign by the lifeguard tower said High Tide Today at Two Thirty in the Afternoon.
 
@@ -246,7 +246,7 @@ It was now two o'clock.
 "solution": """
 The tide came in and washed it away. Nobody knocked it down.
 
-When the tide comes in, the sea creeps further up the beach. The sign said high tide was at half past two, so all afternoon the water had been rising. The new line of seaweed and shells on the dry side of where the castle stood shows how far the waves had reached. If someone had knocked the castle down, there would be footprints, but the sand was smooth and shiny with no footprints at all, the way sand looks after a wave runs over it.
+When the tide comes in, the sea creeps farther up the beach. The sign said high tide was at half past two, so all afternoon the water had been rising. The new line of seaweed and shells on the dry side of where the castle stood shows how far the waves had reached. If someone had knocked the castle down, there would be footprints, but the sand was smooth and shiny with no footprints at all, the way sand looks after a wave runs over it.
 
 The boys with the ball came over and said they were sorry about the castle. Then all four children built a new one together, much higher up the beach, with a sign in front that said Tide, Keep Out. It was still standing when the family left.
 """,
@@ -286,7 +286,7 @@ On the second to last day, Grandpa Gus asked Theo to be the navigator. He handed
 
 Theo held the map proudly. On the map, the word North and a little arrow were printed in one corner. The lake was a big blue shape. Maple Falls was a small dot.
 
-At the fork in the road, Theo studied the map hard. "The town is above the lake on the map," he said, "and the lake is on the left of the road on the map. So we go right, and the lake will be on our right."
+At the fork in the road, Theo studied the map hard. "On the map, the road splits in two," he said. "The road to the town goes off to the right, and the road to the lake goes off to the left. So we go right."
 
 Grandpa turned right. They drove for twenty minutes. The road ended at a sandy beach on the shore of Silver Lake, with no town at all, just a lot of ducks.
 
@@ -300,7 +300,7 @@ June leaned over the seat and looked at the map in Theo's lap. The little arrow 
 "solution": """
 Theo was holding the map upside down.
 
-The North arrow was pointing down toward Theo's knees, and the words were upside down. When a map is upside down, everything is flipped: what looks like the top is really the bottom, and what looks like the left is really the right. Theo saw the town above the lake, but that was really below it, so he sent Grandpa the opposite way at the fork, toward the lake instead of the town.
+The North arrow was pointing down toward Theo's knees, and the words were upside down. When a map is upside down, everything is flipped: what looks like the top is really the bottom, and what looks like the left is really the right. On the upside-down map, the road to Maple Falls seemed to go off to the right, but it really went to the left. So Theo sent Grandpa the opposite way at the fork, down the road to the lake instead of the town.
 
 June turned the map the right way up, with North at the top, and Theo laughed and said the ducks were a nice surprise anyway. They turned around, took the other road at the fork, and reached Maple Falls in time for pancakes. Grandpa Gus said every navigator gets a lake now and then.
 """,

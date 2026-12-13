@@ -86,7 +86,7 @@ When she came back inside, she looked closely at Captain. The tip of his curved 
 "solution": """
 Captain the parrot did.
 
-The pie had a hole as if it had been pecked, and a small bright green feather was lying on the sill beside the tin. The old man was sitting right by the window near the kitchen, so it was only a short flight for a parrot. Captain's beak was stained purple blue, the colour of blueberries, and he kept shouting the word pie.
+The pie had a hole as if it had been pecked, and a small bright green feather was lying on the sill beside the tin. The old man was sitting right by the window near the kitchen, so it was only a short flight for a parrot. Captain's beak was stained purple blue, the color of blueberries, and he kept shouting the word pie.
 
 While the old man was busy reading the menu, Captain had hopped off his shoulder, flown to the kitchen window, helped himself to some pie, and flown back. The old man was very embarrassed and paid for the whole pie. Dot cut it into slices for everyone in the diner, and she gave Captain a single blueberry of his own, on a saucer, at the table.
 """,
@@ -101,9 +101,9 @@ Inside the tent, Mrs. Abernathy was upset. "The judge just tasted my jar and sai
 
 The helper who wrote the labels, a teenager named Wesley, looked worried. "I wrote all the labels this morning," he said. "Mrs. Abernathy's apricot jam and Mr. Pruitt's orange marmalade came in at the same time, in the same kind of jar, with the same gold lids. I might have stuck the labels on the wrong jars."
 
-On the table sat two jars. One was labelled Apricot Jam, Mrs. Abernathy. The other was labelled Orange Marmalade, Mr. Pruitt. Both were a lovely golden orange colour. Both were full right to the top, except for the one the judge had already opened.
+On the table sat two jars. One was labeled Apricot Jam, Mrs. Abernathy. The other was labeled Orange Marmalade, Mr. Pruitt. Both were a lovely golden orange color. Both were full right to the top, except for the one the judge had already opened.
 
-June held both jars up to the light coming through the tent. The jar labelled Apricot Jam was full of thin, curly strips floating in the golden jelly, like little ribbons of peel. The jar labelled Orange Marmalade was smooth all the way through, with soft chunks of fruit and no strips at all.
+June held both jars up to the light coming through the tent. The jar labeled Apricot Jam was full of thin, curly strips floating in the golden jelly, like little ribbons of peel. The jar labeled Orange Marmalade was smooth all the way through, with soft chunks of fruit and no strips at all.
 
 Theo leaned in. "What are the little ribbons?"
 
@@ -111,9 +111,9 @@ Theo leaned in. "What are the little ribbons?"
 """,
 "ask": "Which jar holds Mrs. Abernathy's apricot jam?",
 "solution": """
-The jar labelled Orange Marmalade holds Mrs. Abernathy's apricot jam.
+The jar labeled Orange Marmalade holds Mrs. Abernathy's apricot jam.
 
-Marmalade is made with thin strips of orange peel cooked into the jelly. Apricot jam has soft fruit and no peel strips. The jar labelled Apricot Jam was full of curly strips of peel, so it was really Mr. Pruitt's marmalade. The smooth jar with soft chunks of fruit was really the apricot jam. Wesley had swapped the labels.
+Marmalade is made with thin strips of orange peel cooked into the jelly. Apricot jam has soft fruit and no peel strips. The jar labeled Apricot Jam was full of curly strips of peel, so it was really Mr. Pruitt's marmalade. The smooth jar with soft chunks of fruit was really the apricot jam. Wesley had swapped the labels.
 
 The judge had tasted the right jar after all, it just had the wrong label. Wesley fixed both labels, the judge tasted again, and Mrs. Abernathy's apricot jam won a blue ribbon. She gave Theo a spoonful on a cracker, and he said it tasted like summer.
 """,
@@ -128,13 +128,13 @@ When they arrived, the shop keeper, a tall man named Mr. Ferris, was shooing a s
 
 The three visitors were still nearby, enjoying the morning. A jogger in bright white running shoes was stretching by the fence. A girl in yellow rain boots was collecting shells on the beach. And an old fisherman sat on a bench, with a wooden walking cane leaning beside him.
 
-"I knocked once and left," said the jogger.
+"I called hello from the path and kept running," said the jogger.
 
 "I only peeked in the window," said the girl.
 
 "I tried the door, but I'm sure I closed it," said the fisherman.
 
-It had rained a little in the night, and the sand in front of the shop door was still damp and smooth. Mr. Ferris had kept everyone off it so the footprints would stay clear. Only one set of prints went right up to the door step and back. June crouched down to look.
+It had rained a little in the night, and the sand in front of the shop door was still damp and smooth. Mr. Ferris had kept everyone off it so the footprints would stay clear. Only one set of prints went right up to the doorstep and back. June crouched down to look.
 
 The prints were from an ordinary pair of shoes with a smooth flat sole, not the deep wavy pattern of running shoes and not the chunky ridges of rain boots. But beside every right footprint, there was a small round hole pressed into the sand, about the size of a coin.
 
@@ -204,7 +204,7 @@ No. He took the dry gravel path around the outside.
 
 After a night of hard rain, every path inside the maze was thick mud, and everyone who went through came out muddy, even the dog. The boy's white sneakers were perfectly clean, top and bottom. The only way to get from the entrance to the exit without any mud was the dry gravel tractor path that ran around the outside of the maze, which would also explain why he was so quick.
 
-The boy turned red and admitted it. The farmer let him keep the apple if he went back and walked the real maze, and he came out half an hour later, muddy and laughing. June and Theo won caramel apples too, and Theo found his lost sock stuck on a corn stalk on the way back.
+The boy turned red and admitted it. The farmer let him keep the apple if he went back and walked the real maze, and he came out half an hour later, muddy and laughing. The farmer gave June and Theo caramel apples too, for the best detective work of the day, and Theo found his lost sock stuck on a corn stalk on the way back.
 """,
 "keys": ["perfectly clean, as if he had just taken them out of the box", "dry gravel path, for the tractor"],
 },
@@ -242,7 +242,7 @@ The woman in the sun hat said she must have been thinking of another dog, and th
 {
 "title": "The Green Door",
 "story": """
-That evening they checked into the Starlight Motel, a long two-storey building wrapped around a swimming pool. After a swim and a pizza, Grandpa Gus walked down to the office to buy stamps. When he came back, he stood at the bottom of the stairs looking puzzled.
+That evening they checked into the Starlight Motel, a long two-story building wrapped around a swimming pool. After a swim and a pizza, Grandpa Gus walked down to the office to buy stamps. When he came back, he stood at the bottom of the stairs looking puzzled.
 
 "The motel key cards don't have numbers on them," he said. "And I've forgotten our room number."
 
@@ -254,11 +254,11 @@ June looked up at the top floor. The rooms facing the pool were numbered twenty-
 
 "It's one of those two," said June. "But which one?"
 
-Theo was looking at the doors. "The doors are different colours," he said. "Blue, green, blue, green, blue, green."
+Theo was looking at the doors. "The doors are different colors," he said. "Blue, green, blue, green, blue, green."
 
 It was true. Every room with an odd number had a blue door, and every room with an even number had a green door.
 
-"Oh!" said Grandpa Gus. "I remember now. When I opened our door, I thought the colour was the same as the frog on Theo's T-shirt."
+"Oh!" said Grandpa Gus. "I remember now. When I opened our door, I thought the color was the same as the frog on Theo's T-shirt."
 
 Theo looked down at his T-shirt. The frog on it was bright green.
 """,
@@ -266,7 +266,7 @@ Theo looked down at his T-shirt. The frog on it was bright green.
 "solution": """
 Room twenty-four.
 
-Their room is upstairs, faces the pool, and shares a wall with the ice machine, so it must be room twenty-three or room twenty-four. Odd numbered rooms have blue doors and even numbered rooms have green doors. Grandpa remembered that their door was the same colour as the green frog on Theo's T-shirt, so the door was green, and the room number was even. Twenty-three is odd and twenty-four is even.
+Their room is upstairs, faces the pool, and shares a wall with the ice machine, so it must be room twenty-three or room twenty-four. Odd numbered rooms have blue doors and even numbered rooms have green doors. Grandpa remembered that their door was the same color as the green frog on Theo's T-shirt, so the door was green, and the room number was even. Twenty-three is odd and twenty-four is even.
 
 The key card clicked in the lock of room twenty-four, and the door swung open. Grandpa Gus wrote the number on his hand in pen, just in case.
 """,
@@ -275,7 +275,7 @@ The key card clicked in the lock of room twenty-four, and the door swung open. G
 {
 "title": "The Ferry Ticket",
 "story": """
-In the morning the van rolled onto a big white ferry that would carry them across a wide blue bay to an island with a lighthouse and a famous fudge shop. Each traveller needed a paper ticket to show the ticket checker when they walked up to the passenger deck.
+In the morning the van rolled onto a big white ferry that would carry them across a wide blue bay to an island with a lighthouse and a famous fudge shop. Each traveler needed a paper ticket to show the ticket checker when they walked up to the passenger deck.
 
 Grandpa Gus handed out the tickets in the ferry line. "Hold on tight," he said. "One each."
 
@@ -318,17 +318,17 @@ Miss Lark opened a drawer. Inside was a brown leather wallet. "Someone did hand 
 
 June looked at the sign on the door again. Then she looked at Grandma Rosie's map of the island, which had the museum's opening times printed on it too. They said the same thing.
 
-A few minutes later, a young woman rushed in, out of breath. "Please, did anyone find a brown wallet? I dropped it here on Sunday. It has a photo of my cat inside, a grey cat called Muffin, and a library card with my name on it, Rosa Vance."
+A few minutes later, a young woman rushed in, out of breath. "Please, did anyone find a brown wallet? I dropped it here on Sunday. It has a photo of my cat inside, a gray cat called Muffin, and a library card with my name on it, Maggie Vance."
 
-Miss Lark opened the wallet. Inside was a library card that said Rosa Vance and a little photo of a fluffy grey cat.
+Miss Lark opened the wallet. Inside was a library card that said Maggie Vance and a little photo of a fluffy gray cat.
 """,
 "ask": "How did June know the man in the striped shirt couldn't have lost the wallet the day he said?",
 "solution": """
 The man said he lost the wallet yesterday afternoon, walking around the museum. But today is Tuesday, so yesterday was Monday, and the sign on the door and the map both say the museum is closed on Mondays. Nobody could have been walking around inside looking at the buttons on a Monday.
 
-He also couldn't say what was in the wallet. The young woman, Rosa Vance, said she lost it on Sunday, when the museum was open, and she knew exactly what was inside: the photo of her grey cat Muffin and her library card.
+He also couldn't say what was in the wallet. The young woman, Maggie Vance, said she lost it on Sunday, when the museum was open, and she knew exactly what was inside: the photo of her gray cat Muffin and her library card.
 
-The man mumbled that he must have been thinking of a different museum and slipped out of the door. Rosa got her wallet back, and she showed everyone more photos of Muffin, which took quite a long time.
+The man mumbled that he must have been thinking of a different museum and slipped out of the door. Maggie got her wallet back, and she showed everyone more photos of Muffin, which took quite a long time.
 """,
 "keys": ["Closed Mondays", "This was Tuesday", "yesterday afternoon"],
 },
