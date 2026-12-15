@@ -1285,3 +1285,13 @@ Channel Shorts list: **3052** views (**+15** vs 3037) on 99 posts. Wide videos: 
 
 ### TikTok (@shortmysterycases)
 Public total about **5141** views (**+17** vs 5124) on 80 posts; this pull listed only 75 posts (the 5 oldest, 633 views combined, were cut off and assumed unchanged). Many +1/+2 moves (C27 P1 209, C28 answer 116, C27 answer 100, Door 1 Short 32). Advent Clock catch-up still 47, Tidewhistle book promo still 0. Part 2 / Part 1: C30 80/106 = 75%, C28 116/166 = 70%, C27 100/209 = 48%. Review / Only me not checked.
+
+## 2026-12-14, ~6:45 PM PT (public counts only)
+
+Studio/TikTok Studio not opened (usage-saving, public yt-dlp pulls in `/workspace/tidewhistle-stats/2026-12-14/`); compared with the Dec 10 check. No new posts on either platform since Dec 4. The YouTube Shorts tab no longer shows counts, so Shorts numbers come from the channel uploads playlist (all 99 matched).
+
+### YouTube
+Channel Shorts list: **3053** views (**+1** vs 3052) on 99 posts; only mover is the prize marrow Part 1 (35, +1). Wide videos: **8028** (0) on 134. Book-promo unchanged: Advent Clock December catch-up 74, Tidewhistle promo Short 38, Stories We Keep Short 40, Advent Door 1 P2 279. Subscribers, traffic, retention, comments: not available without Studio.
+
+### TikTok (@shortmysterycases)
+Public total **5146** views (**+5** vs 5141) on 80 posts (full list this time). Movers: C28 answer 118 (+2), Train Tracks 108 (+1), Advent Door 1 P1 111 (+1), Door 1 Short 33 (+1). Advent Clock catch-up still 47, Tidewhistle book promo still 0. Part 2 / Part 1: C30 80/106 = 75%, C28 118/166 = 71%. Review / Only me not checked.
