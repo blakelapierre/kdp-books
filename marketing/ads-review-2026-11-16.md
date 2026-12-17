@@ -233,3 +233,19 @@ Blake approved the changes ("can you make the changes", then "make the changes i
 **Caveat:** `resume_amazon_campaigns` enables only the campaign, not its ad groups or ads. On Dec 7 the Oct 18 Advent auto's product ad was ENABLED (NOT_SERVING only because the campaign was paused), and on Nov 19 its ad group was ENABLED, so it should serve now. That was not re-verified, to save quota. Note also that `advent calendar` is still a negative exact on this auto, so that term is bid on only by the Exact campaign.
 
 **Adspirer quota:** 12 / 15 used after these writes, **3 remaining**. Resets **2026-12-19**.
+
+## Changes applied 2026-12-16
+
+Blake asked to promote the books other than The Advent Clock and to set up ads for the best ones ("setup ads for them if you can"). He also said the ads aren't showing because of an unpaid invoice. Applied via Adspirer (`profile_id` 427992898389565) about 6:25 PM PT. No existing campaign, bid, or budget was changed. The Amazon Ads console was not signed into. Details are in [promo-plan-2026-12-16.md](promo-plan-2026-12-16.md).
+
+| # | New campaign | Campaign ID | Ad group ID | ASIN | Budget | Targeting | State |
+|---|---|---|---|---|---|---|---|
+| 1 | KW - Thief Stayed the Night PB - Winter | `144887178591152` | `175582247173655` | B0HLMMS675 | $3/day | MANUAL, 7 keywords ($0.40–$0.55), dynamic down only | ENABLED |
+| 2 | KW - Frostwood Express PB - Winter | `173527640186594` | `6461205903913` | B0HLMB966Q | $3/day | MANUAL, 6 keywords ($0.40–$0.55), dynamic down only | ENABLED |
+
+Both campaigns were created ENABLED, so they'll serve once the invoice is paid. Neither will show before then.
+
+**Not done (quota used up):** the Stars over Frostwood campaign and lowering the Advent campaigns toward $5/day total. The specs for both are in the promo plan.
+
+**Adspirer quota:** started at 13 / 15. This run used 2 quota calls (2 × `create_amazon_sp_campaign`). **0 remaining.** Resets **2026-12-19**.
+
