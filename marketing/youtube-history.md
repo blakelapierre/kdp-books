@@ -1295,3 +1295,17 @@ Channel Shorts list: **3053** views (**+1** vs 3052) on 99 posts; only mover is 
 
 ### TikTok (@shortmysterycases)
 Public total **5146** views (**+5** vs 5141) on 80 posts (full list this time). Movers: C28 answer 118 (+2), Train Tracks 108 (+1), Advent Door 1 P1 111 (+1), Door 1 Short 33 (+1). Advent Clock catch-up still 47, Tidewhistle book promo still 0. Part 2 / Part 1: C30 80/106 = 75%, C28 118/166 = 71%. Review / Only me not checked.
+
+## 2026-12-17, ~6:40 PM PT (YouTube public counts; TikTok Studio analytics)
+
+Compared with the Dec 14 check. YouTube Studio not opened: Google is still asking Blake to verify the sign-in (same block holding the top-hat Short uploads), so YouTube numbers are public counts from the Data API (pulls in `/workspace/tidewhistle-stats/2026-12-17/`). TikTok Studio analytics and posts list were read in the signed-in browser. No new posts on either platform since Dec 4; the top-hat promo Shorts are still unposted.
+
+### YouTube
+Channel Shorts list: **3054** views (**+1** vs 3053) on 99 posts; only mover is the Case 26 answer (1, +1). Wide videos: **8057** (**+29** vs 8028) on 134; all +29 is the older non-book "Airgas operator" video (2729, +29). Tidewhistle wide case videos unchanged at 57 views across 27. Book-promo unchanged: Advent Clock December catch-up 74, Tidewhistle promo Short 38, Stories We Keep Short 40, Advent Door 1 P2 279. Subscribers **30** (channel lifetime views 14,579). New comments since Dec 14: none (latest channel comments are our own pinned book links). Stayed-to-watch, average view duration, traffic sources: not available without Studio.
+YouTube Part 2 / Part 1 (Shorts): prize cake 61/82 = 74%, cinnamon buns 73/34 (answer outviews puzzle), prize marrow 8/35 = 23%, train track 7/47 = 15%, signed book (colour) 72/4.
+
+### TikTok (@shortmysterycases)
+Public total **5152** views (**+6** vs 5146) on 80 posts. Movers: Advent Clock catch-up 48 (+1), Advent Door 1 P1 112 (+1), C23 P1 121 (+1), C23 answer 39 (+1), C17 answer 12 (+1), C22 answer 5 (+1). Tidewhistle book promo still 0, Stories We Keep 91. Followers **2**, likes **38**.
+TikTok Studio, last 7 days: video views **14** (−57, −80.3%), profile views **0** (−1), likes 0, comments none shown, shares 0, net followers 0. Traffic: Search 90%, For You 10%.
+Newest posts (Studio): Dec 4 Advent Clock catch-up 48 (0 likes, 1 comment), Tidewhistle book promo 0, Stories We Keep 91, C30 answer 80, C30 P1 106. All 15 newest are "Everyone"; none under review or Only me. 0 drafts.
+Part 2 / Part 1: C30 80/106 = 75%, C28 118/166 = 71%, C27 100/209 = 48%.
