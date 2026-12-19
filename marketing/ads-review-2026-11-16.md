@@ -249,3 +249,14 @@ Both campaigns were created ENABLED, so they'll serve once the invoice is paid. 
 
 **Adspirer quota:** started at 13 / 15. This run used 2 quota calls (2 × `create_amazon_sp_campaign`). **0 remaining.** Resets **2026-12-19**.
 
+## Changes applied 2026-12-19
+
+The Adspirer quota reset, so the third campaign from the Dec 16 plan was created via Adspirer (\`profile_id\` 427992898389565). No other campaign, bid, or budget was changed. The Amazon Ads console was not signed into.
+
+| New campaign | Campaign ID | Ad group ID | ASIN | Budget | Targeting | State |
+|---|---|---|---|---|---|---|
+| KW - Stars over Frostwood PB - Winter | \`135371324023513\` | \`229060013965592\` | B0HQK44N59 | $2/day | MANUAL, 5 keywords ($0.40–$0.55), dynamic down only | ENABLED |
+
+Created ENABLED with 1 product ad and 5 keywords, so it will serve once the unpaid Amazon Ads invoice is paid.
+
+**Adspirer quota:** started at 0 / 15. This run used 1 quota call (\`create_amazon_sp_campaign\`). **14 remaining.**
