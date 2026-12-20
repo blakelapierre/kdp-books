@@ -48,13 +48,13 @@ Live status comes from [../sales-history.md](../sales-history.md) (10 books trac
 | 05 | Porch Swing Crosswords | Paperback | Live | B0HN6QXPFG | porch-swing-crosswords (row 8) | Posted |
 | 06 | Stories We Keep | Hardcover | Live | B0HN6TSN7T | stories-we-keep (row 9) | Posted |
 | 07 | Three Clues by Candlelight | Kindle | Published Dec 20 (per Blake) | not recorded yet | three-clues-by-candlelight (row 21) | Rendered/Queued (add link once ASIN known) |
-| 08 | Window Seat Codewords | Paperback | Published Dec 20 (per Blake) | not recorded yet | window-seat-codewords (row 19) | Rendered/Queued (add link once ASIN known) |
+| 08 | Window Seat Codewords | Paperback | Live | B0HX213VHD | window-seat-codewords (row 19) | YouTube posted · TikTok queued |
 | 09 | Two Cups of Tea | Hardcover | Not published (Blake, Dec 20) | — | two-cups-of-tea (row 28) | Rendered/Queued (unpublished; add link once live) |
 | 10 | The Backseat Detectives | Kindle | Published Dec 20 (per Blake) | not recorded yet | the-backseat-detectives (row 22) | Rendered/Queued (add link once ASIN known) |
-| 11 | The Thimble Hill Word Search Mysteries | Paperback | Published Dec 20 (per Blake) | not recorded yet | thimble-hill-word-search-mysteries (row 20) | Rendered/Queued (add link once ASIN known) |
+| 11 | The Thimble Hill Word Search Mysteries | Paperback | Live | B0HX1Z7FVD | thimble-hill-word-search-mysteries (row 20) | YouTube posted · TikTok queued |
 | 12 | Twenty-Five Christmases | Hardcover | Published Dec 20 (per Blake) | not recorded yet | twenty-five-christmases (row 23) | Rendered/Queued (add link once ASIN known) |
 | 13 | Twenty-Four Nights at the Christmas Post | Kindle | Not live | — | twenty-four-nights-at-the-christmas-post (row 29) | Rendered/Queued (unpublished; add link once live) |
-| 14 | Overheard at Our House | Hardcover | Published Dec 20 (per Blake) | not recorded yet | overheard-at-our-house (row 24) | Rendered/Queued (add link once ASIN known) |
+| 14 | Overheard at Our House | Hardcover | Live | B0HX1W77K8 | overheard-at-our-house (row 24) | YouTube posted · TikTok queued |
 | 15 | Clues Between the Shelves | Kindle | Not live | — | clues-between-the-shelves (row 30) | Rendered/Queued (unpublished; add link once live) |
 | 16 | Quiet Hour Acrostics | — | Unfinished build | — | — | Skip until finished |
 
