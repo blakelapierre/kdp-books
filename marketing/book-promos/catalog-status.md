@@ -50,7 +50,7 @@ Live status comes from [../sales-history.md](../sales-history.md) (10 books trac
 | 07 | Three Clues by Candlelight | Kindle | Published Dec 20 (per Blake) | not recorded yet | three-clues-by-candlelight (row 21) | Rendered/Queued (add link once ASIN known) |
 | 08 | Window Seat Codewords | Paperback | Live | B0HX213VHD | window-seat-codewords (row 19) | YouTube posted · TikTok queued |
 | 09 | Two Cups of Tea | Hardcover | Not published (Blake, Dec 20) | — | two-cups-of-tea (row 28) | Rendered/Queued (unpublished; add link once live) |
-| 10 | The Backseat Detectives | Kindle | Published Dec 20 (per Blake) | not recorded yet | the-backseat-detectives (row 22) | Rendered/Queued (add link once ASIN known) |
+| 10 | The Backseat Detectives | Kindle | Live | B0HX1QZBJQ | the-backseat-detectives (row 22) | YouTube posted · TikTok queued |
 | 11 | The Thimble Hill Word Search Mysteries | Paperback | Live | B0HX1Z7FVD | thimble-hill-word-search-mysteries (row 20) | YouTube posted · TikTok queued |
 | 12 | Twenty-Five Christmases | Hardcover | Published Dec 20 (per Blake) | not recorded yet | twenty-five-christmases (row 23) | Rendered/Queued (add link once ASIN known) |
 | 13 | Twenty-Four Nights at the Christmas Post | Kindle | Not live | — | twenty-four-nights-at-the-christmas-post (row 29) | Rendered/Queued (unpublished; add link once live) |
