@@ -53,13 +53,13 @@ A lovely pick for fans of riddles, brain teasers and listen-and-guess games.
 ## Pricing
 - List price: **$3.99**
 - Royalty plan: **70%**
-- Delivery fee estimate: **$0.02** (EPUB 161,391 bytes ≈ 0.15 MB × $0.15/MB; KDP measures its own converted file, so the real fee may differ by a cent or two)
+- Delivery fee estimate: **$0.02** (EPUB 162,880 bytes ≈ 0.16 MB × $0.15/MB; KDP measures its own converted file, so the real fee may differ by a cent or two)
 - Estimated royalty: **$2.77** = 0.70 × 3.99 − 0.02 per sale on Amazon.com
 - KDP Select: **OFF recommended** for later Google Play audio
 
 ## Content
 - 10 rounds × 15 riddles = **150** original three-clue What-Am-I riddles
-- **14,669 words** total
+- **15,004 words** total
 - Themes: The Kitchen Cupboard; The Herb Garden; The Rainy Window; The Bookstore Shelf; By the Fireside; The Sewing Basket; The Porch at Dusk; The Market Basket; The Attic Trunk; The Candlelit Table
 - Non-violent: household, garden, cottage and table objects only
 - Framing village: Candlewick Hollow (imaginary)

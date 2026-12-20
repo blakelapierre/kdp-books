@@ -50,7 +50,7 @@ You may also play alone with a book or an audiobook. Pause after Think about it,
 
 Clues get easier as they go. If you guess on Clue One, tip your hat. If you need all three, that is the design. The answer is always something ordinary you could find in a cozy cottage life.
 
-Names of rounds and riddle numbers are spoken as words in the body of the book, so a narrator can read them smoothly. Round and riddle titles may still use arabic numerals on the page for a clear table of contents.
+Names of rounds and riddle numbers are written out as words throughout the book, so a narrator can read them smoothly.
 """
 
 CLOSING = """
@@ -77,7 +77,7 @@ def round_heading(i, round_meta):
     return f"Round {ROUND_WORDS[i]}: {round_meta['title']}"
 
 def riddle_heading(j):
-    return f"Riddle {j + 1}"
+    return f"Riddle {RIDDLE_WORDS[j]}"
 
 def sections():
     """Return list of (id, heading, [(kind, text)]) in reading order. kind: p, ask, think, h2."""

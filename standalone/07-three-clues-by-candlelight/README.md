@@ -8,12 +8,12 @@
 |---|---|
 | Format | **Kindle ebook** (EPUB 3, reflowable, text only) + DOCX for Kindle Create · **audio-first** |
 | Riddles | **150** three-clue What-Am-I riddles in **10** themed rounds (fifteen each) |
-| Length | **14,669 words** (about 1.5–2 hours of audio) |
+| Length | **15,004 words** (about 1.5–2 hours of audio) |
 | Type | Cozy What-Am-I: Clue One (harder), Clue Two, Clue Three (easier), pause, answer + short fact |
 | Author | **Blake La Pierre** |
 | Series | none (standalone 07) |
 | Price | **$3.99** USD (70% royalty option) |
-| Delivery fee (est.) | **$0.02** (EPUB 161,391 bytes ≈ 0.15 MB × $0.15/MB) |
+| Delivery fee (est.) | **$0.02** (EPUB 162,880 bytes ≈ 0.16 MB × $0.15/MB) |
 | Royalty (est.) | 0.70 × 3.99 − 0.02 = **$2.77** per sale on Amazon.com |
 | KDP Select | **OFF recommended** (same as Tidewhistle) so Google Play can auto-narrate later |
 
@@ -138,12 +138,13 @@ In the online Previewer (and on your phone after publishing):
 | andirons | AND-eye-urns |
 | emery | EM-uh-ree |
 | ex libris | ex LEE-bris |
-| satnav | SAT-nav |
-| millilitres | MILL-ih-lee-ters |
+| milliliters | MILL-ih-lee-ters |
 
 The framing village is **Candlewick Hollow** (imaginary). Ordinary English object names need no special marks.
 
 ## 7. Audio (Sunday routine)
+
+Full narration plan, platform rules (re-checked 2026-12-20) and a sample of Round One (Riddles One through Four): [audio/README.md](audio/README.md).
 
 - **Virtual Voice** (Audible, Amazon-only): once the ebook is live, look on your KDP Bookshelf for **"Add Audible audiobook with virtual voice"** (invite-only).
 - **Google Play auto-narration**: only if the ebook is **not** in KDP Select — keep Select **OFF**.

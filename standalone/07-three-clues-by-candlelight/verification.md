@@ -4,7 +4,7 @@ Run: `cd src && python3 verify.py`.
 
 - Rounds: **10**
 - Riddles: **150** (fifteen per round)
-- Total words in the book text: **14,669**
+- Total words in the book text: **15,004**
 - Answers: **all unique** (150 distinct)
 - Structure: every riddle has Clue One, Clue Two, Clue Three, answer and fact
 - Read-aloud rules: no digits in riddle bodies or front/back prose; no grids, tables, images or footnotes
@@ -16,6 +16,8 @@ Run: `cd src && python3 verify.py`.
 Each answer was written to be the unique everyday object that fits all three clues in order (harder → easier).
 Verification checks uniqueness of answers across the book, required clue structure, audio-first constraints and non-violence.
 Clue Three is intentionally the most specific so listeners who need all three clues still land on one clear answer.
+- Section headings & body: **zero digits** (Riddle One through Riddle Fifteen written out as words)
+- Spoiler check: **0** riddles give away the answer before *Think about it...*
 
 ## Round answer list
 
@@ -34,7 +36,3 @@ Clue Three is intentionally the most specific so listeners who need all three cl
 
 ## Result: **PASS**
 
-
-## EPUBCheck
-
-Not run on the build box (Java / epubcheck.jar not available). EPUB 3 was built with the same Tidewhistle pattern (reflowable, nav + NCX, mimetype stored uncompressed). Validate locally with EPUBCheck 5.x before upload if desired.

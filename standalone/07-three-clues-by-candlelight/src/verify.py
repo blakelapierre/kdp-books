@@ -132,6 +132,31 @@ def main():
     lines.append("Each answer was written to be the unique everyday object that fits all three clues in order (harder → easier).")
     lines.append("Verification checks uniqueness of answers across the book, required clue structure, audio-first constraints and non-violence.")
     lines.append("Clue Three is intentionally the most specific so listeners who need all three clues still land on one clear answer.")
+    # Listening-proofread checks: zero digits anywhere in sections (including Riddle headings) and no answer-in-clue spoilers
+    sec_digits = []
+    for sid, h, blocks in book.sections():
+        if DIGITS.search(h):
+            sec_digits.append(f"{sid} heading: {h}")
+        for kind, text in blocks:
+            if DIGITS.search(text):
+                sec_digits.append(f"{sid} {kind}: {text[:50]}")
+    if sec_digits:
+        ok = False; lines.append(f"- FAIL: digits found in sections: {sec_digits[:8]}")
+    else:
+        lines.append("- Section headings & body: **zero digits** (Riddle One through Riddle Fifteen written out as words)")
+
+    spoilers = []
+    for ri, rnd in enumerate(rounds, 1):
+        for j, r in enumerate(rnd["riddles"], 1):
+            ans_clean = re.sub(r"^(A|An|The)\s+", "", r["answer"], flags=re.I).strip()
+            for k in ("scene", "clue1", "clue2", "clue3"):
+                if re.search(r"\b" + re.escape(ans_clean) + r"\b", r[k], re.I):
+                    spoilers.append(f"R{ri}.{j}.{k} ({r['answer']})")
+    if spoilers:
+        ok = False; lines.append(f"- FAIL: answer appears verbatim in clue/scene: {spoilers[:10]}")
+    else:
+        lines.append("- Spoiler check: **0** riddles give away the answer before *Think about it...*")
+
     lines.append("")
     lines.append("## Round answer list")
     lines.append("")
