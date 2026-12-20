@@ -1,6 +1,6 @@
 # Catalog promo Shorts status
 
-Updated 2026-12-20 (PT), Batch 3 added (rows 25–32); first pass of "promo Shorts for all books" (Blake, Dec 20: "start making ad videos for all of our books to post to tik tok and youtube shorts" … "publish them as soon as they are done").
+Updated 2026-12-20 (PT), Batch 4 (final) added (rows 33–41): every finished book now has a promo Short. Earlier: Batch 3 added (rows 25–32); first pass of "promo Shorts for all books" (Blake, Dec 20: "start making ad videos for all of our books to post to tik tok and youtube shorts" … "publish them as soon as they are done").
 
 Status key: **Posted** = live on YouTube Shorts and TikTok · **Rendered/Queued** = MP4 rendered in /workspace/book-promos/ (never committed) and queued in [queue.tsv](queue.tsv), not posted yet · **Remaining** = no promo Short yet.
 
@@ -9,8 +9,8 @@ Live status comes from [../sales-history.md](../sales-history.md) (10 books trac
 ## Summary
 - Books in the catalog: 34 folders (18 finished Frostwood books + unfinished Frostwood 12, 15 standalones + unfinished standalone 16).
 - Books with promo Shorts already **posted**: 7 (Thief, Express, Bridges, Porch Swing, Stories We Keep, Tidewhistle, Advent Clock).
-- Books with promos **rendered/queued, not posted**: Thief top-hat P1/P2 (rows 12–13), Batch 1 (rows 14–19), Batch 2 (rows 20–24), and Batch 3 (rows 25–32: Riddles by the Frostwood Fire, Fireside Cryptograms, Logic on Lantern Lane, Two Cups of Tea, Twenty-Four Nights at the Christmas Post, Clues Between the Shelves, The Frostwood Sketchbook, The Lockboxes of Frostwood).
-- Books with **no promo yet**: 9 finished Frostwood books (10, 11, 13–19; all finished standalones are now done), plus 2 unfinished books (Frostwood 12 and standalone 16).
+- Books with promos **rendered/queued, not posted**: Thief top-hat P1/P2 (rows 12–13), Batch 1 (rows 14–19), Batch 2 (rows 20–24), Batch 3 (rows 25–32: Riddles by the Frostwood Fire, Fireside Cryptograms, Logic on Lantern Lane, Two Cups of Tea, Twenty-Four Nights at the Christmas Post, Clues Between the Shelves, The Frostwood Sketchbook, The Lockboxes of Frostwood), and Batch 4 (rows 33–41: Snow Paths, Chimneys, The Fibbers, The Icicles, Side by Side, The Quilts, Frosted Windows, The Scales, Lantern Walks).
+- Books with **no promo yet**: none of the finished books. **Coverage: 32 of 32 finished books have a promo Short** (7 posted, 25 rendered/queued). Only the 2 unfinished books are left: Frostwood 12 *The Frostwood Ledger* and standalone 16 *Quiet Hour Acrostics*, both skipped until their builds finish.
 
 ## Frostwood series
 
@@ -25,16 +25,16 @@ Live status comes from [../sales-history.md](../sales-history.md) (10 books trac
 | 07 | Bridges of Frostwood | Paperback | Live | B0HN6JKQQV | bridges-of-frostwood (row 7) | Posted |
 | 08 | Fences of Frostwood | Hardcover | Live | B0HQK22FVN | fences-of-frostwood (row 18) | Rendered/Queued |
 | 09 | The Lockboxes of Frostwood | Kindle | Not live | — | lockboxes-of-frostwood (row 32) | Rendered/Queued (unpublished; add link once live) |
-| 10 | Snow Paths of Frostwood | Paperback | Not live | — | — | Remaining |
-| 11 | Chimneys of Frostwood | Hardcover | Not live | — | — | Remaining |
+| 10 | Snow Paths of Frostwood | Paperback | Not live | — | snow-paths-of-frostwood (row 33) | Rendered/Queued (unpublished; add link once live) |
+| 11 | Chimneys of Frostwood | Hardcover | Not live | — | chimneys-of-frostwood (row 34) | Rendered/Queued (unpublished; add link once live) |
 | 12 | The Frostwood Ledger | — | Unfinished build | — | — | Skip until finished |
-| 13 | The Fibbers of Frostwood | Kindle | Not live | — | — | Remaining |
-| 14 | The Icicles of Frostwood | Paperback | Not live | — | — | Remaining |
-| 15 | Side by Side in Frostwood | Kindle | Not live | — | — | Remaining |
-| 16 | The Quilts of Frostwood | Hardcover | Not live | — | — | Remaining |
-| 17 | Frosted Windows of Frostwood | Paperback | Not live | — | — | Remaining |
-| 18 | The Scales of Frostwood | Kindle | Not live | — | — | Remaining |
-| 19 | Lantern Walks of Frostwood | Hardcover | Not live | — | — | Remaining |
+| 13 | The Fibbers of Frostwood | Kindle | Not live | — | the-fibbers-of-frostwood (row 35) | Rendered/Queued (unpublished; add link once live) |
+| 14 | The Icicles of Frostwood | Paperback | Not live | — | icicles-of-frostwood (row 36) | Rendered/Queued (unpublished; add link once live) |
+| 15 | Side by Side in Frostwood | Kindle | Not live | — | side-by-side-in-frostwood (row 37) | Rendered/Queued (unpublished; add link once live) |
+| 16 | The Quilts of Frostwood | Hardcover | Not live | — | the-quilts-of-frostwood (row 38) | Rendered/Queued (unpublished; add link once live) |
+| 17 | Frosted Windows of Frostwood | Paperback | Not live | — | frosted-windows-of-frostwood (row 39) | Rendered/Queued (unpublished; add link once live) |
+| 18 | The Scales of Frostwood | Kindle | Not live | — | the-scales-of-frostwood (row 40) | Rendered/Queued (unpublished; add link once live) |
+| 19 | Lantern Walks of Frostwood | Hardcover | Not live | — | lantern-walks-of-frostwood (row 41) | Rendered/Queued (unpublished; add link once live) |
 | — | Series roundup "Welcome to Frostwood" | — | — | links B0HLMMS675 | frostwood-winter-trio (row 15) | Rendered/Queued (best Dec 26–Jan 10) |
 
 ## Standalone books
@@ -79,17 +79,20 @@ Live status comes from [../sales-history.md](../sales-history.md) (10 books trac
 | 31 | frostwood-sketchbook | The Frostwood Sketchbook (Frostwood 6, paperback) | promo-frostwood-sketchbook.mp4 | 45.4 s | Example 8×8 Nonogram "A Little Cottage" |
 | 32 | lockboxes-of-frostwood | The Lockboxes of Frostwood (Frostwood 9, Kindle) | promo-lockboxes-of-frostwood.mp4 | 56.0 s | Puzzle #1 (code 671, boot-room bench at The Lodge, star chart) |
 
-## Batch 4 remaining (9 finished Frostwood books)
-All finished standalone books now have rendered promo Shorts. Remaining finished unpublished books (skipping unfinished Frostwood 12 and standalone 16):
-- Frostwood 10: Snow Paths of Frostwood (paperback)
-- Frostwood 11: Chimneys of Frostwood (hardcover)
-- Frostwood 13: The Fibbers of Frostwood (Kindle)
-- Frostwood 14: The Icicles of Frostwood (paperback)
-- Frostwood 15: Side by Side in Frostwood (Kindle)
-- Frostwood 16: The Quilts of Frostwood (hardcover)
-- Frostwood 17: Frosted Windows of Frostwood (paperback)
-- Frostwood 18: The Scales of Frostwood (Kindle)
-- Frostwood 19: Lantern Walks of Frostwood (hardcover)
+## Batch 4 (done 2026-12-20, final batch): Frostwood 10, 11, 13–19, rows 33–41
+| Row | Name | Book | MP4 (in /workspace/book-promos/, not committed) | Length | Source |
+|---|---|---|---|---|---|
+| 33 | snow-paths-of-frostwood | Snow Paths of Frostwood (Frostwood 10, paperback) | promo-snow-paths-of-frostwood.mp4 | 54.5 s | Worked example 5×5 Nurikabe map (data.json Example) |
+| 34 | chimneys-of-frostwood | Chimneys of Frostwood (Frostwood 11, hardcover) | promo-chimneys-of-frostwood.mp4 | 55.2 s | Worked example 4×4 Skyscrapers map (data.json Example) |
+| 35 | the-fibbers-of-frostwood | The Fibbers of Frostwood (Frostwood 13, Kindle) | promo-the-fibbers-of-frostwood.mp4 | 65.1 s | Game No. 1: Clara, Greta, Viggo (answer: Greta is the fibber) |
+| 36 | icicles-of-frostwood | The Icicles of Frostwood (Frostwood 14, paperback) | promo-icicles-of-frostwood.mp4 | 54.9 s | Worked example 4×4 Futoshiki grid (data.json Example) |
+| 37 | side-by-side-in-frostwood | Side by Side in Frostwood (Frostwood 15, Kindle) | promo-side-by-side-in-frostwood.mp4 | 53.2 s | Puzzle No. 1: rooms along the upstairs hall (1 Sam · 2 Uma · 3 Ada · 4 Bram) |
+| 38 | the-quilts-of-frostwood | The Quilts of Frostwood (Frostwood 16, hardcover) | promo-the-quilts-of-frostwood.mp4 | 50.9 s | Worked example 5×5 Shikaku quilt (data.json Example) |
+| 39 | frosted-windows-of-frostwood | Frosted Windows of Frostwood (Frostwood 17, paperback) | promo-frosted-windows-of-frostwood.mp4 | 60.8 s | Worked example 5×5 Hitori window (data.json Example) |
+| 40 | the-scales-of-frostwood | The Scales of Frostwood (Frostwood 18, Kindle) | promo-the-scales-of-frostwood.mp4 | 49.8 s | Puzzle No. 1: jam jars and biscuits (jam jar 6 oz, biscuit 5 oz) |
+| 41 | lantern-walks-of-frostwood | Lantern Walks of Frostwood (Frostwood 19, hardcover) | promo-lantern-walks-of-frostwood.mp4 | 55.6 s | Worked example 5×5 Masyu map (data.json Example) |
+
+Skipped: Frostwood 12 *The Frostwood Ledger* and standalone 16 *Quiet Hour Acrostics* (unfinished builds). All 9 are unpublished, so each stays queued until its Amazon listing is live; then add the ASIN to the post file and queue row before posting.
 
 For any book published Dec 20, add its ASIN to the post file and queue row once the listing is live.
 
