@@ -47,7 +47,7 @@ Live status comes from [../sales-history.md](../sales-history.md) (10 books trac
 | 04 | Logic on Lantern Lane | Paperback | Not live | — | logic-on-lantern-lane (row 27) | Rendered/Queued (unpublished; add link once live) |
 | 05 | Porch Swing Crosswords | Paperback | Live | B0HN6QXPFG | porch-swing-crosswords (row 8) | Posted |
 | 06 | Stories We Keep | Hardcover | Live | B0HN6TSN7T | stories-we-keep (row 9) | Posted |
-| 07 | Three Clues by Candlelight | Kindle | Published Dec 20 (per Blake) | not recorded yet | three-clues-by-candlelight (row 21) | Rendered/Queued (add link once ASIN known) |
+| 07 | Three Clues by Candlelight | Kindle | Live | B0HX26LMHW | three-clues-by-candlelight (row 21) | YouTube posted · TikTok queued |
 | 08 | Window Seat Codewords | Paperback | Live | B0HX213VHD | window-seat-codewords (row 19) | YouTube posted · TikTok queued |
 | 09 | Two Cups of Tea | Hardcover | Not published (Blake, Dec 20) | — | two-cups-of-tea (row 28) | Rendered/Queued (unpublished; add link once live) |
 | 10 | The Backseat Detectives | Kindle | Live | B0HX1QZBJQ | the-backseat-detectives (row 22) | YouTube posted · TikTok queued |
