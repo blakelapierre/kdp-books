@@ -20,3 +20,4 @@ Folders are numbered `NN-<book-slug>` in creation order; a new book gets the nex
 | *Window Seat Codewords*: 120 Cozy Codeword Puzzles for Adults (paperback) | 154 | $9.99 | $3.15 | [08-window-seat-codewords/](08-window-seat-codewords/) · [README](08-window-seat-codewords/README.md) |
 | *Twenty-Five Christmases*: A Family Christmas Memory Book to Fill In Year by Year (hardcover) | 132 | $19.99 | $4.76 | [12-twenty-five-christmases/](12-twenty-five-christmases/) · [README](12-twenty-five-christmases/README.md) |
 | *Clues Between the Shelves*: 28 Cozy Bookshop Mysteries to Solve by Ear (Kindle ebook, audio-first) | — (11,768 words) | $3.99 | $2.75 | [15-clues-between-the-shelves/](15-clues-between-the-shelves/) · [README](15-clues-between-the-shelves/README.md) |
+| *The Quiet Hour Acrostics*: 50 Cozy Crostic Puzzles for Adults (paperback) | 140 | $9.99 | $3.31 | [16-quiet-hour-acrostics/](16-quiet-hour-acrostics/) · [README](16-quiet-hour-acrostics/README.md) |

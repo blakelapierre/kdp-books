@@ -122,6 +122,7 @@ Current books:
 | *The Thimble Hill Word Search Mysteries*: 60 Cozy Word Search Puzzles with a Hidden Clue in Every Grid | Story-led hidden-message word searches (10 gentle village mysteries) | Draft, print-ready paperback. Not yet published or submitted to KDP | 118 | $9.99 | $3.58 | [11-thimble-hill-word-search-mysteries/README.md](standalone/11-thimble-hill-word-search-mysteries/README.md) |
 | *Overheard at Our House*: A Keepsake Journal of the Funny, Sweet and Surprising Things Our Kids Say (hardcover) | Kids'-quotes keepsake journal: 144 quote spaces (36 big story pages + 108 quick entries), 6 speaker cards, family dictionary, big questions, jokes, letter | Draft, print-ready **hardcover**. Not yet published or submitted to KDP | 108 | $16.99 | $3.39 | [14-overheard-at-our-house/README.md](standalone/14-overheard-at-our-house/README.md) |
 | *Clues Between the Shelves*: 28 Cozy Bookshop Mysteries to Solve by Ear (Kindle, audio-first) | Solve-it-yourself bookshop mini-mysteries + text logic (no grids) | Draft, ebook-ready. Not yet published or submitted to KDP | — (ebook, 11,768 words) | $3.99 | $2.75† | [15-clues-between-the-shelves/README.md](standalone/15-clues-between-the-shelves/README.md) |
+| *The Quiet Hour Acrostics*: 50 Cozy Crostic Puzzles for Adults (Gentle, Steady & Deep) | Acrostics (crostics): clued answers fill a numbered diagram that reveals an original cozy passage | Draft, print-ready paperback. Not yet published or submitted to KDP | 140 | $9.99 | $3.31 | [16-quiet-hour-acrostics/README.md](standalone/16-quiet-hour-acrostics/README.md) |
 
 All books are by Blake La Pierre and are 6 × 9 in (paperback or hardcover) with black ink on white paper. Every interior is illustrated with black-and-white ink drawings (frontispiece, title art, section openers and small vignettes).
 
@@ -385,6 +386,14 @@ python3 build.py           # -> ../standalone-12-twenty-five-christmases-interio
 python3 cover.py           # hardcover wrap -> ../standalone-12-twenty-five-christmases-cover.pdf, ../cover-info.json and ../tmp/cover-guides.pdf
 cd .. && python3 src/check_margins.py standalone-12-twenty-five-christmases-interior.pdf
 cd ../..
+
+# Standalone: The Quiet Hour Acrostics (paperback)
+cd standalone/16-quiet-hour-acrostics/src
+python3 verify.py     # independent check of all 50 puzzles + the worked example -> ../verification.md
+python3 build.py      # -> ../standalone-16-quiet-hour-acrostics-interior.pdf and ../build-info.json
+python3 cover.py      # -> ../standalone-16-quiet-hour-acrostics-cover.pdf
+cp ../standalone-16-quiet-hour-acrostics-interior.pdf ../interior-standalone-16-quiet-hour-acrostics.pdf; cp ../standalone-16-quiet-hour-acrostics-cover.pdf ../cover-standalone-16-quiet-hour-acrostics.pdf   # phone-friendly copies
+cd ../../..
 ```
 
 The fonts come from system paths: `/usr/share/fonts/truetype/sand-box/google/` (Crimson Text, Playfair Display SC, IBM Plex Sans Condensed) and DejaVu Sans. Change `G` in `build.py` if your fonts are somewhere else.
