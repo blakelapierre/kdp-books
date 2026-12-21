@@ -24,6 +24,7 @@ A copy-paste marketing kit for four cozy, non-violent KDP paperbacks. All four a
   - [Advent](a-plus/the-advent-clock/module-text.md)
 - 🎄 [holiday.md](holiday.md): Advent launch checklist, stocking-stuffer push, gift-guide copy, and pricing notes
 - 📱 [social/posts.md](social/posts.md): Reddit (with subreddit rules), Facebook groups, and Instagram
+- 🐦 [social/x-posts.md](social/x-posts.md): ready-to-paste X (Twitter) posts for all 16 published books, plus 3 roundups
 - 📌 [social/pinterest.md](social/pinterest.md): pin titles, descriptions and links, for the images in [social/pinterest/](social/pinterest/)
 - 🖨️ [social/samples/](social/samples/): free printable sample PDFs (US Letter, with answers)
   - [Thief](social/samples/frostwood-01-the-thief-stayed-the-night-sample.pdf)
