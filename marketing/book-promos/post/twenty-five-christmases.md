@@ -5,7 +5,7 @@
 - File: /workspace/book-promos/promo-twenty-five-christmases.mp4 (1080x1920, 43.5 s; not committed)
 - Source: Yearly questions for Christmases 1, 2, 9 and 25 from src/content.py; tidewhistle-video src/promo.py, Kokoro narration, rendered on the box
 - Part: single
-- YouTube: Altered/synthetic content (AI) = **Yes** · Made for kids = **No** · Shorts
+- YouTube: Altered/synthetic content (AI) = **Yes** · Made for kids = **No** · Shorts · https://youtube.com/shorts/sW893PbClc8
 
 ## YouTube title
 25 Christmases, kept year by year 🎄 A family memory book

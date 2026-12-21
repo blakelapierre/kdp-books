@@ -52,7 +52,7 @@ Live status comes from [../sales-history.md](../sales-history.md) (10 books trac
 | 09 | Two Cups of Tea | Hardcover | Not published (Blake, Dec 20) | — | two-cups-of-tea (row 28) | Rendered/Queued (unpublished; add link once live) |
 | 10 | The Backseat Detectives | Kindle | Live | B0HX1QZBJQ | the-backseat-detectives (row 22) | YouTube posted · TikTok queued |
 | 11 | The Thimble Hill Word Search Mysteries | Paperback | Live | B0HX1Z7FVD | thimble-hill-word-search-mysteries (row 20) | YouTube posted · TikTok queued |
-| 12 | Twenty-Five Christmases | Hardcover | Live | B0HX4MRDFN | twenty-five-christmases (row 23) | YouTube uploading · TikTok queued |
+| 12 | Twenty-Five Christmases | Hardcover | Live | B0HX4MRDFN | twenty-five-christmases (row 23) | YouTube posted · TikTok queued |
 | 13 | Twenty-Four Nights at the Christmas Post | Kindle | Not live | — | twenty-four-nights-at-the-christmas-post (row 29) | Rendered/Queued (unpublished; add link once live) |
 | 14 | Overheard at Our House | Hardcover | Live | B0HX1W77K8 | overheard-at-our-house (row 24) | YouTube posted · TikTok queued |
 | 15 | Clues Between the Shelves | Kindle | Not live | — | clues-between-the-shelves (row 30) | Rendered/Queued (unpublished; add link once live) |
