@@ -1309,3 +1309,18 @@ Public total **5152** views (**+6** vs 5146) on 80 posts. Movers: Advent Clock c
 TikTok Studio, last 7 days: video views **14** (−57, −80.3%), profile views **0** (−1), likes 0, comments none shown, shares 0, net followers 0. Traffic: Search 90%, For You 10%.
 Newest posts (Studio): Dec 4 Advent Clock catch-up 48 (0 likes, 1 comment), Tidewhistle book promo 0, Stories We Keep 91, C30 answer 80, C30 P1 106. All 15 newest are "Everyone"; none under review or Only me. 0 drafts.
 Part 2 / Part 1: C30 80/106 = 75%, C28 118/166 = 71%, C27 100/209 = 48%.
+
+## 2026-12-21, ~6:30 PM PT (YouTube Studio analytics + Data API; TikTok Studio analytics + public counts)
+
+Compared with the Dec 17 check. Google's sign-in verification is cleared, so YouTube Studio was readable again. Pulls in `/workspace/tidewhistle-stats/2026-12-21/`. New since Dec 17: 12 book-promo Shorts on YouTube (Dec 20–21) and the same 12 promo Shorts on TikTok (Dec 20, 3:16–3:21 PM PT, plus Twenty-Five Christmases and Three Clues by Candlelight on Dec 21, ~3:18–3:21 PM PT).
+
+### YouTube
+Channel Shorts list: **3094** views (**+40** vs 3054) on 111 posts. All +40 came from the 12 new promo Shorts: Frostwood Express winter 9, top-hat P2 8, top-hat P1 7, Twenty-Five Christmases 6, Three Clues by Candlelight 6, Fences 3, Backseat Detectives 1, Window Seat / Overheard / Thimble Hill / Tents / Stars 0 each. None of the 99 older Shorts moved. Wide videos: **8058** (**+1** vs 8057) on 134; the +1 is Tidewhistle Case 13 wide (12). Tidewhistle wide case videos 58 across 27 (+1). Subscribers **30** (channel lifetime views 14,604).
+YouTube Studio, last 7 days (Dec 14–20; Dec 21 not counted yet): 27 views, 0.1 watch hours, 0 subscribers, 435 thumbnail impressions, 0.7% CTR. Traffic: Shorts feed 66.7%, YouTube search 14.8%, Other YouTube features 11.1%, Browse 3.7%, Channel pages 3.7%. Shorts only, last 7 days: 26 views. Last 28 days (Nov 23–Dec 20): 123 views, 0 subscribers. Shorts stayed to watch **20.0%** / swiped away 80.0% (28-day; not offered for 7 days); Shorts traffic 28-day: Shorts feed 73.7%, search 21.2%. All 12 new Shorts Public, no notices. New viewer comments since Dec 17: none.
+YouTube Part 2 / Part 1 (Shorts): top hat 8/7, prize cake 61/82 = 74%, prize marrow 8/35 = 23%, train track 7/47 = 15%. Unchanged from Dec 17.
+
+### TikTok (@shortmysterycases)
+Public total **5573** views (**+421** vs 5152) on 92 posts. New posts: Frostwood Express winter **97**, Tents **95**, Fences **94**, top-hat P2 **50**, top-hat P1 **46**, Stars 23, Three Clues by Candlelight 4, Twenty-Five Christmases 3, Window Seat / Thimble Hill / Backseat Detectives / Overheard 0 each. Older movers: Train Tracks 110 (+2), Bridges 73, Door 1 P1 113, C18 answer 30, C16 answer 102, C14 answer 73, Door 1 Short 34, C22 answer 6 (+1 each). Tidewhistle book promo still 0, Stories We Keep 91, Advent Clock catch-up 48. Followers **2**, likes **38**.
+TikTok Studio, last 7 days: video views **24** (+2, +9.1%), profile views 0, likes 0, comments none shown, shares 0, net followers 0. Traffic: For You 56.5%, Search 43.5% (queries include "glove in hand puzzles", "connections puzzle book", "logic complete the arrow"). The 7-day overview looks to lag the per-post counts, which already show ~412 views on the new posts.
+Newest posts (Studio): all 12 new posts are "Everyone"; none under review or Only me. 92 posts, 0 drafts. No new viewer comments.
+Part 2 / Part 1: top hat 50/46 (109%), C30 80/106 = 75%, C28 118/166 = 71%, C27 100/209 = 48%.
