@@ -1324,3 +1324,28 @@ Public total **5573** views (**+421** vs 5152) on 92 posts. New posts: Frostwood
 TikTok Studio, last 7 days: video views **24** (+2, +9.1%), profile views 0, likes 0, comments none shown, shares 0, net followers 0. Traffic: For You 56.5%, Search 43.5% (queries include "glove in hand puzzles", "connections puzzle book", "logic complete the arrow"). The 7-day overview looks to lag the per-post counts, which already show ~412 views on the new posts.
 Newest posts (Studio): all 12 new posts are "Everyone"; none under review or Only me. 92 posts, 0 drafts. No new viewer comments.
 Part 2 / Part 1: top hat 50/46 (109%), C30 80/106 = 75%, C28 118/166 = 71%, C27 100/209 = 48%.
+
+## 2026-12-24, ~6:30 PM PT (YouTube Studio analytics + Data API; TikTok Studio analytics + public counts)
+
+Compared with the Dec 21 check. Pulls in `/workspace/tidewhistle-stats/2026-12-24/`. Since Dec 21, 7 YouTube and 6 TikTok 0-view promo Shorts were deleted on Dec 22 and queued for spaced daily reposts (`marketing/book-promos/repost-queue.tsv`). Reposted so far (Dec 22–24): YouTube advent-clock (`SqJt7nT6ptU`), window-seat-codewords (`ugktevswiS0`), thimble-hill-word-search-mysteries (`0m2hPTSZbOg`); TikTok window-seat-codewords (`7722291120562015519`), thimble-hill-word-search-mysteries (`7722660170471410974`), the-backseat-detectives (`7723032747169631519`).
+
+### YouTube
+Channel Shorts list: **3134** views (**+40** vs 3094; public Data API) on 107 posts (7 deleted at 0 views, 3 reposted). Note: YouTube Studio list shows 12 views on Dec 24 thimble-hill repost vs 7 in the Data API (total ~3139 using Studio for that Short).
+New reposts (Studio list views; all were 0 before deletion): Window Seat Codewords **20**, Thimble Hill Word Search **12** (API 7), Advent Clock Door 1 P1 **2**.
+Movers among kept Shorts (API): Twenty-Five Christmases 10 (**+4**), Advent Door 1 P2 281 (**+2**), Fences of Frostwood 5 (**+2**), C30 answer 8 (**+1**), Three Clues by Candlelight 7 (**+1**), C28 P1 2 (**+1**). Unchanged recent promos: Frostwood Express winter 9, top-hat P2 8, top-hat P1 7, Backseat Detectives 1.
+Wide videos: **8060** (**+2** vs 8058) on 134; movers: Airgas operator 2730 (+1), Tidewhistle Case 13 wide 13 (+1). Tidewhistle wide case videos **59** across 27 (+1).
+Subscribers **30** (no change; channel lifetime views 14,653, +49 vs 14,604).
+YouTube Studio (data through Dec 23; Dec 24 not counted yet), last 7 days (Dec 17–23): **73** views (+46 vs Dec 14–20's 27), 0.2 watch hours, 0 subscribers, 470 thumbnail impressions, 0.9% CTR. Traffic (7d): Shorts feed 72.6%, YouTube search 11.0%, Browse features 6.8%, Other YouTube features 4.1%, External 4.1%, Channel pages 1.4%. Last 28 days (Nov 26–Dec 23): **167** views, 0.3 watch hours, 0 subscribers, 1,044 impressions, 0.7% CTR. 48-hour views: 41.
+Shorts tab: last 7 days **71** views (29 engaged views, 0 likes, 0 subs). Last 28 days **162** views (44 engaged views). Stayed to watch **25.5%** / swiped away 74.5% (28-day; up from 20.0% on Dec 21). Shorts traffic (28d): Shorts feed 75.3%, YouTube search 16.7%, Browse 2.5%, Other YouTube features 1.9%, External 1.9%. Average view duration not shown in the new Studio Channel insights view.
+Newest 10 Shorts (Studio): all Public, no restrictions/notices. New viewer comments since Dec 21: none.
+Broken pinned-comment links noted: `uZ4_xp544qE` (Door 1 P2) still links to deleted `RhjW9Z-PSVQ` (replaced by `SqJt7nT6ptU`), and `GwwT2qMGjYw` (cocoa tin P2) still links to deleted `9gm15mpmZmg` (queued for Dec 28).
+YouTube Part 2 / Part 1 (Shorts): top hat 8/7 (114%), prize cake 61/82 = 74%, prize marrow 8/35 = 23%, train track 7/47 = 15%, cinnamon buns 73/34, C30 P2 8 (no matching Short P1).
+
+### TikTok (@shortmysterycases)
+Public total **5860** views (**+287** vs 5573) on 89 posts (6 deleted at 0 views, 3 reposted).
+New reposts (all were 0 before deletion): Window Seat Codewords (Dec 22) **95** (2 likes), Thimble Hill Word Search (Dec 23) **25** (1 like), Backseat Detectives (Dec 24) **3**.
+Movers among kept posts: Three Clues by Candlelight 84 (**+80** vs 4, 1 like), Twenty-Five Christmases 82 (**+79** vs 3), Fences of Frostwood 97 (**+3** vs 94), Tidewhistle C13 colour P1 337 (**+1**), Advent Door 1 Short 35 (**+1**). Other recent promos unchanged: Frostwood Express winter 97, Tents 95, top-hat P2 50, top-hat P1 46, Stars 23, Stories We Keep 91, Advent Clock catch-up 48.
+Followers **2** (no change), lifetime likes **45** (+7 vs 38).
+TikTok Studio, last 7 days: video views **707** (+693, +4,950.0% vs prior 7d), profile views **1** (+1), likes **3** (+3), comments 0, shares 0, net followers 0, est. rewards $0.00. Traffic: **For You 97.9%**, Search 2.0%, Personal profile 0.1% (top queries: "Myster paperread paragraph who did what" 14.3%, "slitherlink" 14.3%, "luana and bruno detective answers on game" 7.1%, "walk two moons ar quiz answers" 7.1%, "connections puzzle book" 7.1%).
+Newest posts (Studio): 89 total, 0 drafts. All ~45 newest scrolled posts are "Everyone"; none stuck in review, Only me, or flagged. No new viewer comments since Dec 21 (only our own pinned Advent Clock reply).
+Part 2 / Part 1: top hat 50/46 (109%), C30 80/106 = 75%, C28 118/166 = 71%, C27 100/209 = 48%.
