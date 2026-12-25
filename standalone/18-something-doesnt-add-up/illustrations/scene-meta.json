@@ -1,0 +1,371 @@
+{
+  "example": {
+    "clue_bbox": [
+      90,
+      1060,
+      330,
+      1457
+    ],
+    "clue_fact": "umbrella_state"
+  },
+  "p01": {
+    "clue_bbox": [
+      490,
+      235,
+      710,
+      445
+    ],
+    "clue_fact": "clock_tower_time"
+  },
+  "p02": {
+    "clue_bbox": [
+      325,
+      280,
+      875,
+      585
+    ],
+    "clue_fact": "ground_surface"
+  },
+  "p03": {
+    "clue_bbox": [
+      889,
+      765,
+      993,
+      862
+    ],
+    "clue_fact": "candle_state"
+  },
+  "p04": {
+    "clue_bbox": [
+      96,
+      270,
+      324,
+      396
+    ],
+    "clue_fact": "shop_sign"
+  },
+  "p05": {
+    "clue_bbox": [
+      498,
+      768,
+      702,
+      844
+    ],
+    "clue_fact": "pie_state"
+  },
+  "p06": {
+    "clue_bbox": [
+      397,
+      180,
+      803,
+      637
+    ],
+    "clue_fact": "gate_state"
+  },
+  "p07": {
+    "clue_bbox": [
+      69,
+      119,
+      331,
+      393
+    ],
+    "clue_fact": "calendar_date"
+  },
+  "p08": {
+    "clue_bbox": [
+      320,
+      635,
+      545,
+      836
+    ],
+    "clue_fact": "teapot_state"
+  },
+  "p09": {
+    "clue_bbox": [
+      626,
+      892,
+      854,
+      1104
+    ],
+    "clue_fact": "bicycle_state"
+  },
+  "p10": {
+    "clue_bbox": [
+      536,
+      630,
+      664,
+      838
+    ],
+    "clue_fact": "vase_state"
+  },
+  "p11": {
+    "clue_bbox": [
+      325,
+      280,
+      875,
+      585
+    ],
+    "clue_fact": "footprints"
+  },
+  "p12": {
+    "clue_bbox": [
+      122,
+      119,
+      278,
+      401
+    ],
+    "clue_fact": "thermometer"
+  },
+  "p13": {
+    "clue_bbox": [
+      53,
+      113,
+      347,
+      407
+    ],
+    "clue_fact": "clock_time"
+  },
+  "p14": {
+    "clue_bbox": [
+      334,
+      708,
+      506,
+      838
+    ],
+    "clue_fact": "envelope_state"
+  },
+  "p15": {
+    "clue_bbox": [
+      461,
+      253,
+      739,
+      647
+    ],
+    "clue_fact": "fireplace_state"
+  },
+  "p16": {
+    "clue_bbox": [
+      490,
+      155,
+      760,
+      501
+    ],
+    "clue_fact": "birdcage_state"
+  },
+  "p17": {
+    "clue_bbox": [
+      421,
+      720,
+      779,
+      1030
+    ],
+    "clue_fact": "easel_state"
+  },
+  "p18": {
+    "clue_bbox": [
+      379,
+      119,
+      821,
+      371
+    ],
+    "clue_fact": "departure_board"
+  },
+  "p19": {
+    "clue_bbox": [
+      298,
+      676,
+      542,
+      840
+    ],
+    "clue_fact": "scale_state"
+  },
+  "p20": {
+    "clue_bbox": [
+      104,
+      198,
+      296,
+      346
+    ],
+    "clue_fact": "keys_state"
+  },
+  "p21": {
+    "clue_bbox": [
+      315,
+      630,
+      525,
+      840
+    ],
+    "clue_fact": "lamp_state"
+  },
+  "p22": {
+    "clue_bbox": [
+      728,
+      605,
+      832,
+      842
+    ],
+    "clue_fact": "candle_state"
+  },
+  "p23": {
+    "clue_bbox": [
+      90,
+      1060,
+      330,
+      1457
+    ],
+    "clue_fact": "umbrella_state"
+  },
+  "p24": {
+    "clue_bbox": [
+      104,
+      318,
+      316,
+      426
+    ],
+    "clue_fact": "shop_sign"
+  },
+  "p25": {
+    "clue_bbox": [
+      892,
+      120,
+      1108,
+      375
+    ],
+    "clue_fact": "radio_state"
+  },
+  "p26": {
+    "clue_bbox": [
+      86,
+      1129,
+      324,
+      1435
+    ],
+    "clue_fact": "potted_plant"
+  },
+  "p27": {
+    "clue_bbox": [
+      334,
+      708,
+      506,
+      838
+    ],
+    "clue_fact": "envelope_state"
+  },
+  "p28": {
+    "clue_bbox": [
+      31,
+      116,
+      389,
+      599
+    ],
+    "clue_fact": "window_weather"
+  },
+  "p29": {
+    "clue_bbox": [
+      154,
+      1244,
+      266,
+      1322
+    ],
+    "clue_fact": "cup_state"
+  },
+  "p30": {
+    "clue_bbox": [
+      114,
+      1207,
+      306,
+      1421
+    ],
+    "clue_fact": "basket_state"
+  },
+  "p31": {
+    "clue_bbox": [
+      53,
+      113,
+      347,
+      407
+    ],
+    "clue_fact": "clock_time"
+  },
+  "p32": {
+    "clue_bbox": [
+      116,
+      1146,
+      304,
+      1445
+    ],
+    "clue_fact": "coat_rack"
+  },
+  "p33": {
+    "clue_bbox": [
+      827,
+      144,
+      1153,
+      611
+    ],
+    "clue_fact": "bookshelf_state"
+  },
+  "p34": {
+    "clue_bbox": [
+      917,
+      674,
+      1073,
+      1176
+    ],
+    "clue_fact": "thermometer"
+  },
+  "p35": {
+    "clue_bbox": [
+      540,
+      660,
+      666,
+      842
+    ],
+    "clue_fact": "cup_state"
+  },
+  "p36": {
+    "clue_bbox": [
+      86,
+      1211,
+      342,
+      1453
+    ],
+    "clue_fact": "watering_can"
+  },
+  "p37": {
+    "clue_bbox": [
+      475,
+      1018,
+      725,
+      1140
+    ],
+    "clue_fact": "easel_state"
+  },
+  "p38": {
+    "clue_bbox": [
+      490,
+      235,
+      710,
+      445
+    ],
+    "clue_fact": "clock_tower_time"
+  },
+  "p39": {
+    "clue_bbox": [
+      81,
+      806,
+      311,
+      1050
+    ],
+    "clue_fact": "mailbox_state"
+  },
+  "p40": {
+    "clue_bbox": [
+      314,
+      734,
+      526,
+      838
+    ],
+    "clue_fact": "chess_state"
+  }
+}
