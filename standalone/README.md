@@ -21,3 +21,4 @@ Folders are numbered `NN-<book-slug>` in creation order; a new book gets the nex
 | *Twenty-Five Christmases*: A Family Christmas Memory Book to Fill In Year by Year (hardcover) | 132 | $19.99 | $4.76 | [12-twenty-five-christmases/](12-twenty-five-christmases/) · [README](12-twenty-five-christmases/README.md) |
 | *Clues Between the Shelves*: 28 Cozy Bookshop Mysteries to Solve by Ear (Kindle ebook, audio-first) | — (11,768 words) | $3.99 | $2.75 | [15-clues-between-the-shelves/](15-clues-between-the-shelves/) · [README](15-clues-between-the-shelves/README.md) |
 | *The Quiet Hour Acrostics*: 50 Cozy Crostic Puzzles for Adults (paperback) | 140 | $9.99 | $3.31 | [16-quiet-hour-acrostics/](16-quiet-hour-acrostics/) · [README](16-quiet-hour-acrostics/README.md) |
+| *Roots and Branches*: A Family Tree Keepsake to Fill In Together (hardcover) | 98 | $17.99 | $3.99 | [19-roots-and-branches/](19-roots-and-branches/) · [README](19-roots-and-branches/README.md) |
