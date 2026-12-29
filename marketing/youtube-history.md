@@ -1349,3 +1349,27 @@ Followers **2** (no change), lifetime likes **45** (+7 vs 38).
 TikTok Studio, last 7 days: video views **707** (+693, +4,950.0% vs prior 7d), profile views **1** (+1), likes **3** (+3), comments 0, shares 0, net followers 0, est. rewards $0.00. Traffic: **For You 97.9%**, Search 2.0%, Personal profile 0.1% (top queries: "Myster paperread paragraph who did what" 14.3%, "slitherlink" 14.3%, "luana and bruno detective answers on game" 7.1%, "walk two moons ar quiz answers" 7.1%, "connections puzzle book" 7.1%).
 Newest posts (Studio): 89 total, 0 drafts. All ~45 newest scrolled posts are "Everyone"; none stuck in review, Only me, or flagged. No new viewer comments since Dec 21 (only our own pinned Advent Clock reply).
 Part 2 / Part 1: top hat 50/46 (109%), C30 80/106 = 75%, C28 118/166 = 71%, C27 100/209 = 48%.
+
+## 2026-12-28, ~6:35 PM PT (YouTube Studio analytics + Data API; TikTok Studio analytics + public counts)
+
+Compared with the Dec 24 check. Pulls in `/workspace/tidewhistle-stats/2026-12-28/`. Since Dec 24 the spaced reposts continued and finished: YouTube overheard-at-our-house (`kZeABPqicu8`, Dec 25), stars-over-frostwood (`GRnbMBKOvjA`, Dec 26), tents-in-frostwood (`TZs70fQQ4IM`, Dec 27), frostwood-cocoa-tin (`HMtYOSXL8yg`, Dec 28, ~4:27 PM PT); TikTok overheard-at-our-house (`7723404137919958303`, Dec 25), tidewhistle book promo (`7723775504939027743`, Dec 26), frostwood-cocoa-tin-p2 (`7724145161889926414`, Dec 27). The pinned comments on Door 1 Part 2 (`uZ4_xp544qE`) and cocoa tin Part 2 (`GwwT2qMGjYw`) now point at the new reposts.
+
+### YouTube
+Channel Shorts list: **3178** views (**+44** vs 3134; public Data API) on 111 posts (4 reposted). Studio's Shorts list matches the Data API this time, including Thimble Hill at 16.
+New reposts (all were 0 before deletion): Overheard at Our House (Dec 25) **14**, Stars over Frostwood (Dec 26) **10**, Tents in Frostwood (Dec 27) **6**, cocoa tin Part 1 (Dec 28, ~2 hours old) **0**.
+Movers among kept Shorts: Thimble Hill Word Search 16 (**+9** vs 7), Fences of Frostwood 7 (**+2**), Window Seat Codewords 21 (**+1**), Advent Door 1 P2 282 (**+1**), cocoa tin P2 66 (**+1**). Unchanged: Advent Clock Door 1 P1 repost 2, Twenty-Five Christmases 10, Frostwood Express winter 9, top-hat P2 8, top-hat P1 7, Three Clues by Candlelight 7, Backseat Detectives 1.
+Wide videos (Videos tab): **8062** (**+2** vs 8060) on 134; movers: King R.O.K Show 99 (+1), Tidewhistle cinnamon buns wide 8 (+1). Tidewhistle wide case videos **60** across 27 (+1).
+Subscribers **30** (no change; channel lifetime views 14,705, +52 vs 14,653).
+YouTube Studio (data through Dec 27; Dec 28 not counted yet), last 7 days (Dec 21–27): **101** views (+28 vs Dec 17–23's 73), 0.2 watch hours, 0 subscribers, 380 thumbnail impressions, 0.8% CTR. Traffic (7d): Shorts feed 78.2%, YouTube search 9.9%, Browse features 5.9%, External 4.0%, Direct or unknown 1.0%, Other YouTube features 1.0%. Last 28 days (Nov 30–Dec 27): **216** views, 0.4 watch hours, 0 subscribers, 1,105 impressions, 0.7% CTR. 48-hour views: 23.
+Shorts: last 7 days **97** views (38 engaged views, 0 likes, 0 subs), average view duration **0:14**. Last 28 days **210** views (62 engaged views), average view duration 0:18. Stayed to watch **25.8%** / swiped away 74.2% (28-day; 25.5% on Dec 24). Shorts traffic (28d): Shorts feed 79.5%, YouTube search 13.3%, Browse 2.4%, Direct or unknown 1.4%, Other YouTube features 1.4%.
+Newest 15 Shorts (Studio): all Public, no restrictions/notices. New viewer comments since Dec 24: none.
+YouTube Part 2 / Part 1 (Shorts): top hat 8/7 (114%), prize cake 61/82 = 74%, prize marrow 8/35 = 23%, train track 7/47 = 15%, cinnamon buns 73/34. Cocoa tin P2 66 vs reposted P1 0 (too new) and the older cocoa tin Short 2. Door 1 P2 282 vs reposted Door 1 P1 2. Unchanged from Dec 24.
+
+### TikTok (@shortmysterycases)
+Public total **5957** views (**+97** vs 5860) on 92 posts (3 reposted).
+New reposts (all were 0 before deletion): cocoa tin Part 2 answer (Dec 27) **35**, Tidewhistle book promo (Dec 26) **19**, Overheard at Our House (Dec 25) **0**.
+Movers among kept posts: Backseat Detectives 30 (**+27** vs 3), Window Seat Codewords 98 (**+3** vs 95), C14 answer 75 (**+2**), and +1 each on spoons P1 184, C29 P1 114, Advent Door 1 word search 114, Train Tracks 111, C3 signed book P1 104, C16 answer 103, Fences 98, Tents 96, older solution post 95, Three Clues by Candlelight 85, Advent Door 1 Short 36. Thimble Hill Word Search unchanged at 25. Stars 23.
+Followers **2** (no change), lifetime likes **45** (no change).
+TikTok Studio, last 7 days (Dec 21–27): video views **783** (+76 vs the Dec 24 check's 707; Studio shows +759, +3,162.5% vs the prior 7 days), profile views **1**, likes **4** (+1 vs 3), comments none shown, shares 0, net followers 0, est. rewards $0.00. Traffic: **For You 93.5%**, Search 6.3%, Personal profile 0.3%. Top search queries: "24lik backdoor key" 8.7%, "Myster paperread paragraph who did what" 8.7%, "codeword puzzle book" 8.7%, "blue drums mystery solved" 4.3%, "luana and bruno detective game answers" 4.3%.
+Newest posts (Studio): 92 total, 0 drafts. Newest 15, including the three reposts, are "Everyone"; none stuck in review, Only me, or flagged. Overheard at Our House is public but still at 0 views. No new viewer comments since Dec 24 (only our own pinned Advent Clock comment).
+Part 2 / Part 1: top hat 50/46 (109%), C30 80/106 = 75%, C28 118/166 = 71%, C27 100/209 = 48%. Unchanged from Dec 24. Cocoa tin: older Part 1 82, reposted Part 2 answer 35.
