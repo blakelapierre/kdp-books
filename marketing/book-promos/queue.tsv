@@ -40,3 +40,41 @@ seq	name	book	asin	amazon_url	part	related_part2	file	yt_status	tt_status	yt_url
 39	frosted-windows-of-frostwood	Frosted Windows of Frostwood (Frostwood 17, paperback)			single		promo-frosted-windows-of-frostwood.mp4	queued	queued		
 40	the-scales-of-frostwood	The Scales of Frostwood (Frostwood 18, Kindle)			single		promo-the-scales-of-frostwood.mp4	queued	queued		
 41	lantern-walks-of-frostwood	Lantern Walks of Frostwood (Frostwood 19, hardcover)			single		promo-lantern-walks-of-frostwood.mp4	queued	queued		
+42	bridges-pond-p1	Bridges of Frostwood	B0HN6JKQQV	https://www.amazon.com/dp/B0HN6JKQQV	P1	bridges-pond-p2	promo-bridges-pond-p1.mp4	queued	queued		
+43	bridges-pond-p2	Bridges of Frostwood	B0HN6JKQQV	https://www.amazon.com/dp/B0HN6JKQQV	P2		promo-bridges-pond-p2.mp4	queued	queued		
+44	bridges-islands	Bridges of Frostwood	B0HN6JKQQV	https://www.amazon.com/dp/B0HN6JKQQV	single		promo-bridges-islands.mp4	queued	queued		
+45	stars-night-p1	Stars over Frostwood (Frostwood 3)	B0HQK44N59	https://www.amazon.com/dp/B0HQK44N59	P1	stars-night-p2	promo-stars-night-p1.mp4	queued	queued		
+46	stars-night-p2	Stars over Frostwood (Frostwood 3)	B0HQK44N59	https://www.amazon.com/dp/B0HQK44N59	P2		promo-stars-night-p2.mp4	queued	queued		
+47	stars-ten-seconds	Stars over Frostwood (Frostwood 3)	B0HQK44N59	https://www.amazon.com/dp/B0HQK44N59	single		promo-stars-ten-seconds.mp4	queued	queued		
+48	tents-campsite-p1	Tents in Frostwood (Frostwood 4)	B0HQK3S7WN	https://www.amazon.com/dp/B0HQK3S7WN	P1	tents-campsite-p2	promo-tents-campsite-p1.mp4	queued	queued		
+49	tents-campsite-p2	Tents in Frostwood (Frostwood 4)	B0HQK3S7WN	https://www.amazon.com/dp/B0HQK3S7WN	P2		promo-tents-campsite-p2.mp4	queued	queued		
+50	tents-ten-seconds	Tents in Frostwood (Frostwood 4)	B0HQK3S7WN	https://www.amazon.com/dp/B0HQK3S7WN	single		promo-tents-ten-seconds.mp4	queued	queued		
+51	fences-loop-p1	Fences of Frostwood (Frostwood 8)	B0HQK22FVN	https://www.amazon.com/dp/B0HQK22FVN	P1	fences-loop-p2	promo-fences-loop-p1.mp4	queued	queued		
+52	fences-loop-p2	Fences of Frostwood (Frostwood 8)	B0HQK22FVN	https://www.amazon.com/dp/B0HQK22FVN	P2		promo-fences-loop-p2.mp4	queued	queued		
+53	fences-ten-seconds	Fences of Frostwood (Frostwood 8)	B0HQK22FVN	https://www.amazon.com/dp/B0HQK22FVN	single		promo-fences-ten-seconds.mp4	queued	queued		
+54	window-seat-codeword-p1	Window Seat Codewords (standalone 08)	B0HX213VHD	https://www.amazon.com/dp/B0HX213VHD	P1	window-seat-codeword-p2	promo-window-seat-codeword-p1.mp4	queued	queued		
+55	window-seat-codeword-p2	Window Seat Codewords (standalone 08)	B0HX213VHD	https://www.amazon.com/dp/B0HX213VHD	P2		promo-window-seat-codeword-p2.mp4	queued	queued		
+56	window-seat-boy	Window Seat Codewords (standalone 08)	B0HX213VHD	https://www.amazon.com/dp/B0HX213VHD	single		promo-window-seat-boy.mp4	queued	queued		
+57	porch-swing-birds-p1	Porch Swing Crosswords	B0HN6QXPFG	https://www.amazon.com/dp/B0HN6QXPFG	P1	porch-swing-birds-p2	promo-porch-swing-birds-p1.mp4	queued	queued		
+58	porch-swing-birds-p2	Porch Swing Crosswords	B0HN6QXPFG	https://www.amazon.com/dp/B0HN6QXPFG	P2		promo-porch-swing-birds-p2.mp4	queued	queued		
+59	porch-swing-snow-day	Porch Swing Crosswords	B0HN6QXPFG	https://www.amazon.com/dp/B0HN6QXPFG	single		promo-porch-swing-snow-day.mp4	queued	queued		
+60	thimble-hill-ribbon-p1	The Thimble Hill Word Search Mysteries (standalone 11, paperback)	B0HX1Z7FVD	https://www.amazon.com/dp/B0HX1Z7FVD	P1	thimble-hill-ribbon-p2	promo-thimble-hill-ribbon-p1.mp4	queued	queued		
+61	thimble-hill-ribbon-p2	The Thimble Hill Word Search Mysteries (standalone 11, paperback)	B0HX1Z7FVD	https://www.amazon.com/dp/B0HX1Z7FVD	P2		promo-thimble-hill-ribbon-p2.mp4	queued	queued		
+62	thimble-hill-gnome	The Thimble Hill Word Search Mysteries (standalone 11, paperback)	B0HX1Z7FVD	https://www.amazon.com/dp/B0HX1Z7FVD	single		promo-thimble-hill-gnome.mp4	queued	queued		
+63	three-clues-umbrella-p1	Three Clues by Candlelight (standalone 07, Kindle)	B0HX26LMHW	https://www.amazon.com/dp/B0HX26LMHW	P1	three-clues-umbrella-p2	promo-three-clues-umbrella-p1.mp4	queued	queued		
+64	three-clues-umbrella-p2	Three Clues by Candlelight (standalone 07, Kindle)	B0HX26LMHW	https://www.amazon.com/dp/B0HX26LMHW	P2		promo-three-clues-umbrella-p2.mp4	queued	queued		
+65	three-clues-porch-light	Three Clues by Candlelight (standalone 07, Kindle)	B0HX26LMHW	https://www.amazon.com/dp/B0HX26LMHW	single		promo-three-clues-porch-light.mp4	queued	queued		
+66	backseat-sunglasses-p1	The Backseat Detectives (standalone 10, Kindle)	B0HX1QZBJQ	https://www.amazon.com/dp/B0HX1QZBJQ	P1	backseat-sunglasses-p2	promo-backseat-sunglasses-p1.mp4	queued	queued		
+67	backseat-sunglasses-p2	The Backseat Detectives (standalone 10, Kindle)	B0HX1QZBJQ	https://www.amazon.com/dp/B0HX1QZBJQ	P2		promo-backseat-sunglasses-p2.mp4	queued	queued		
+68	backseat-pink-mustache	The Backseat Detectives (standalone 10, Kindle)	B0HX1QZBJQ	https://www.amazon.com/dp/B0HX1QZBJQ	single		promo-backseat-pink-mustache.mp4	queued	queued		
+69	tidewhistle-locket-p1	Tea and Clues at Tidewhistle Cove	B0HNFZGV6T	https://www.amazon.com/dp/B0HNFZGV6T	P1	tidewhistle-locket-p2	promo-tidewhistle-locket-p1.mp4	queued	queued		
+70	tidewhistle-locket-p2	Tea and Clues at Tidewhistle Cove	B0HNFZGV6T	https://www.amazon.com/dp/B0HNFZGV6T	P2		promo-tidewhistle-locket-p2.mp4	queued	queued		
+71	stories-we-keep-pets	The Stories We Keep	B0HN6TSN7T	https://www.amazon.com/dp/B0HN6TSN7T	single		promo-stories-we-keep-pets.mp4	queued	queued		
+72	stories-we-keep-letter	The Stories We Keep	B0HN6TSN7T	https://www.amazon.com/dp/B0HN6TSN7T	single		promo-stories-we-keep-letter.mp4	queued	queued		
+73	stories-we-keep-first-job	The Stories We Keep	B0HN6TSN7T	https://www.amazon.com/dp/B0HN6TSN7T	single		promo-stories-we-keep-first-job.mp4	queued	queued		
+74	twenty-five-christmases-awake	Twenty-Five Christmases (standalone 12, hardcover)	B0HX4MRDFN	https://www.amazon.com/dp/B0HX4MRDFN	single		promo-twenty-five-christmases-awake.mp4	queued	queued		
+75	twenty-five-christmases-went-wrong	Twenty-Five Christmases (standalone 12, hardcover)	B0HX4MRDFN	https://www.amazon.com/dp/B0HX4MRDFN	single		promo-twenty-five-christmases-went-wrong.mp4	queued	queued		
+76	twenty-five-christmases-tradition	Twenty-Five Christmases (standalone 12, hardcover)	B0HX4MRDFN	https://www.amazon.com/dp/B0HX4MRDFN	single		promo-twenty-five-christmases-tradition.mp4	queued	queued		
+77	overheard-absolutely-sure	Overheard at Our House (standalone 14, hardcover)	B0HX1W77K8	https://www.amazon.com/dp/B0HX1W77K8	single		promo-overheard-absolutely-sure.mp4	queued	queued		
+78	overheard-back-seat	Overheard at Our House (standalone 14, hardcover)	B0HX1W77K8	https://www.amazon.com/dp/B0HX1W77K8	single		promo-overheard-back-seat.mp4	queued	queued		
+79	overheard-bedtime-question	Overheard at Our House (standalone 14, hardcover)	B0HX1W77K8	https://www.amazon.com/dp/B0HX1W77K8	single		promo-overheard-bedtime-question.mp4	queued	queued		
