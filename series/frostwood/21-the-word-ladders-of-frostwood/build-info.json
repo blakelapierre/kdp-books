@@ -1,0 +1,41 @@
+{
+  "title": "The Word Ladders of Frostwood",
+  "slug": "21-the-word-ladders-of-frostwood",
+  "format": "Kindle ebook (EPUB 3)",
+  "author": "Blake La Pierre",
+  "series": "A Frostwood Puzzle Book",
+  "series_number": 21,
+  "seed": 20261231,
+  "pythonhashseed": 0,
+  "total_puzzles": 120,
+  "counts": {
+    "Easy": 30,
+    "Medium": 30,
+    "Hard": 30,
+    "Expert": 30
+  },
+  "price_usd": 3.99,
+  "royalty_option": "70%",
+  "delivery_fee_usd_per_mb": 0.15,
+  "epub_bytes": 1080178,
+  "epub_mb": 1.030138,
+  "delivery_fee_exact_usd": 0.154521,
+  "delivery_fee_usd": 0.15,
+  "royalty_usd": 2.64,
+  "royalty_math": "0.70 \u00d7 3.99 \u2212 0.154521 = 2.638479",
+  "cover_px": [
+    1600,
+    2560
+  ],
+  "cover_bytes": 320268,
+  "files": {
+    "epub": "frostwood-21-the-word-ladders-of-frostwood.epub",
+    "cover": "frostwood-21-the-word-ladders-of-frostwood-cover.jpg",
+    "phone_copies": [
+      "ebook-frostwood-21-the-word-ladders-of-frostwood.epub",
+      "cover-frostwood-21-the-word-ladders-of-frostwood.jpg"
+    ]
+  },
+  "epubcheck": "PASS Messages: 0 fatals / 0 errors / 0 warnings / 0 infos",
+  "rebuild": "cd src && PYTHONHASHSEED=0 python3 master.py  (optional: EPUBCHECK_JAR=/path/epubcheck.jar JAVA=/path/java)"
+}

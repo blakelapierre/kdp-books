@@ -1,0 +1,4252 @@
+{
+  "title": "The Word Ladders of Frostwood",
+  "subtitle": "120 Cozy One-Letter-Change Word Puzzles for Kindle: Winter Word Games, Easy to Expert, with Tap-to-Jump Hints and Answers",
+  "author": "Blake La Pierre",
+  "seed": 20261231,
+  "total": 120,
+  "counts": {
+    "Easy": 30,
+    "Medium": 30,
+    "Hard": 30,
+    "Expert": 30
+  },
+  "example": {
+    "band": "Easy",
+    "start": "cold",
+    "end": "home",
+    "bank": [
+      "hold",
+      "hole",
+      "hope",
+      "role",
+      "sold"
+    ],
+    "path": [
+      "cold",
+      "hold",
+      "hole",
+      "home"
+    ],
+    "shortest": 3,
+    "branching": 5,
+    "steps": [
+      "COLD → HOLD: change letter 1, C to H.",
+      "HOLD → HOLE: change letter 4, D to E.",
+      "HOLE → HOME: change letter 3, L to M."
+    ],
+    "hint": "Begin by changing letter 1 of COLD, the C. Only one shortest ladder exists, and its first change is in that position.",
+    "num": 0,
+    "setting": "the lodge library"
+  },
+  "puzzles": [
+    {
+      "band": "Easy",
+      "start": "time",
+      "end": "here",
+      "bank": [
+        "hero",
+        "hire",
+        "tide",
+        "tire",
+        "wire"
+      ],
+      "path": [
+        "time",
+        "tire",
+        "hire",
+        "here"
+      ],
+      "shortest": 3,
+      "branching": 5,
+      "steps": [
+        "TIME → TIRE: change letter 3, M to R.",
+        "TIRE → HIRE: change letter 1, T to H.",
+        "HIRE → HERE: change letter 2, I to E."
+      ],
+      "hint": "Begin by changing letter 3 of TIME, the M. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 1,
+      "setting": "the lodge library"
+    },
+    {
+      "band": "Easy",
+      "start": "call",
+      "end": "film",
+      "bank": [
+        "fall",
+        "fill",
+        "mill",
+        "wall",
+        "will"
+      ],
+      "path": [
+        "call",
+        "fall",
+        "fill",
+        "film"
+      ],
+      "shortest": 3,
+      "branching": 4,
+      "steps": [
+        "CALL → FALL: change letter 1, C to F.",
+        "FALL → FILL: change letter 2, A to I.",
+        "FILL → FILM: change letter 4, L to M."
+      ],
+      "hint": "Begin by changing letter 1 of CALL, the C. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 2,
+      "setting": "the breakfast room"
+    },
+    {
+      "band": "Easy",
+      "start": "dish",
+      "end": "wipe",
+      "bank": [
+        "dash",
+        "disk",
+        "wash",
+        "wise",
+        "wish"
+      ],
+      "path": [
+        "dish",
+        "wish",
+        "wise",
+        "wipe"
+      ],
+      "shortest": 3,
+      "branching": 3,
+      "steps": [
+        "DISH → WISH: change letter 1, D to W.",
+        "WISH → WISE: change letter 4, H to E.",
+        "WISE → WIPE: change letter 3, S to P."
+      ],
+      "hint": "Begin by changing letter 1 of DISH, the D. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 3,
+      "setting": "the great hall at Frostwood Lodge"
+    },
+    {
+      "band": "Easy",
+      "start": "lake",
+      "end": "cars",
+      "bank": [
+        "cake",
+        "care",
+        "late",
+        "rare",
+        "take"
+      ],
+      "path": [
+        "lake",
+        "cake",
+        "care",
+        "cars"
+      ],
+      "shortest": 3,
+      "branching": 4,
+      "steps": [
+        "LAKE → CAKE: change letter 1, L to C.",
+        "CAKE → CARE: change letter 3, K to R.",
+        "CARE → CARS: change letter 4, E to S."
+      ],
+      "hint": "Begin by changing letter 1 of LAKE, the L. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 4,
+      "setting": "the lodge kitchen"
+    },
+    {
+      "band": "Easy",
+      "start": "cake",
+      "end": "cups",
+      "bank": [
+        "cape",
+        "caps",
+        "case",
+        "maps",
+        "take"
+      ],
+      "path": [
+        "cake",
+        "cape",
+        "caps",
+        "cups"
+      ],
+      "shortest": 3,
+      "branching": 4,
+      "steps": [
+        "CAKE → CAPE: change letter 3, K to P.",
+        "CAPE → CAPS: change letter 4, E to S.",
+        "CAPS → CUPS: change letter 2, A to U."
+      ],
+      "hint": "Begin by changing letter 3 of CAKE, the K. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 5,
+      "setting": "the sun room"
+    },
+    {
+      "band": "Easy",
+      "start": "wind",
+      "end": "song",
+      "bank": [
+        "find",
+        "king",
+        "ring",
+        "sing",
+        "wing"
+      ],
+      "path": [
+        "wind",
+        "wing",
+        "sing",
+        "song"
+      ],
+      "shortest": 3,
+      "branching": 5,
+      "steps": [
+        "WIND → WING: change letter 4, D to G.",
+        "WING → SING: change letter 1, W to S.",
+        "SING → SONG: change letter 2, I to O."
+      ],
+      "hint": "Begin by changing letter 4 of WIND, the D. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 6,
+      "setting": "the reading nook"
+    },
+    {
+      "band": "Easy",
+      "start": "lamp",
+      "end": "cake",
+      "bank": [
+        "came",
+        "camp",
+        "case",
+        "fame",
+        "take"
+      ],
+      "path": [
+        "lamp",
+        "camp",
+        "came",
+        "cake"
+      ],
+      "shortest": 3,
+      "branching": 4,
+      "steps": [
+        "LAMP → CAMP: change letter 1, L to C.",
+        "CAMP → CAME: change letter 4, P to E.",
+        "CAME → CAKE: change letter 3, M to K."
+      ],
+      "hint": "Begin by changing letter 1 of LAMP, the L. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 7,
+      "setting": "the lodge porch"
+    },
+    {
+      "band": "Easy",
+      "start": "wind",
+      "end": "wall",
+      "bank": [
+        "ball",
+        "mall",
+        "walk",
+        "wild",
+        "will"
+      ],
+      "path": [
+        "wind",
+        "wild",
+        "will",
+        "wall"
+      ],
+      "shortest": 3,
+      "branching": 3,
+      "steps": [
+        "WIND → WILD: change letter 3, N to L.",
+        "WILD → WILL: change letter 4, D to L.",
+        "WILL → WALL: change letter 2, I to A."
+      ],
+      "hint": "Begin by changing letter 3 of WIND, the N. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 8,
+      "setting": "the music room"
+    },
+    {
+      "band": "Easy",
+      "start": "leaf",
+      "end": "held",
+      "bank": [
+        "head",
+        "heal",
+        "hold",
+        "lead",
+        "lean"
+      ],
+      "path": [
+        "leaf",
+        "lead",
+        "head",
+        "held"
+      ],
+      "shortest": 3,
+      "branching": 4,
+      "steps": [
+        "LEAF → LEAD: change letter 4, F to D.",
+        "LEAD → HEAD: change letter 1, L to H.",
+        "HEAD → HELD: change letter 3, A to L."
+      ],
+      "hint": "Begin by changing letter 4 of LEAF, the F. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 9,
+      "setting": "the bakehouse"
+    },
+    {
+      "band": "Easy",
+      "start": "roll",
+      "end": "home",
+      "bank": [
+        "doll",
+        "hole",
+        "hope",
+        "poll",
+        "role"
+      ],
+      "path": [
+        "roll",
+        "role",
+        "hole",
+        "home"
+      ],
+      "shortest": 3,
+      "branching": 4,
+      "steps": [
+        "ROLL → ROLE: change letter 4, L to E.",
+        "ROLE → HOLE: change letter 1, R to H.",
+        "HOLE → HOME: change letter 3, L to M."
+      ],
+      "hint": "Begin by changing letter 4 of ROLL, the L. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 10,
+      "setting": "the sewing room"
+    },
+    {
+      "band": "Easy",
+      "start": "roll",
+      "end": "talk",
+      "bank": [
+        "call",
+        "poll",
+        "tall",
+        "toll",
+        "walk"
+      ],
+      "path": [
+        "roll",
+        "toll",
+        "tall",
+        "talk"
+      ],
+      "shortest": 3,
+      "branching": 4,
+      "steps": [
+        "ROLL → TOLL: change letter 1, R to T.",
+        "TOLL → TALL: change letter 2, O to A.",
+        "TALL → TALK: change letter 4, L to K."
+      ],
+      "hint": "Begin by changing letter 1 of ROLL, the R. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 11,
+      "setting": "the lodge library"
+    },
+    {
+      "band": "Easy",
+      "start": "hull",
+      "end": "mail",
+      "bank": [
+        "hall",
+        "main",
+        "mall",
+        "pull",
+        "tall"
+      ],
+      "path": [
+        "hull",
+        "hall",
+        "mall",
+        "mail"
+      ],
+      "shortest": 3,
+      "branching": 4,
+      "steps": [
+        "HULL → HALL: change letter 2, U to A.",
+        "HALL → MALL: change letter 1, H to M.",
+        "MALL → MAIL: change letter 3, L to I."
+      ],
+      "hint": "Begin by changing letter 2 of HULL, the U. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 12,
+      "setting": "the breakfast room"
+    },
+    {
+      "band": "Easy",
+      "start": "sent",
+      "end": "wait",
+      "bank": [
+        "send",
+        "tent",
+        "want",
+        "went",
+        "west"
+      ],
+      "path": [
+        "sent",
+        "went",
+        "want",
+        "wait"
+      ],
+      "shortest": 3,
+      "branching": 4,
+      "steps": [
+        "SENT → WENT: change letter 1, S to W.",
+        "WENT → WANT: change letter 2, E to A.",
+        "WANT → WAIT: change letter 3, N to I."
+      ],
+      "hint": "Begin by changing letter 1 of SENT, the S. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 13,
+      "setting": "the great hall at Frostwood Lodge"
+    },
+    {
+      "band": "Easy",
+      "start": "than",
+      "end": "coat",
+      "bank": [
+        "chat",
+        "cost",
+        "that",
+        "thin",
+        "what"
+      ],
+      "path": [
+        "than",
+        "that",
+        "chat",
+        "coat"
+      ],
+      "shortest": 3,
+      "branching": 4,
+      "steps": [
+        "THAN → THAT: change letter 4, N to T.",
+        "THAT → CHAT: change letter 1, T to C.",
+        "CHAT → COAT: change letter 2, H to O."
+      ],
+      "hint": "Begin by changing letter 4 of THAN, the N. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 14,
+      "setting": "the lodge kitchen"
+    },
+    {
+      "band": "Easy",
+      "start": "some",
+      "end": "hold",
+      "bank": [
+        "bold",
+        "fold",
+        "hood",
+        "sold",
+        "sole"
+      ],
+      "path": [
+        "some",
+        "sole",
+        "sold",
+        "hold"
+      ],
+      "shortest": 3,
+      "branching": 5,
+      "steps": [
+        "SOME → SOLE: change letter 3, M to L.",
+        "SOLE → SOLD: change letter 4, E to D.",
+        "SOLD → HOLD: change letter 1, S to H."
+      ],
+      "hint": "Begin by changing letter 3 of SOME, the M. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 15,
+      "setting": "the sun room"
+    },
+    {
+      "band": "Easy",
+      "start": "sing",
+      "end": "milk",
+      "bank": [
+        "link",
+        "sang",
+        "silk",
+        "sink",
+        "song"
+      ],
+      "path": [
+        "sing",
+        "sink",
+        "silk",
+        "milk"
+      ],
+      "shortest": 3,
+      "branching": 3,
+      "steps": [
+        "SING → SINK: change letter 4, G to K.",
+        "SINK → SILK: change letter 3, N to L.",
+        "SILK → MILK: change letter 1, S to M."
+      ],
+      "hint": "Begin by changing letter 4 of SING, the G. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 16,
+      "setting": "the reading nook"
+    },
+    {
+      "band": "Easy",
+      "start": "walk",
+      "end": "tape",
+      "bank": [
+        "cape",
+        "sale",
+        "tale",
+        "talk",
+        "type"
+      ],
+      "path": [
+        "walk",
+        "talk",
+        "tale",
+        "tape"
+      ],
+      "shortest": 3,
+      "branching": 3,
+      "steps": [
+        "WALK → TALK: change letter 1, W to T.",
+        "TALK → TALE: change letter 4, K to E.",
+        "TALE → TAPE: change letter 3, L to P."
+      ],
+      "hint": "Begin by changing letter 1 of WALK, the W. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 17,
+      "setting": "the lodge porch"
+    },
+    {
+      "band": "Easy",
+      "start": "hand",
+      "end": "back",
+      "bank": [
+        "band",
+        "bank",
+        "land",
+        "rank",
+        "sand"
+      ],
+      "path": [
+        "hand",
+        "band",
+        "bank",
+        "back"
+      ],
+      "shortest": 3,
+      "branching": 5,
+      "steps": [
+        "HAND → BAND: change letter 1, H to B.",
+        "BAND → BANK: change letter 4, D to K.",
+        "BANK → BACK: change letter 3, N to C."
+      ],
+      "hint": "Begin by changing letter 1 of HAND, the H. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 18,
+      "setting": "the music room"
+    },
+    {
+      "band": "Easy",
+      "start": "pine",
+      "end": "lake",
+      "bank": [
+        "cake",
+        "lane",
+        "line",
+        "make",
+        "take"
+      ],
+      "path": [
+        "pine",
+        "line",
+        "lane",
+        "lake"
+      ],
+      "shortest": 3,
+      "branching": 3,
+      "steps": [
+        "PINE → LINE: change letter 1, P to L.",
+        "LINE → LANE: change letter 2, I to A.",
+        "LANE → LAKE: change letter 3, N to K."
+      ],
+      "hint": "Begin by changing letter 1 of PINE, the P. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 19,
+      "setting": "the bakehouse"
+    },
+    {
+      "band": "Easy",
+      "start": "path",
+      "end": "make",
+      "bank": [
+        "date",
+        "lake",
+        "late",
+        "mate",
+        "math"
+      ],
+      "path": [
+        "path",
+        "math",
+        "mate",
+        "make"
+      ],
+      "shortest": 3,
+      "branching": 3,
+      "steps": [
+        "PATH → MATH: change letter 1, P to M.",
+        "MATH → MATE: change letter 4, H to E.",
+        "MATE → MAKE: change letter 3, T to K."
+      ],
+      "hint": "Begin by changing letter 1 of PATH, the P. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 20,
+      "setting": "the sewing room"
+    },
+    {
+      "band": "Easy",
+      "start": "road",
+      "end": "seal",
+      "bank": [
+        "heal",
+        "load",
+        "read",
+        "real",
+        "sell"
+      ],
+      "path": [
+        "road",
+        "read",
+        "real",
+        "seal"
+      ],
+      "shortest": 3,
+      "branching": 4,
+      "steps": [
+        "ROAD → READ: change letter 2, O to E.",
+        "READ → REAL: change letter 4, D to L.",
+        "REAL → SEAL: change letter 1, R to S."
+      ],
+      "hint": "Begin by changing letter 2 of ROAD, the O. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 21,
+      "setting": "the lodge library"
+    },
+    {
+      "band": "Easy",
+      "start": "code",
+      "end": "camp",
+      "bank": [
+        "cake",
+        "came",
+        "case",
+        "come",
+        "game"
+      ],
+      "path": [
+        "code",
+        "come",
+        "came",
+        "camp"
+      ],
+      "shortest": 3,
+      "branching": 3,
+      "steps": [
+        "CODE → COME: change letter 3, D to M.",
+        "COME → CAME: change letter 2, O to A.",
+        "CAME → CAMP: change letter 4, E to P."
+      ],
+      "hint": "Begin by changing letter 3 of CODE, the D. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 22,
+      "setting": "the breakfast room"
+    },
+    {
+      "band": "Easy",
+      "start": "sits",
+      "end": "legs",
+      "bank": [
+        "bits",
+        "gets",
+        "lets",
+        "sets",
+        "site"
+      ],
+      "path": [
+        "sits",
+        "sets",
+        "lets",
+        "legs"
+      ],
+      "shortest": 3,
+      "branching": 4,
+      "steps": [
+        "SITS → SETS: change letter 2, I to E.",
+        "SETS → LETS: change letter 1, S to L.",
+        "LETS → LEGS: change letter 3, T to G."
+      ],
+      "hint": "Begin by changing letter 2 of SITS, the I. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 23,
+      "setting": "the great hall at Frostwood Lodge"
+    },
+    {
+      "band": "Easy",
+      "start": "card",
+      "end": "same",
+      "bank": [
+        "cake",
+        "came",
+        "camp",
+        "care",
+        "hard"
+      ],
+      "path": [
+        "card",
+        "care",
+        "came",
+        "same"
+      ],
+      "shortest": 3,
+      "branching": 4,
+      "steps": [
+        "CARD → CARE: change letter 4, D to E.",
+        "CARE → CAME: change letter 3, R to M.",
+        "CAME → SAME: change letter 1, C to S."
+      ],
+      "hint": "Begin by changing letter 4 of CARD, the D. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 24,
+      "setting": "the lodge kitchen"
+    },
+    {
+      "band": "Easy",
+      "start": "face",
+      "end": "east",
+      "bank": [
+        "ease",
+        "fact",
+        "fast",
+        "last",
+        "pace"
+      ],
+      "path": [
+        "face",
+        "fact",
+        "fast",
+        "east"
+      ],
+      "shortest": 3,
+      "branching": 4,
+      "steps": [
+        "FACE → FACT: change letter 4, E to T.",
+        "FACT → FAST: change letter 3, C to S.",
+        "FAST → EAST: change letter 1, F to E."
+      ],
+      "hint": "Begin by changing letter 4 of FACE, the E. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 25,
+      "setting": "the sun room"
+    },
+    {
+      "band": "Easy",
+      "start": "bend",
+      "end": "seen",
+      "bank": [
+        "bond",
+        "seed",
+        "sees",
+        "send",
+        "tend"
+      ],
+      "path": [
+        "bend",
+        "send",
+        "seed",
+        "seen"
+      ],
+      "shortest": 3,
+      "branching": 5,
+      "steps": [
+        "BEND → SEND: change letter 1, B to S.",
+        "SEND → SEED: change letter 3, N to E.",
+        "SEED → SEEN: change letter 4, D to N."
+      ],
+      "hint": "Begin by changing letter 1 of BEND, the B. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 26,
+      "setting": "the reading nook"
+    },
+    {
+      "band": "Easy",
+      "start": "sing",
+      "end": "hand",
+      "bank": [
+        "band",
+        "king",
+        "sand",
+        "sang",
+        "song"
+      ],
+      "path": [
+        "sing",
+        "sang",
+        "sand",
+        "hand"
+      ],
+      "shortest": 3,
+      "branching": 5,
+      "steps": [
+        "SING → SANG: change letter 2, I to A.",
+        "SANG → SAND: change letter 4, G to D.",
+        "SAND → HAND: change letter 1, S to H."
+      ],
+      "hint": "Begin by changing letter 2 of SING, the I. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 27,
+      "setting": "the lodge porch"
+    },
+    {
+      "band": "Easy",
+      "start": "ring",
+      "end": "wild",
+      "bank": [
+        "kind",
+        "king",
+        "mind",
+        "wind",
+        "wing"
+      ],
+      "path": [
+        "ring",
+        "wing",
+        "wind",
+        "wild"
+      ],
+      "shortest": 3,
+      "branching": 4,
+      "steps": [
+        "RING → WING: change letter 1, R to W.",
+        "WING → WIND: change letter 4, G to D.",
+        "WIND → WILD: change letter 3, N to L."
+      ],
+      "hint": "Begin by changing letter 1 of RING, the R. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 28,
+      "setting": "the music room"
+    },
+    {
+      "band": "Easy",
+      "start": "test",
+      "end": "bell",
+      "bank": [
+        "belt",
+        "best",
+        "felt",
+        "tent",
+        "text"
+      ],
+      "path": [
+        "test",
+        "best",
+        "belt",
+        "bell"
+      ],
+      "shortest": 3,
+      "branching": 3,
+      "steps": [
+        "TEST → BEST: change letter 1, T to B.",
+        "BEST → BELT: change letter 3, S to L.",
+        "BELT → BELL: change letter 4, T to L."
+      ],
+      "hint": "Begin by changing letter 1 of TEST, the T. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 29,
+      "setting": "the bakehouse"
+    },
+    {
+      "band": "Easy",
+      "start": "main",
+      "end": "ball",
+      "bank": [
+        "bell",
+        "call",
+        "gain",
+        "mail",
+        "mall"
+      ],
+      "path": [
+        "main",
+        "mail",
+        "mall",
+        "ball"
+      ],
+      "shortest": 3,
+      "branching": 4,
+      "steps": [
+        "MAIN → MAIL: change letter 4, N to L.",
+        "MAIL → MALL: change letter 3, I to L.",
+        "MALL → BALL: change letter 1, M to B."
+      ],
+      "hint": "Begin by changing letter 4 of MAIN, the N. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 30,
+      "setting": "the sewing room"
+    },
+    {
+      "band": "Medium",
+      "start": "load",
+      "end": "near",
+      "bank": [
+        "gear",
+        "head",
+        "hear",
+        "lead",
+        "lean",
+        "loan",
+        "loud",
+        "wear"
+      ],
+      "path": [
+        "load",
+        "lead",
+        "head",
+        "hear",
+        "near"
+      ],
+      "shortest": 4,
+      "branching": 7,
+      "steps": [
+        "LOAD → LEAD: change letter 2, O to E.",
+        "LEAD → HEAD: change letter 1, L to H.",
+        "HEAD → HEAR: change letter 4, D to R.",
+        "HEAR → NEAR: change letter 1, H to N."
+      ],
+      "hint": "Begin by changing letter 2 of LOAD, the O. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 31,
+      "setting": "the village green"
+    },
+    {
+      "band": "Medium",
+      "start": "home",
+      "end": "post",
+      "bank": [
+        "hole",
+        "hope",
+        "pale",
+        "pile",
+        "pole",
+        "pose",
+        "role",
+        "sole"
+      ],
+      "path": [
+        "home",
+        "hole",
+        "pole",
+        "pose",
+        "post"
+      ],
+      "shortest": 4,
+      "branching": 8,
+      "steps": [
+        "HOME → HOLE: change letter 3, M to L.",
+        "HOLE → POLE: change letter 1, H to P.",
+        "POLE → POSE: change letter 3, L to S.",
+        "POSE → POST: change letter 4, E to T."
+      ],
+      "hint": "Begin by changing letter 3 of HOME, the M. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 32,
+      "setting": "the bakery"
+    },
+    {
+      "band": "Medium",
+      "start": "mail",
+      "end": "hand",
+      "bank": [
+        "mall",
+        "paid",
+        "rail",
+        "said",
+        "sail",
+        "sand",
+        "soil",
+        "tail"
+      ],
+      "path": [
+        "mail",
+        "sail",
+        "said",
+        "sand",
+        "hand"
+      ],
+      "shortest": 4,
+      "branching": 7,
+      "steps": [
+        "MAIL → SAIL: change letter 1, M to S.",
+        "SAIL → SAID: change letter 4, L to D.",
+        "SAID → SAND: change letter 3, I to N.",
+        "SAND → HAND: change letter 1, S to H."
+      ],
+      "hint": "Begin by changing letter 1 of MAIL, the M. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 33,
+      "setting": "the general store"
+    },
+    {
+      "band": "Medium",
+      "start": "gold",
+      "end": "salt",
+      "bank": [
+        "bold",
+        "role",
+        "sale",
+        "save",
+        "sold",
+        "sole",
+        "tale",
+        "told"
+      ],
+      "path": [
+        "gold",
+        "sold",
+        "sole",
+        "sale",
+        "salt"
+      ],
+      "shortest": 4,
+      "branching": 7,
+      "steps": [
+        "GOLD → SOLD: change letter 1, G to S.",
+        "SOLD → SOLE: change letter 4, D to E.",
+        "SOLE → SALE: change letter 2, O to A.",
+        "SALE → SALT: change letter 4, E to T."
+      ],
+      "hint": "Begin by changing letter 1 of GOLD, the G. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 34,
+      "setting": "the village library"
+    },
+    {
+      "band": "Medium",
+      "start": "book",
+      "end": "till",
+      "bank": [
+        "hook",
+        "roll",
+        "tall",
+        "told",
+        "toll",
+        "took",
+        "tool",
+        "will"
+      ],
+      "path": [
+        "book",
+        "took",
+        "tool",
+        "toll",
+        "till"
+      ],
+      "shortest": 4,
+      "branching": 7,
+      "steps": [
+        "BOOK → TOOK: change letter 1, B to T.",
+        "TOOK → TOOL: change letter 4, K to L.",
+        "TOOL → TOLL: change letter 3, O to L.",
+        "TOLL → TILL: change letter 2, O to I."
+      ],
+      "hint": "Begin by changing letter 1 of BOOK, the B. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 35,
+      "setting": "the wool shop"
+    },
+    {
+      "band": "Medium",
+      "start": "card",
+      "end": "lamp",
+      "bank": [
+        "came",
+        "camp",
+        "care",
+        "cars",
+        "cave",
+        "hard",
+        "rare",
+        "same"
+      ],
+      "path": [
+        "card",
+        "care",
+        "came",
+        "camp",
+        "lamp"
+      ],
+      "shortest": 4,
+      "branching": 7,
+      "steps": [
+        "CARD → CARE: change letter 4, D to E.",
+        "CARE → CAME: change letter 3, R to M.",
+        "CAME → CAMP: change letter 4, E to P.",
+        "CAMP → LAMP: change letter 1, C to L."
+      ],
+      "hint": "Begin by changing letter 4 of CARD, the D. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 36,
+      "setting": "the post office"
+    },
+    {
+      "band": "Medium",
+      "start": "path",
+      "end": "gave",
+      "bank": [
+        "date",
+        "game",
+        "gate",
+        "late",
+        "mate",
+        "math",
+        "save",
+        "wave"
+      ],
+      "path": [
+        "path",
+        "math",
+        "mate",
+        "gate",
+        "gave"
+      ],
+      "shortest": 4,
+      "branching": 8,
+      "steps": [
+        "PATH → MATH: change letter 1, P to M.",
+        "MATH → MATE: change letter 4, H to E.",
+        "MATE → GATE: change letter 1, M to G.",
+        "GATE → GAVE: change letter 3, T to V."
+      ],
+      "hint": "Begin by changing letter 1 of PATH, the P. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 37,
+      "setting": "the skating-pond kiosk"
+    },
+    {
+      "band": "Medium",
+      "start": "bear",
+      "end": "road",
+      "bank": [
+        "dear",
+        "head",
+        "heal",
+        "hear",
+        "held",
+        "read",
+        "wear",
+        "year"
+      ],
+      "path": [
+        "bear",
+        "hear",
+        "head",
+        "read",
+        "road"
+      ],
+      "shortest": 4,
+      "branching": 9,
+      "steps": [
+        "BEAR → HEAR: change letter 1, B to H.",
+        "HEAR → HEAD: change letter 4, R to D.",
+        "HEAD → READ: change letter 1, H to R.",
+        "READ → ROAD: change letter 2, E to O."
+      ],
+      "hint": "Begin by changing letter 1 of BEAR, the B. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 38,
+      "setting": "the toy maker's workshop"
+    },
+    {
+      "band": "Medium",
+      "start": "gold",
+      "end": "call",
+      "bank": [
+        "cold",
+        "hall",
+        "tail",
+        "talk",
+        "tall",
+        "till",
+        "told",
+        "toll"
+      ],
+      "path": [
+        "gold",
+        "told",
+        "toll",
+        "tall",
+        "call"
+      ],
+      "shortest": 4,
+      "branching": 8,
+      "steps": [
+        "GOLD → TOLD: change letter 1, G to T.",
+        "TOLD → TOLL: change letter 4, D to L.",
+        "TOLL → TALL: change letter 2, O to A.",
+        "TALL → CALL: change letter 1, T to C."
+      ],
+      "hint": "Begin by changing letter 1 of GOLD, the G. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 39,
+      "setting": "the village hall"
+    },
+    {
+      "band": "Medium",
+      "start": "rice",
+      "end": "wore",
+      "bank": [
+        "core",
+        "mice",
+        "nice",
+        "ride",
+        "rise",
+        "wide",
+        "wire",
+        "word"
+      ],
+      "path": [
+        "rice",
+        "ride",
+        "wide",
+        "wire",
+        "wore"
+      ],
+      "shortest": 4,
+      "branching": 6,
+      "steps": [
+        "RICE → RIDE: change letter 3, C to D.",
+        "RIDE → WIDE: change letter 1, R to W.",
+        "WIDE → WIRE: change letter 3, D to R.",
+        "WIRE → WORE: change letter 2, I to O."
+      ],
+      "hint": "Begin by changing letter 3 of RICE, the C. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 40,
+      "setting": "the flower shop"
+    },
+    {
+      "band": "Medium",
+      "start": "milk",
+      "end": "page",
+      "bank": [
+        "mile",
+        "pace",
+        "pale",
+        "palm",
+        "pile",
+        "pole",
+        "sale",
+        "wage"
+      ],
+      "path": [
+        "milk",
+        "mile",
+        "pile",
+        "pale",
+        "page"
+      ],
+      "shortest": 4,
+      "branching": 7,
+      "steps": [
+        "MILK → MILE: change letter 4, K to E.",
+        "MILE → PILE: change letter 1, M to P.",
+        "PILE → PALE: change letter 2, I to A.",
+        "PALE → PAGE: change letter 3, L to G."
+      ],
+      "hint": "Begin by changing letter 4 of MILK, the K. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 41,
+      "setting": "the village green"
+    },
+    {
+      "band": "Medium",
+      "start": "lake",
+      "end": "path",
+      "bank": [
+        "cake",
+        "lane",
+        "late",
+        "like",
+        "mate",
+        "math",
+        "rate",
+        "take"
+      ],
+      "path": [
+        "lake",
+        "late",
+        "mate",
+        "math",
+        "path"
+      ],
+      "shortest": 4,
+      "branching": 7,
+      "steps": [
+        "LAKE → LATE: change letter 3, K to T.",
+        "LATE → MATE: change letter 1, L to M.",
+        "MATE → MATH: change letter 4, E to H.",
+        "MATH → PATH: change letter 1, M to P."
+      ],
+      "hint": "Begin by changing letter 3 of LAKE, the K. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 42,
+      "setting": "the bakery"
+    },
+    {
+      "band": "Medium",
+      "start": "cold",
+      "end": "read",
+      "bank": [
+        "fold",
+        "gold",
+        "head",
+        "held",
+        "help",
+        "hold",
+        "hole",
+        "told"
+      ],
+      "path": [
+        "cold",
+        "hold",
+        "held",
+        "head",
+        "read"
+      ],
+      "shortest": 4,
+      "branching": 8,
+      "steps": [
+        "COLD → HOLD: change letter 1, C to H.",
+        "HOLD → HELD: change letter 2, O to E.",
+        "HELD → HEAD: change letter 3, L to A.",
+        "HEAD → READ: change letter 1, H to R."
+      ],
+      "hint": "Begin by changing letter 1 of COLD, the C. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 43,
+      "setting": "the general store"
+    },
+    {
+      "band": "Medium",
+      "start": "rice",
+      "end": "hill",
+      "bank": [
+        "hall",
+        "hull",
+        "mice",
+        "mile",
+        "mill",
+        "pile",
+        "ride",
+        "till"
+      ],
+      "path": [
+        "rice",
+        "mice",
+        "mile",
+        "mill",
+        "hill"
+      ],
+      "shortest": 4,
+      "branching": 6,
+      "steps": [
+        "RICE → MICE: change letter 1, R to M.",
+        "MICE → MILE: change letter 3, C to L.",
+        "MILE → MILL: change letter 4, E to L.",
+        "MILL → HILL: change letter 1, M to H."
+      ],
+      "hint": "Begin by changing letter 1 of RICE, the R. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 44,
+      "setting": "the village library"
+    },
+    {
+      "band": "Medium",
+      "start": "moon",
+      "end": "folk",
+      "bank": [
+        "fold",
+        "food",
+        "foot",
+        "fork",
+        "mood",
+        "noon",
+        "soon",
+        "wood"
+      ],
+      "path": [
+        "moon",
+        "mood",
+        "food",
+        "fold",
+        "folk"
+      ],
+      "shortest": 4,
+      "branching": 6,
+      "steps": [
+        "MOON → MOOD: change letter 4, N to D.",
+        "MOOD → FOOD: change letter 1, M to F.",
+        "FOOD → FOLD: change letter 3, O to L.",
+        "FOLD → FOLK: change letter 4, D to K."
+      ],
+      "hint": "Begin by changing letter 4 of MOON, the N. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 45,
+      "setting": "the wool shop"
+    },
+    {
+      "band": "Medium",
+      "start": "road",
+      "end": "mean",
+      "bank": [
+        "deal",
+        "head",
+        "lead",
+        "load",
+        "meal",
+        "read",
+        "real",
+        "seal"
+      ],
+      "path": [
+        "road",
+        "read",
+        "real",
+        "meal",
+        "mean"
+      ],
+      "shortest": 4,
+      "branching": 7,
+      "steps": [
+        "ROAD → READ: change letter 2, O to E.",
+        "READ → REAL: change letter 4, D to L.",
+        "REAL → MEAL: change letter 1, R to M.",
+        "MEAL → MEAN: change letter 4, L to N."
+      ],
+      "hint": "Begin by changing letter 2 of ROAD, the O. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 46,
+      "setting": "the post office"
+    },
+    {
+      "band": "Medium",
+      "start": "post",
+      "end": "file",
+      "bank": [
+        "nose",
+        "pile",
+        "poet",
+        "pole",
+        "poll",
+        "port",
+        "pose",
+        "role"
+      ],
+      "path": [
+        "post",
+        "pose",
+        "pole",
+        "pile",
+        "file"
+      ],
+      "shortest": 4,
+      "branching": 5,
+      "steps": [
+        "POST → POSE: change letter 4, T to E.",
+        "POSE → POLE: change letter 3, S to L.",
+        "POLE → PILE: change letter 2, O to I.",
+        "PILE → FILE: change letter 1, P to F."
+      ],
+      "hint": "Begin by changing letter 4 of POST, the T. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 47,
+      "setting": "the skating-pond kiosk"
+    },
+    {
+      "band": "Medium",
+      "start": "kind",
+      "end": "hill",
+      "bank": [
+        "find",
+        "hull",
+        "mill",
+        "well",
+        "wild",
+        "will",
+        "wind",
+        "wins"
+      ],
+      "path": [
+        "kind",
+        "wind",
+        "wild",
+        "will",
+        "hill"
+      ],
+      "shortest": 4,
+      "branching": 7,
+      "steps": [
+        "KIND → WIND: change letter 1, K to W.",
+        "WIND → WILD: change letter 3, N to L.",
+        "WILD → WILL: change letter 4, D to L.",
+        "WILL → HILL: change letter 1, W to H."
+      ],
+      "hint": "Begin by changing letter 1 of KIND, the K. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 48,
+      "setting": "the toy maker's workshop"
+    },
+    {
+      "band": "Medium",
+      "start": "days",
+      "end": "boss",
+      "bank": [
+        "base",
+        "bass",
+        "boys",
+        "pass",
+        "past",
+        "pays",
+        "rays",
+        "says"
+      ],
+      "path": [
+        "days",
+        "pays",
+        "pass",
+        "bass",
+        "boss"
+      ],
+      "shortest": 4,
+      "branching": 7,
+      "steps": [
+        "DAYS → PAYS: change letter 1, D to P.",
+        "PAYS → PASS: change letter 3, Y to S.",
+        "PASS → BASS: change letter 1, P to B.",
+        "BASS → BOSS: change letter 2, A to O."
+      ],
+      "hint": "Begin by changing letter 1 of DAYS, the D. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 49,
+      "setting": "the village hall"
+    },
+    {
+      "band": "Medium",
+      "start": "dish",
+      "end": "side",
+      "bank": [
+        "ride",
+        "rise",
+        "site",
+        "tide",
+        "wash",
+        "wide",
+        "wise",
+        "wish"
+      ],
+      "path": [
+        "dish",
+        "wish",
+        "wise",
+        "wide",
+        "side"
+      ],
+      "shortest": 4,
+      "branching": 7,
+      "steps": [
+        "DISH → WISH: change letter 1, D to W.",
+        "WISH → WISE: change letter 4, H to E.",
+        "WISE → WIDE: change letter 3, S to D.",
+        "WIDE → SIDE: change letter 1, W to S."
+      ],
+      "hint": "Begin by changing letter 1 of DISH, the D. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 50,
+      "setting": "the flower shop"
+    },
+    {
+      "band": "Medium",
+      "start": "meal",
+      "end": "wall",
+      "bank": [
+        "ball",
+        "fell",
+        "hall",
+        "heal",
+        "real",
+        "seal",
+        "sell",
+        "well"
+      ],
+      "path": [
+        "meal",
+        "seal",
+        "sell",
+        "well",
+        "wall"
+      ],
+      "shortest": 4,
+      "branching": 8,
+      "steps": [
+        "MEAL → SEAL: change letter 1, M to S.",
+        "SEAL → SELL: change letter 3, A to L.",
+        "SELL → WELL: change letter 1, S to W.",
+        "WELL → WALL: change letter 2, E to A."
+      ],
+      "hint": "Begin by changing letter 1 of MEAL, the M. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 51,
+      "setting": "the village green"
+    },
+    {
+      "band": "Medium",
+      "start": "goat",
+      "end": "bond",
+      "bank": [
+        "band",
+        "boat",
+        "bold",
+        "bolt",
+        "boot",
+        "coat",
+        "fold",
+        "told"
+      ],
+      "path": [
+        "goat",
+        "boat",
+        "bolt",
+        "bold",
+        "bond"
+      ],
+      "shortest": 4,
+      "branching": 7,
+      "steps": [
+        "GOAT → BOAT: change letter 1, G to B.",
+        "BOAT → BOLT: change letter 3, A to L.",
+        "BOLT → BOLD: change letter 4, T to D.",
+        "BOLD → BOND: change letter 3, L to N."
+      ],
+      "hint": "Begin by changing letter 1 of GOAT, the G. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 52,
+      "setting": "the bakery"
+    },
+    {
+      "band": "Medium",
+      "start": "nest",
+      "end": "boot",
+      "bank": [
+        "belt",
+        "best",
+        "bold",
+        "bolt",
+        "felt",
+        "foot",
+        "next",
+        "root"
+      ],
+      "path": [
+        "nest",
+        "best",
+        "belt",
+        "bolt",
+        "boot"
+      ],
+      "shortest": 4,
+      "branching": 5,
+      "steps": [
+        "NEST → BEST: change letter 1, N to B.",
+        "BEST → BELT: change letter 3, S to L.",
+        "BELT → BOLT: change letter 2, E to O.",
+        "BOLT → BOOT: change letter 3, L to O."
+      ],
+      "hint": "Begin by changing letter 1 of NEST, the N. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 53,
+      "setting": "the general store"
+    },
+    {
+      "band": "Medium",
+      "start": "days",
+      "end": "post",
+      "bank": [
+        "cast",
+        "pass",
+        "past",
+        "pays",
+        "poet",
+        "port",
+        "vast",
+        "ways"
+      ],
+      "path": [
+        "days",
+        "pays",
+        "pass",
+        "past",
+        "post"
+      ],
+      "shortest": 4,
+      "branching": 6,
+      "steps": [
+        "DAYS → PAYS: change letter 1, D to P.",
+        "PAYS → PASS: change letter 3, Y to S.",
+        "PASS → PAST: change letter 4, S to T.",
+        "PAST → POST: change letter 2, A to O."
+      ],
+      "hint": "Begin by changing letter 1 of DAYS, the D. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 54,
+      "setting": "the village library"
+    },
+    {
+      "band": "Medium",
+      "start": "then",
+      "end": "corn",
+      "bank": [
+        "chin",
+        "coin",
+        "than",
+        "thin",
+        "this",
+        "torn",
+        "twin",
+        "when"
+      ],
+      "path": [
+        "then",
+        "thin",
+        "chin",
+        "coin",
+        "corn"
+      ],
+      "shortest": 4,
+      "branching": 6,
+      "steps": [
+        "THEN → THIN: change letter 3, E to I.",
+        "THIN → CHIN: change letter 1, T to C.",
+        "CHIN → COIN: change letter 2, H to O.",
+        "COIN → CORN: change letter 3, I to R."
+      ],
+      "hint": "Begin by changing letter 3 of THEN, the E. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 55,
+      "setting": "the wool shop"
+    },
+    {
+      "band": "Medium",
+      "start": "shop",
+      "end": "flip",
+      "bank": [
+        "chin",
+        "chip",
+        "clip",
+        "ship",
+        "shoe",
+        "show",
+        "skip",
+        "stop"
+      ],
+      "path": [
+        "shop",
+        "ship",
+        "chip",
+        "clip",
+        "flip"
+      ],
+      "shortest": 4,
+      "branching": 5,
+      "steps": [
+        "SHOP → SHIP: change letter 3, O to I.",
+        "SHIP → CHIP: change letter 1, S to C.",
+        "CHIP → CLIP: change letter 2, H to L.",
+        "CLIP → FLIP: change letter 1, C to F."
+      ],
+      "hint": "Begin by changing letter 3 of SHOP, the O. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 56,
+      "setting": "the post office"
+    },
+    {
+      "band": "Medium",
+      "start": "dish",
+      "end": "rice",
+      "bank": [
+        "fish",
+        "nice",
+        "rich",
+        "rise",
+        "wipe",
+        "wise",
+        "wish",
+        "with"
+      ],
+      "path": [
+        "dish",
+        "wish",
+        "wise",
+        "rise",
+        "rice"
+      ],
+      "shortest": 4,
+      "branching": 6,
+      "steps": [
+        "DISH → WISH: change letter 1, D to W.",
+        "WISH → WISE: change letter 4, H to E.",
+        "WISE → RISE: change letter 1, W to R.",
+        "RISE → RICE: change letter 3, S to C."
+      ],
+      "hint": "Begin by changing letter 1 of DISH, the D. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 57,
+      "setting": "the skating-pond kiosk"
+    },
+    {
+      "band": "Medium",
+      "start": "went",
+      "end": "meal",
+      "bank": [
+        "cent",
+        "mean",
+        "seal",
+        "seat",
+        "sell",
+        "send",
+        "sent",
+        "tent"
+      ],
+      "path": [
+        "went",
+        "sent",
+        "seat",
+        "seal",
+        "meal"
+      ],
+      "shortest": 4,
+      "branching": 7,
+      "steps": [
+        "WENT → SENT: change letter 1, W to S.",
+        "SENT → SEAT: change letter 3, N to A.",
+        "SEAT → SEAL: change letter 4, T to L.",
+        "SEAL → MEAL: change letter 1, S to M."
+      ],
+      "hint": "Begin by changing letter 1 of WENT, the W. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 58,
+      "setting": "the toy maker's workshop"
+    },
+    {
+      "band": "Medium",
+      "start": "moon",
+      "end": "sold",
+      "bank": [
+        "bold",
+        "fold",
+        "held",
+        "hold",
+        "hole",
+        "hood",
+        "mood",
+        "sole"
+      ],
+      "path": [
+        "moon",
+        "mood",
+        "hood",
+        "hold",
+        "sold"
+      ],
+      "shortest": 4,
+      "branching": 7,
+      "steps": [
+        "MOON → MOOD: change letter 4, N to D.",
+        "MOOD → HOOD: change letter 1, M to H.",
+        "HOOD → HOLD: change letter 3, O to L.",
+        "HOLD → SOLD: change letter 1, H to S."
+      ],
+      "hint": "Begin by changing letter 4 of MOON, the N. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 59,
+      "setting": "the village hall"
+    },
+    {
+      "band": "Medium",
+      "start": "shoe",
+      "end": "chin",
+      "bank": [
+        "chip",
+        "clip",
+        "ship",
+        "shop",
+        "show",
+        "skip",
+        "stop",
+        "thin"
+      ],
+      "path": [
+        "shoe",
+        "shop",
+        "ship",
+        "chip",
+        "chin"
+      ],
+      "shortest": 4,
+      "branching": 6,
+      "steps": [
+        "SHOE → SHOP: change letter 4, E to P.",
+        "SHOP → SHIP: change letter 3, O to I.",
+        "SHIP → CHIP: change letter 1, S to C.",
+        "CHIP → CHIN: change letter 4, P to N."
+      ],
+      "hint": "Begin by changing letter 4 of SHOE, the E. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 60,
+      "setting": "the flower shop"
+    },
+    {
+      "band": "Hard",
+      "start": "bell",
+      "end": "pine",
+      "bank": [
+        "feel",
+        "fell",
+        "file",
+        "fill",
+        "film",
+        "fine",
+        "pink",
+        "pipe",
+        "sell",
+        "well",
+        "will"
+      ],
+      "path": [
+        "bell",
+        "fell",
+        "fill",
+        "file",
+        "fine",
+        "pine"
+      ],
+      "shortest": 5,
+      "branching": 10,
+      "steps": [
+        "BELL → FELL: change letter 1, B to F.",
+        "FELL → FILL: change letter 2, E to I.",
+        "FILL → FILE: change letter 4, L to E.",
+        "FILE → FINE: change letter 3, L to N.",
+        "FINE → PINE: change letter 1, F to P."
+      ],
+      "hint": "Begin by changing letter 1 of BELL, the B. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 61,
+      "setting": "Frostwood Station"
+    },
+    {
+      "band": "Hard",
+      "start": "hide",
+      "end": "post",
+      "bank": [
+        "hire",
+        "host",
+        "most",
+        "nose",
+        "poet",
+        "port",
+        "pose",
+        "ride",
+        "rise",
+        "role",
+        "rose"
+      ],
+      "path": [
+        "hide",
+        "ride",
+        "rise",
+        "rose",
+        "pose",
+        "post"
+      ],
+      "shortest": 5,
+      "branching": 8,
+      "steps": [
+        "HIDE → RIDE: change letter 1, H to R.",
+        "RIDE → RISE: change letter 3, D to S.",
+        "RISE → ROSE: change letter 2, I to O.",
+        "ROSE → POSE: change letter 1, R to P.",
+        "POSE → POST: change letter 4, E to T."
+      ],
+      "hint": "Begin by changing letter 1 of HIDE, the H. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 62,
+      "setting": "Halfway Halt"
+    },
+    {
+      "band": "Hard",
+      "start": "coat",
+      "end": "pull",
+      "bank": [
+        "boat",
+        "coal",
+        "cook",
+        "cool",
+        "cost",
+        "doll",
+        "goat",
+        "pole",
+        "poll",
+        "pool",
+        "tool"
+      ],
+      "path": [
+        "coat",
+        "coal",
+        "cool",
+        "pool",
+        "poll",
+        "pull"
+      ],
+      "shortest": 5,
+      "branching": 8,
+      "steps": [
+        "COAT → COAL: change letter 4, T to L.",
+        "COAL → COOL: change letter 3, A to O.",
+        "COOL → POOL: change letter 1, C to P.",
+        "POOL → POLL: change letter 3, O to L.",
+        "POLL → PULL: change letter 2, O to U."
+      ],
+      "hint": "Begin by changing letter 4 of COAT, the T. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 63,
+      "setting": "the station café"
+    },
+    {
+      "band": "Hard",
+      "start": "time",
+      "end": "wood",
+      "bank": [
+        "core",
+        "food",
+        "good",
+        "hood",
+        "mood",
+        "tire",
+        "wire",
+        "woke",
+        "word",
+        "wore",
+        "work"
+      ],
+      "path": [
+        "time",
+        "tire",
+        "wire",
+        "wore",
+        "word",
+        "wood"
+      ],
+      "shortest": 5,
+      "branching": 8,
+      "steps": [
+        "TIME → TIRE: change letter 3, M to R.",
+        "TIRE → WIRE: change letter 1, T to W.",
+        "WIRE → WORE: change letter 2, I to O.",
+        "WORE → WORD: change letter 4, E to D.",
+        "WORD → WOOD: change letter 3, R to O."
+      ],
+      "hint": "Begin by changing letter 3 of TIME, the M. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 64,
+      "setting": "the waiting room"
+    },
+    {
+      "band": "Hard",
+      "start": "luck",
+      "end": "wood",
+      "bank": [
+        "cook",
+        "food",
+        "good",
+        "hold",
+        "hood",
+        "hook",
+        "lock",
+        "look",
+        "loop",
+        "rock",
+        "took"
+      ],
+      "path": [
+        "luck",
+        "lock",
+        "look",
+        "hook",
+        "hood",
+        "wood"
+      ],
+      "shortest": 5,
+      "branching": 11,
+      "steps": [
+        "LUCK → LOCK: change letter 2, U to O.",
+        "LOCK → LOOK: change letter 3, C to O.",
+        "LOOK → HOOK: change letter 1, L to H.",
+        "HOOK → HOOD: change letter 4, K to D.",
+        "HOOD → WOOD: change letter 1, H to W."
+      ],
+      "hint": "Begin by changing letter 2 of LUCK, the U. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 65,
+      "setting": "the parcel office"
+    },
+    {
+      "band": "Hard",
+      "start": "hand",
+      "end": "lift",
+      "bank": [
+        "band",
+        "lake",
+        "land",
+        "lane",
+        "late",
+        "life",
+        "like",
+        "line",
+        "link",
+        "list",
+        "nine"
+      ],
+      "path": [
+        "hand",
+        "land",
+        "lane",
+        "line",
+        "life",
+        "lift"
+      ],
+      "shortest": 5,
+      "branching": 9,
+      "steps": [
+        "HAND → LAND: change letter 1, H to L.",
+        "LAND → LANE: change letter 4, D to E.",
+        "LANE → LINE: change letter 2, A to I.",
+        "LINE → LIFE: change letter 3, N to F.",
+        "LIFE → LIFT: change letter 4, E to T."
+      ],
+      "hint": "Begin by changing letter 1 of HAND, the H. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 66,
+      "setting": "the booking office"
+    },
+    {
+      "band": "Hard",
+      "start": "walk",
+      "end": "five",
+      "bank": [
+        "ball",
+        "dive",
+        "fall",
+        "file",
+        "fill",
+        "film",
+        "full",
+        "hill",
+        "mill",
+        "tall",
+        "wall"
+      ],
+      "path": [
+        "walk",
+        "wall",
+        "fall",
+        "fill",
+        "file",
+        "five"
+      ],
+      "shortest": 5,
+      "branching": 11,
+      "steps": [
+        "WALK → WALL: change letter 4, K to L.",
+        "WALL → FALL: change letter 1, W to F.",
+        "FALL → FILL: change letter 2, A to I.",
+        "FILL → FILE: change letter 4, L to E.",
+        "FILE → FIVE: change letter 3, L to V."
+      ],
+      "hint": "Begin by changing letter 4 of WALK, the K. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 67,
+      "setting": "the dining car"
+    },
+    {
+      "band": "Hard",
+      "start": "snow",
+      "end": "stem",
+      "bank": [
+        "item",
+        "know",
+        "seed",
+        "seem",
+        "ship",
+        "shoe",
+        "shop",
+        "show",
+        "slow",
+        "step",
+        "stop"
+      ],
+      "path": [
+        "snow",
+        "show",
+        "shop",
+        "stop",
+        "step",
+        "stem"
+      ],
+      "shortest": 5,
+      "branching": 8,
+      "steps": [
+        "SNOW → SHOW: change letter 2, N to H.",
+        "SHOW → SHOP: change letter 4, W to P.",
+        "SHOP → STOP: change letter 2, H to T.",
+        "STOP → STEP: change letter 3, O to E.",
+        "STEP → STEM: change letter 4, P to M."
+      ],
+      "hint": "Begin by changing letter 2 of SNOW, the N. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 68,
+      "setting": "the observation car"
+    },
+    {
+      "band": "Hard",
+      "start": "card",
+      "end": "page",
+      "bank": [
+        "cafe",
+        "cape",
+        "care",
+        "case",
+        "cave",
+        "gave",
+        "pale",
+        "save",
+        "wage",
+        "wake",
+        "wave"
+      ],
+      "path": [
+        "card",
+        "care",
+        "cave",
+        "wave",
+        "wage",
+        "page"
+      ],
+      "shortest": 5,
+      "branching": 13,
+      "steps": [
+        "CARD → CARE: change letter 4, D to E.",
+        "CARE → CAVE: change letter 3, R to V.",
+        "CAVE → WAVE: change letter 1, C to W.",
+        "WAVE → WAGE: change letter 3, V to G.",
+        "WAGE → PAGE: change letter 1, W to P."
+      ],
+      "hint": "Begin by changing letter 4 of CARD, the D. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 69,
+      "setting": "the ticket hall"
+    },
+    {
+      "band": "Hard",
+      "start": "mark",
+      "end": "poem",
+      "bank": [
+        "dark",
+        "fort",
+        "mask",
+        "pack",
+        "park",
+        "part",
+        "past",
+        "poet",
+        "port",
+        "post",
+        "sort"
+      ],
+      "path": [
+        "mark",
+        "park",
+        "part",
+        "port",
+        "poet",
+        "poem"
+      ],
+      "shortest": 5,
+      "branching": 9,
+      "steps": [
+        "MARK → PARK: change letter 1, M to P.",
+        "PARK → PART: change letter 4, K to T.",
+        "PART → PORT: change letter 2, A to O.",
+        "PORT → POET: change letter 3, R to E.",
+        "POET → POEM: change letter 4, T to M."
+      ],
+      "hint": "Begin by changing letter 1 of MARK, the M. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 70,
+      "setting": "the station library"
+    },
+    {
+      "band": "Hard",
+      "start": "safe",
+      "end": "data",
+      "bank": [
+        "cafe",
+        "cave",
+        "date",
+        "game",
+        "gate",
+        "gave",
+        "give",
+        "have",
+        "late",
+        "sale",
+        "save"
+      ],
+      "path": [
+        "safe",
+        "save",
+        "gave",
+        "gate",
+        "date",
+        "data"
+      ],
+      "shortest": 5,
+      "branching": 12,
+      "steps": [
+        "SAFE → SAVE: change letter 3, F to V.",
+        "SAVE → GAVE: change letter 1, S to G.",
+        "GAVE → GATE: change letter 3, V to T.",
+        "GATE → DATE: change letter 1, G to D.",
+        "DATE → DATA: change letter 4, E to A."
+      ],
+      "hint": "Begin by changing letter 3 of SAFE, the F. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 71,
+      "setting": "Frostwood Station"
+    },
+    {
+      "band": "Hard",
+      "start": "boot",
+      "end": "warm",
+      "bank": [
+        "bolt",
+        "book",
+        "farm",
+        "firm",
+        "food",
+        "foot",
+        "fork",
+        "form",
+        "fort",
+        "port",
+        "sort"
+      ],
+      "path": [
+        "boot",
+        "foot",
+        "fort",
+        "form",
+        "farm",
+        "warm"
+      ],
+      "shortest": 5,
+      "branching": 9,
+      "steps": [
+        "BOOT → FOOT: change letter 1, B to F.",
+        "FOOT → FORT: change letter 3, O to R.",
+        "FORT → FORM: change letter 4, T to M.",
+        "FORM → FARM: change letter 2, O to A.",
+        "FARM → WARM: change letter 1, F to W."
+      ],
+      "hint": "Begin by changing letter 1 of BOOT, the B. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 72,
+      "setting": "Halfway Halt"
+    },
+    {
+      "band": "Hard",
+      "start": "nest",
+      "end": "till",
+      "bank": [
+        "bell",
+        "belt",
+        "best",
+        "bolt",
+        "fill",
+        "mill",
+        "rest",
+        "tell",
+        "test",
+        "toll",
+        "well"
+      ],
+      "path": [
+        "nest",
+        "best",
+        "belt",
+        "bell",
+        "tell",
+        "till"
+      ],
+      "shortest": 5,
+      "branching": 11,
+      "steps": [
+        "NEST → BEST: change letter 1, N to B.",
+        "BEST → BELT: change letter 3, S to L.",
+        "BELT → BELL: change letter 4, T to L.",
+        "BELL → TELL: change letter 1, B to T.",
+        "TELL → TILL: change letter 2, E to I."
+      ],
+      "hint": "Begin by changing letter 1 of NEST, the N. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 73,
+      "setting": "the station café"
+    },
+    {
+      "band": "Hard",
+      "start": "tier",
+      "end": "tone",
+      "bank": [
+        "done",
+        "gone",
+        "none",
+        "tied",
+        "ties",
+        "tips",
+        "tons",
+        "tops",
+        "toys",
+        "tune",
+        "zone"
+      ],
+      "path": [
+        "tier",
+        "ties",
+        "tips",
+        "tops",
+        "tons",
+        "tone"
+      ],
+      "shortest": 5,
+      "branching": 9,
+      "steps": [
+        "TIER → TIES: change letter 4, R to S.",
+        "TIES → TIPS: change letter 3, E to P.",
+        "TIPS → TOPS: change letter 2, I to O.",
+        "TOPS → TONS: change letter 3, P to N.",
+        "TONS → TONE: change letter 4, S to E."
+      ],
+      "hint": "Begin by changing letter 4 of TIER, the R. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 74,
+      "setting": "the waiting room"
+    },
+    {
+      "band": "Hard",
+      "start": "sing",
+      "end": "pace",
+      "bank": [
+        "king",
+        "pack",
+        "page",
+        "pale",
+        "pick",
+        "pine",
+        "pink",
+        "ring",
+        "sink",
+        "song",
+        "wing"
+      ],
+      "path": [
+        "sing",
+        "sink",
+        "pink",
+        "pick",
+        "pack",
+        "pace"
+      ],
+      "shortest": 5,
+      "branching": 7,
+      "steps": [
+        "SING → SINK: change letter 4, G to K.",
+        "SINK → PINK: change letter 1, S to P.",
+        "PINK → PICK: change letter 3, N to C.",
+        "PICK → PACK: change letter 2, I to A.",
+        "PACK → PACE: change letter 4, K to E."
+      ],
+      "hint": "Begin by changing letter 4 of SING, the G. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 75,
+      "setting": "the parcel office"
+    },
+    {
+      "band": "Hard",
+      "start": "nest",
+      "end": "bond",
+      "bank": [
+        "band",
+        "bend",
+        "cent",
+        "next",
+        "rest",
+        "sent",
+        "tend",
+        "tent",
+        "test",
+        "text",
+        "went"
+      ],
+      "path": [
+        "nest",
+        "test",
+        "tent",
+        "tend",
+        "bend",
+        "bond"
+      ],
+      "shortest": 5,
+      "branching": 10,
+      "steps": [
+        "NEST → TEST: change letter 1, N to T.",
+        "TEST → TENT: change letter 3, S to N.",
+        "TENT → TEND: change letter 4, T to D.",
+        "TEND → BEND: change letter 1, T to B.",
+        "BEND → BOND: change letter 2, E to O."
+      ],
+      "hint": "Begin by changing letter 1 of NEST, the N. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 76,
+      "setting": "the booking office"
+    },
+    {
+      "band": "Hard",
+      "start": "kind",
+      "end": "rice",
+      "bank": [
+        "file",
+        "find",
+        "king",
+        "mice",
+        "mild",
+        "mile",
+        "milk",
+        "mind",
+        "mini",
+        "nice",
+        "wind"
+      ],
+      "path": [
+        "kind",
+        "mind",
+        "mild",
+        "mile",
+        "mice",
+        "rice"
+      ],
+      "shortest": 5,
+      "branching": 11,
+      "steps": [
+        "KIND → MIND: change letter 1, K to M.",
+        "MIND → MILD: change letter 3, N to L.",
+        "MILD → MILE: change letter 4, D to E.",
+        "MILE → MICE: change letter 3, L to C.",
+        "MICE → RICE: change letter 1, M to R."
+      ],
+      "hint": "Begin by changing letter 1 of KIND, the K. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 77,
+      "setting": "the dining car"
+    },
+    {
+      "band": "Hard",
+      "start": "coat",
+      "end": "pays",
+      "bank": [
+        "bass",
+        "case",
+        "cast",
+        "cost",
+        "days",
+        "goat",
+        "host",
+        "part",
+        "pass",
+        "past",
+        "says"
+      ],
+      "path": [
+        "coat",
+        "cost",
+        "cast",
+        "past",
+        "pass",
+        "pays"
+      ],
+      "shortest": 5,
+      "branching": 7,
+      "steps": [
+        "COAT → COST: change letter 3, A to S.",
+        "COST → CAST: change letter 2, O to A.",
+        "CAST → PAST: change letter 1, C to P.",
+        "PAST → PASS: change letter 4, T to S.",
+        "PASS → PAYS: change letter 3, S to Y."
+      ],
+      "hint": "Begin by changing letter 3 of COAT, the A. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 78,
+      "setting": "the observation car"
+    },
+    {
+      "band": "Hard",
+      "start": "seed",
+      "end": "rail",
+      "bank": [
+        "hand",
+        "mail",
+        "rain",
+        "said",
+        "sail",
+        "sand",
+        "sang",
+        "seem",
+        "sees",
+        "send",
+        "sent"
+      ],
+      "path": [
+        "seed",
+        "send",
+        "sand",
+        "said",
+        "sail",
+        "rail"
+      ],
+      "shortest": 5,
+      "branching": 8,
+      "steps": [
+        "SEED → SEND: change letter 3, E to N.",
+        "SEND → SAND: change letter 2, E to A.",
+        "SAND → SAID: change letter 3, N to I.",
+        "SAID → SAIL: change letter 4, D to L.",
+        "SAIL → RAIL: change letter 1, S to R."
+      ],
+      "hint": "Begin by changing letter 3 of SEED, the E. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 79,
+      "setting": "the ticket hall"
+    },
+    {
+      "band": "Hard",
+      "start": "bits",
+      "end": "shed",
+      "bank": [
+        "fits",
+        "gets",
+        "jets",
+        "need",
+        "pets",
+        "seed",
+        "seek",
+        "seen",
+        "sees",
+        "sets",
+        "sits"
+      ],
+      "path": [
+        "bits",
+        "sits",
+        "sets",
+        "sees",
+        "seed",
+        "shed"
+      ],
+      "shortest": 5,
+      "branching": 10,
+      "steps": [
+        "BITS → SITS: change letter 1, B to S.",
+        "SITS → SETS: change letter 2, I to E.",
+        "SETS → SEES: change letter 3, T to E.",
+        "SEES → SEED: change letter 4, S to D.",
+        "SEED → SHED: change letter 2, E to H."
+      ],
+      "hint": "Begin by changing letter 1 of BITS, the B. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 80,
+      "setting": "the station library"
+    },
+    {
+      "band": "Hard",
+      "start": "more",
+      "end": "dish",
+      "bank": [
+        "hire",
+        "mere",
+        "move",
+        "rise",
+        "were",
+        "wire",
+        "wise",
+        "wish",
+        "with",
+        "wore",
+        "work"
+      ],
+      "path": [
+        "more",
+        "wore",
+        "wire",
+        "wise",
+        "wish",
+        "dish"
+      ],
+      "shortest": 5,
+      "branching": 8,
+      "steps": [
+        "MORE → WORE: change letter 1, M to W.",
+        "WORE → WIRE: change letter 2, O to I.",
+        "WIRE → WISE: change letter 3, R to S.",
+        "WISE → WISH: change letter 4, E to H.",
+        "WISH → DISH: change letter 1, W to D."
+      ],
+      "hint": "Begin by changing letter 1 of MORE, the M. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 81,
+      "setting": "Frostwood Station"
+    },
+    {
+      "band": "Hard",
+      "start": "path",
+      "end": "move",
+      "bank": [
+        "bath",
+        "code",
+        "gate",
+        "late",
+        "made",
+        "make",
+        "mate",
+        "math",
+        "mode",
+        "myth",
+        "rate"
+      ],
+      "path": [
+        "path",
+        "math",
+        "mate",
+        "made",
+        "mode",
+        "move"
+      ],
+      "shortest": 5,
+      "branching": 9,
+      "steps": [
+        "PATH → MATH: change letter 1, P to M.",
+        "MATH → MATE: change letter 4, H to E.",
+        "MATE → MADE: change letter 3, T to D.",
+        "MADE → MODE: change letter 2, A to O.",
+        "MODE → MOVE: change letter 3, D to V."
+      ],
+      "hint": "Begin by changing letter 1 of PATH, the P. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 82,
+      "setting": "Halfway Halt"
+    },
+    {
+      "band": "Hard",
+      "start": "them",
+      "end": "ship",
+      "bank": [
+        "chin",
+        "chip",
+        "coin",
+        "shop",
+        "than",
+        "then",
+        "they",
+        "thin",
+        "this",
+        "twin",
+        "when"
+      ],
+      "path": [
+        "them",
+        "then",
+        "thin",
+        "chin",
+        "chip",
+        "ship"
+      ],
+      "shortest": 5,
+      "branching": 9,
+      "steps": [
+        "THEM → THEN: change letter 4, M to N.",
+        "THEN → THIN: change letter 3, E to I.",
+        "THIN → CHIN: change letter 1, T to C.",
+        "CHIN → CHIP: change letter 4, N to P.",
+        "CHIP → SHIP: change letter 1, C to S."
+      ],
+      "hint": "Begin by changing letter 4 of THEM, the M. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 83,
+      "setting": "the station café"
+    },
+    {
+      "band": "Hard",
+      "start": "tons",
+      "end": "like",
+      "bank": [
+        "bike",
+        "gone",
+        "lane",
+        "line",
+        "link",
+        "live",
+        "nine",
+        "none",
+        "note",
+        "pine",
+        "tone"
+      ],
+      "path": [
+        "tons",
+        "tone",
+        "none",
+        "nine",
+        "line",
+        "like"
+      ],
+      "shortest": 5,
+      "branching": 10,
+      "steps": [
+        "TONS → TONE: change letter 4, S to E.",
+        "TONE → NONE: change letter 1, T to N.",
+        "NONE → NINE: change letter 2, O to I.",
+        "NINE → LINE: change letter 1, N to L.",
+        "LINE → LIKE: change letter 3, N to K."
+      ],
+      "hint": "Begin by changing letter 4 of TONS, the S. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 84,
+      "setting": "the waiting room"
+    },
+    {
+      "band": "Hard",
+      "start": "soon",
+      "end": "golf",
+      "bank": [
+        "fold",
+        "food",
+        "gold",
+        "good",
+        "gulf",
+        "hood",
+        "mood",
+        "moon",
+        "noon",
+        "wolf",
+        "wood"
+      ],
+      "path": [
+        "soon",
+        "moon",
+        "mood",
+        "good",
+        "gold",
+        "golf"
+      ],
+      "shortest": 5,
+      "branching": 11,
+      "steps": [
+        "SOON → MOON: change letter 1, S to M.",
+        "MOON → MOOD: change letter 4, N to D.",
+        "MOOD → GOOD: change letter 1, M to G.",
+        "GOOD → GOLD: change letter 3, O to L.",
+        "GOLD → GOLF: change letter 4, D to F."
+      ],
+      "hint": "Begin by changing letter 1 of SOON, the S. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 85,
+      "setting": "the parcel office"
+    },
+    {
+      "band": "Hard",
+      "start": "gets",
+      "end": "step",
+      "bank": [
+        "jets",
+        "lets",
+        "pets",
+        "seed",
+        "seek",
+        "seem",
+        "seen",
+        "sees",
+        "sets",
+        "sits",
+        "stem"
+      ],
+      "path": [
+        "gets",
+        "sets",
+        "sees",
+        "seem",
+        "stem",
+        "step"
+      ],
+      "shortest": 5,
+      "branching": 13,
+      "steps": [
+        "GETS → SETS: change letter 1, G to S.",
+        "SETS → SEES: change letter 3, T to E.",
+        "SEES → SEEM: change letter 4, S to M.",
+        "SEEM → STEM: change letter 2, E to T.",
+        "STEM → STEP: change letter 4, M to P."
+      ],
+      "hint": "Begin by changing letter 1 of GETS, the G. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 86,
+      "setting": "the booking office"
+    },
+    {
+      "band": "Hard",
+      "start": "duck",
+      "end": "boot",
+      "bank": [
+        "boat",
+        "book",
+        "cook",
+        "deck",
+        "foot",
+        "lock",
+        "look",
+        "loop",
+        "luck",
+        "rock",
+        "root"
+      ],
+      "path": [
+        "duck",
+        "luck",
+        "lock",
+        "look",
+        "book",
+        "boot"
+      ],
+      "shortest": 5,
+      "branching": 8,
+      "steps": [
+        "DUCK → LUCK: change letter 1, D to L.",
+        "LUCK → LOCK: change letter 2, U to O.",
+        "LOCK → LOOK: change letter 3, C to O.",
+        "LOOK → BOOK: change letter 1, L to B.",
+        "BOOK → BOOT: change letter 4, K to T."
+      ],
+      "hint": "Begin by changing letter 1 of DUCK, the D. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 87,
+      "setting": "the dining car"
+    },
+    {
+      "band": "Hard",
+      "start": "hide",
+      "end": "lets",
+      "bank": [
+        "fits",
+        "gets",
+        "legs",
+        "lens",
+        "lots",
+        "sets",
+        "side",
+        "site",
+        "sits",
+        "size",
+        "wide"
+      ],
+      "path": [
+        "hide",
+        "side",
+        "site",
+        "sits",
+        "sets",
+        "lets"
+      ],
+      "shortest": 5,
+      "branching": 10,
+      "steps": [
+        "HIDE → SIDE: change letter 1, H to S.",
+        "SIDE → SITE: change letter 3, D to T.",
+        "SITE → SITS: change letter 4, E to S.",
+        "SITS → SETS: change letter 2, I to E.",
+        "SETS → LETS: change letter 1, S to L."
+      ],
+      "hint": "Begin by changing letter 1 of HIDE, the H. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 88,
+      "setting": "the observation car"
+    },
+    {
+      "band": "Hard",
+      "start": "bear",
+      "end": "keen",
+      "bank": [
+        "beam",
+        "deal",
+        "dear",
+        "deep",
+        "deer",
+        "gear",
+        "hear",
+        "keep",
+        "near",
+        "seen",
+        "wear"
+      ],
+      "path": [
+        "bear",
+        "dear",
+        "deer",
+        "deep",
+        "keep",
+        "keen"
+      ],
+      "shortest": 5,
+      "branching": 11,
+      "steps": [
+        "BEAR → DEAR: change letter 1, B to D.",
+        "DEAR → DEER: change letter 3, A to E.",
+        "DEER → DEEP: change letter 4, R to P.",
+        "DEEP → KEEP: change letter 1, D to K.",
+        "KEEP → KEEN: change letter 4, P to N."
+      ],
+      "hint": "Begin by changing letter 1 of BEAR, the B. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 89,
+      "setting": "the ticket hall"
+    },
+    {
+      "band": "Hard",
+      "start": "rays",
+      "end": "task",
+      "bank": [
+        "bass",
+        "days",
+        "mark",
+        "mask",
+        "mass",
+        "miss",
+        "pass",
+        "past",
+        "pays",
+        "says",
+        "ways"
+      ],
+      "path": [
+        "rays",
+        "pays",
+        "pass",
+        "mass",
+        "mask",
+        "task"
+      ],
+      "shortest": 5,
+      "branching": 11,
+      "steps": [
+        "RAYS → PAYS: change letter 1, R to P.",
+        "PAYS → PASS: change letter 3, Y to S.",
+        "PASS → MASS: change letter 1, P to M.",
+        "MASS → MASK: change letter 4, S to K.",
+        "MASK → TASK: change letter 1, M to T."
+      ],
+      "hint": "Begin by changing letter 1 of RAYS, the R. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 90,
+      "setting": "the station library"
+    },
+    {
+      "band": "Expert",
+      "start": "socks",
+      "end": "goats",
+      "bank": [
+        "boats",
+        "books",
+        "booth",
+        "boots",
+        "coats",
+        "costs",
+        "goals",
+        "locks",
+        "looks",
+        "rocks",
+        "rocky",
+        "rooms",
+        "roots",
+        "tooth"
+      ],
+      "path": [
+        "socks",
+        "locks",
+        "looks",
+        "books",
+        "boots",
+        "boats",
+        "goats"
+      ],
+      "shortest": 6,
+      "branching": 7,
+      "steps": [
+        "SOCKS → LOCKS: change letter 1, S to L.",
+        "LOCKS → LOOKS: change letter 3, C to O.",
+        "LOOKS → BOOKS: change letter 1, L to B.",
+        "BOOKS → BOOTS: change letter 4, K to T.",
+        "BOOTS → BOATS: change letter 3, O to A.",
+        "BOATS → GOATS: change letter 1, B to G."
+      ],
+      "hint": "Begin by changing letter 1 of SOCKS, the S. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 91,
+      "setting": "Summit Ridge hut"
+    },
+    {
+      "band": "Expert",
+      "start": "bells",
+      "end": "firms",
+      "bank": [
+        "balls",
+        "belts",
+        "calls",
+        "falls",
+        "farms",
+        "files",
+        "fills",
+        "films",
+        "fires",
+        "halls",
+        "hills",
+        "sells",
+        "tells"
+      ],
+      "path": [
+        "bells",
+        "balls",
+        "falls",
+        "fills",
+        "films",
+        "firms"
+      ],
+      "shortest": 5,
+      "branching": 12,
+      "steps": [
+        "BELLS → BALLS: change letter 2, E to A.",
+        "BALLS → FALLS: change letter 1, B to F.",
+        "FALLS → FILLS: change letter 2, A to I.",
+        "FILLS → FILMS: change letter 4, L to M.",
+        "FILMS → FIRMS: change letter 3, L to R."
+      ],
+      "hint": "Begin by changing letter 2 of BELLS, the E. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 92,
+      "setting": "the ranger's cabin"
+    },
+    {
+      "band": "Expert",
+      "start": "river",
+      "end": "rolls",
+      "bank": [
+        "dolls",
+        "holes",
+        "poles",
+        "polls",
+        "poses",
+        "rider",
+        "rides",
+        "risen",
+        "rises",
+        "roles",
+        "roses",
+        "rules",
+        "sides",
+        "wider"
+      ],
+      "path": [
+        "river",
+        "rider",
+        "rides",
+        "rises",
+        "roses",
+        "roles",
+        "rolls"
+      ],
+      "shortest": 6,
+      "branching": 9,
+      "steps": [
+        "RIVER → RIDER: change letter 3, V to D.",
+        "RIDER → RIDES: change letter 5, R to S.",
+        "RIDES → RISES: change letter 3, D to S.",
+        "RISES → ROSES: change letter 2, I to O.",
+        "ROSES → ROLES: change letter 3, S to L.",
+        "ROLES → ROLLS: change letter 4, E to L."
+      ],
+      "hint": "Begin by changing letter 3 of RIVER, the V. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 93,
+      "setting": "the High Pass shelter"
+    },
+    {
+      "band": "Expert",
+      "start": "meals",
+      "end": "hills",
+      "bank": [
+        "balls",
+        "bells",
+        "belts",
+        "calls",
+        "deals",
+        "falls",
+        "fills",
+        "films",
+        "halls",
+        "means",
+        "seals",
+        "seats",
+        "sells",
+        "tells"
+      ],
+      "path": [
+        "meals",
+        "seals",
+        "sells",
+        "bells",
+        "balls",
+        "halls",
+        "hills"
+      ],
+      "shortest": 6,
+      "branching": 12,
+      "steps": [
+        "MEALS → SEALS: change letter 1, M to S.",
+        "SEALS → SELLS: change letter 3, A to L.",
+        "SELLS → BELLS: change letter 1, S to B.",
+        "BELLS → BALLS: change letter 2, E to A.",
+        "BALLS → HALLS: change letter 1, B to H.",
+        "HALLS → HILLS: change letter 2, A to I."
+      ],
+      "hint": "Begin by changing letter 1 of MEALS, the M. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 94,
+      "setting": "Pine Hollow camp"
+    },
+    {
+      "band": "Expert",
+      "start": "heard",
+      "end": "meals",
+      "bank": [
+        "beams",
+        "beans",
+        "beard",
+        "bears",
+        "board",
+        "deals",
+        "heart",
+        "jeans",
+        "means",
+        "meant",
+        "seals",
+        "wears",
+        "years"
+      ],
+      "path": [
+        "heard",
+        "beard",
+        "bears",
+        "beans",
+        "means",
+        "meals"
+      ],
+      "shortest": 5,
+      "branching": 11,
+      "steps": [
+        "HEARD → BEARD: change letter 1, H to B.",
+        "BEARD → BEARS: change letter 5, D to S.",
+        "BEARS → BEANS: change letter 4, R to N.",
+        "BEANS → MEANS: change letter 1, B to M.",
+        "MEANS → MEALS: change letter 4, N to L."
+      ],
+      "hint": "Begin by changing letter 1 of HEARD, the H. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 95,
+      "setting": "the observatory"
+    },
+    {
+      "band": "Expert",
+      "start": "homes",
+      "end": "parts",
+      "bank": [
+        "comes",
+        "costs",
+        "holes",
+        "hopes",
+        "hosts",
+        "party",
+        "poets",
+        "poles",
+        "ports",
+        "posed",
+        "poses",
+        "posts",
+        "roles",
+        "roses"
+      ],
+      "path": [
+        "homes",
+        "holes",
+        "poles",
+        "poses",
+        "posts",
+        "ports",
+        "parts"
+      ],
+      "shortest": 6,
+      "branching": 12,
+      "steps": [
+        "HOMES → HOLES: change letter 3, M to L.",
+        "HOLES → POLES: change letter 1, H to P.",
+        "POLES → POSES: change letter 3, L to S.",
+        "POSES → POSTS: change letter 4, E to T.",
+        "POSTS → PORTS: change letter 3, S to R.",
+        "PORTS → PARTS: change letter 2, O to A."
+      ],
+      "hint": "Begin by changing letter 3 of HOMES, the M. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 96,
+      "setting": "the trail cabin"
+    },
+    {
+      "band": "Expert",
+      "start": "stuck",
+      "end": "cheek",
+      "bank": [
+        "check",
+        "cheer",
+        "chick",
+        "click",
+        "clock",
+        "creek",
+        "slack",
+        "slice",
+        "slick",
+        "snack",
+        "stack",
+        "stick",
+        "stock",
+        "thick"
+      ],
+      "path": [
+        "stuck",
+        "stick",
+        "slick",
+        "click",
+        "chick",
+        "check",
+        "cheek"
+      ],
+      "shortest": 6,
+      "branching": 10,
+      "steps": [
+        "STUCK → STICK: change letter 3, U to I.",
+        "STICK → SLICK: change letter 2, T to L.",
+        "SLICK → CLICK: change letter 1, S to C.",
+        "CLICK → CHICK: change letter 2, L to H.",
+        "CHICK → CHECK: change letter 3, I to E.",
+        "CHECK → CHEEK: change letter 4, C to E."
+      ],
+      "hint": "Begin by changing letter 3 of STUCK, the U. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 97,
+      "setting": "the mountain tea hut"
+    },
+    {
+      "band": "Expert",
+      "start": "nodes",
+      "end": "holds",
+      "bank": [
+        "codes",
+        "comes",
+        "holes",
+        "homes",
+        "hopes",
+        "modes",
+        "moves",
+        "notes",
+        "poles",
+        "polls",
+        "poses",
+        "roles",
+        "rolls"
+      ],
+      "path": [
+        "nodes",
+        "codes",
+        "comes",
+        "homes",
+        "holes",
+        "holds"
+      ],
+      "shortest": 5,
+      "branching": 7,
+      "steps": [
+        "NODES → CODES: change letter 1, N to C.",
+        "CODES → COMES: change letter 3, D to M.",
+        "COMES → HOMES: change letter 1, C to H.",
+        "HOMES → HOLES: change letter 3, M to L.",
+        "HOLES → HOLDS: change letter 4, E to D."
+      ],
+      "hint": "Begin by changing letter 1 of NODES, the N. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 98,
+      "setting": "the sledge shed"
+    },
+    {
+      "band": "Expert",
+      "start": "drops",
+      "end": "grown",
+      "bank": [
+        "blown",
+        "brown",
+        "clown",
+        "crops",
+        "cross",
+        "crown",
+        "glass",
+        "grams",
+        "grasp",
+        "grass",
+        "gross",
+        "grows",
+        "props"
+      ],
+      "path": [
+        "drops",
+        "crops",
+        "cross",
+        "gross",
+        "grows",
+        "grown"
+      ],
+      "shortest": 5,
+      "branching": 5,
+      "steps": [
+        "DROPS → CROPS: change letter 1, D to C.",
+        "CROPS → CROSS: change letter 4, P to S.",
+        "CROSS → GROSS: change letter 1, C to G.",
+        "GROSS → GROWS: change letter 4, S to W.",
+        "GROWS → GROWN: change letter 5, S to N."
+      ],
+      "hint": "Begin by changing letter 1 of DROPS, the D. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 99,
+      "setting": "the upper meadow hut"
+    },
+    {
+      "band": "Expert",
+      "start": "gives",
+      "end": "taken",
+      "bank": [
+        "bikes",
+        "cakes",
+        "given",
+        "lakes",
+        "lanes",
+        "likes",
+        "lines",
+        "lives",
+        "makes",
+        "takes",
+        "tales",
+        "tapes",
+        "token"
+      ],
+      "path": [
+        "gives",
+        "lives",
+        "likes",
+        "lakes",
+        "takes",
+        "taken"
+      ],
+      "shortest": 5,
+      "branching": 12,
+      "steps": [
+        "GIVES → LIVES: change letter 1, G to L.",
+        "LIVES → LIKES: change letter 3, V to K.",
+        "LIKES → LAKES: change letter 2, I to A.",
+        "LAKES → TAKES: change letter 1, L to T.",
+        "TAKES → TAKEN: change letter 5, S to N."
+      ],
+      "hint": "Begin by changing letter 1 of GIVES, the G. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 100,
+      "setting": "the snowshoe lodge"
+    },
+    {
+      "band": "Expert",
+      "start": "sleep",
+      "end": "chick",
+      "bank": [
+        "check",
+        "cheek",
+        "cheer",
+        "click",
+        "clock",
+        "creek",
+        "sheep",
+        "sheer",
+        "sheet",
+        "slick",
+        "steep",
+        "steer",
+        "sweep",
+        "thick"
+      ],
+      "path": [
+        "sleep",
+        "sheep",
+        "sheer",
+        "cheer",
+        "cheek",
+        "check",
+        "chick"
+      ],
+      "shortest": 6,
+      "branching": 10,
+      "steps": [
+        "SLEEP → SHEEP: change letter 2, L to H.",
+        "SHEEP → SHEER: change letter 5, P to R.",
+        "SHEER → CHEER: change letter 1, S to C.",
+        "CHEER → CHEEK: change letter 5, R to K.",
+        "CHEEK → CHECK: change letter 4, E to C.",
+        "CHECK → CHICK: change letter 3, E to I."
+      ],
+      "hint": "Begin by changing letter 2 of SLEEP, the L. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 101,
+      "setting": "Summit Ridge hut"
+    },
+    {
+      "band": "Expert",
+      "start": "boots",
+      "end": "parts",
+      "bank": [
+        "boats",
+        "books",
+        "booth",
+        "coats",
+        "costs",
+        "goats",
+        "hosts",
+        "party",
+        "poets",
+        "ports",
+        "poses",
+        "posts",
+        "roots",
+        "sorts"
+      ],
+      "path": [
+        "boots",
+        "boats",
+        "coats",
+        "costs",
+        "posts",
+        "ports",
+        "parts"
+      ],
+      "shortest": 6,
+      "branching": 12,
+      "steps": [
+        "BOOTS → BOATS: change letter 3, O to A.",
+        "BOATS → COATS: change letter 1, B to C.",
+        "COATS → COSTS: change letter 3, A to S.",
+        "COSTS → POSTS: change letter 1, C to P.",
+        "POSTS → PORTS: change letter 3, S to R.",
+        "PORTS → PARTS: change letter 2, O to A."
+      ],
+      "hint": "Begin by changing letter 3 of BOOTS, the O. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 102,
+      "setting": "the ranger's cabin"
+    },
+    {
+      "band": "Expert",
+      "start": "shops",
+      "end": "seeks",
+      "bank": [
+        "chips",
+        "feeds",
+        "items",
+        "seeds",
+        "seems",
+        "sends",
+        "ships",
+        "shoes",
+        "shown",
+        "shows",
+        "stems",
+        "steps",
+        "stops"
+      ],
+      "path": [
+        "shops",
+        "stops",
+        "steps",
+        "stems",
+        "seems",
+        "seeks"
+      ],
+      "shortest": 5,
+      "branching": 6,
+      "steps": [
+        "SHOPS → STOPS: change letter 2, H to T.",
+        "STOPS → STEPS: change letter 3, O to E.",
+        "STEPS → STEMS: change letter 4, P to M.",
+        "STEMS → SEEMS: change letter 2, T to E.",
+        "SEEMS → SEEKS: change letter 4, M to K."
+      ],
+      "hint": "Begin by changing letter 2 of SHOPS, the H. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 103,
+      "setting": "the High Pass shelter"
+    },
+    {
+      "band": "Expert",
+      "start": "spice",
+      "end": "shady",
+      "bank": [
+        "shade",
+        "shake",
+        "shape",
+        "share",
+        "shore",
+        "slice",
+        "slick",
+        "space",
+        "spare",
+        "spark",
+        "spicy",
+        "spike",
+        "stare"
+      ],
+      "path": [
+        "spice",
+        "space",
+        "spare",
+        "share",
+        "shade",
+        "shady"
+      ],
+      "shortest": 5,
+      "branching": 11,
+      "steps": [
+        "SPICE → SPACE: change letter 3, I to A.",
+        "SPACE → SPARE: change letter 4, C to R.",
+        "SPARE → SHARE: change letter 2, P to H.",
+        "SHARE → SHADE: change letter 4, R to D.",
+        "SHADE → SHADY: change letter 5, E to Y."
+      ],
+      "hint": "Begin by changing letter 3 of SPICE, the I. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 104,
+      "setting": "Pine Hollow camp"
+    },
+    {
+      "band": "Expert",
+      "start": "hands",
+      "end": "maker",
+      "bank": [
+        "baker",
+        "bands",
+        "cakes",
+        "handy",
+        "lakes",
+        "lands",
+        "lanes",
+        "likes",
+        "lines",
+        "makes",
+        "mates",
+        "sands",
+        "takes"
+      ],
+      "path": [
+        "hands",
+        "lands",
+        "lanes",
+        "lakes",
+        "makes",
+        "maker"
+      ],
+      "shortest": 5,
+      "branching": 13,
+      "steps": [
+        "HANDS → LANDS: change letter 1, H to L.",
+        "LANDS → LANES: change letter 4, D to E.",
+        "LANES → LAKES: change letter 3, N to K.",
+        "LAKES → MAKES: change letter 1, L to M.",
+        "MAKES → MAKER: change letter 5, S to R."
+      ],
+      "hint": "Begin by changing letter 1 of HANDS, the H. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 105,
+      "setting": "the observatory"
+    },
+    {
+      "band": "Expert",
+      "start": "lakes",
+      "end": "fixed",
+      "bank": [
+        "cakes",
+        "filed",
+        "files",
+        "fills",
+        "lanes",
+        "makes",
+        "mixed",
+        "taken",
+        "takes",
+        "tales",
+        "talks",
+        "tapes",
+        "tiles",
+        "times"
+      ],
+      "path": [
+        "lakes",
+        "takes",
+        "tales",
+        "tiles",
+        "files",
+        "filed",
+        "fixed"
+      ],
+      "shortest": 6,
+      "branching": 12,
+      "steps": [
+        "LAKES → TAKES: change letter 1, L to T.",
+        "TAKES → TALES: change letter 3, K to L.",
+        "TALES → TILES: change letter 2, A to I.",
+        "TILES → FILES: change letter 1, T to F.",
+        "FILES → FILED: change letter 5, S to D.",
+        "FILED → FIXED: change letter 3, L to X."
+      ],
+      "hint": "Begin by changing letter 1 of LAKES, the L. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 106,
+      "setting": "the trail cabin"
+    },
+    {
+      "band": "Expert",
+      "start": "films",
+      "end": "tasks",
+      "bank": [
+        "filed",
+        "files",
+        "fires",
+        "masks",
+        "sales",
+        "takes",
+        "tales",
+        "talks",
+        "tanks",
+        "tapes",
+        "tiles",
+        "times",
+        "walks"
+      ],
+      "path": [
+        "films",
+        "files",
+        "tiles",
+        "tales",
+        "talks",
+        "tasks"
+      ],
+      "shortest": 5,
+      "branching": 10,
+      "steps": [
+        "FILMS → FILES: change letter 4, M to E.",
+        "FILES → TILES: change letter 1, F to T.",
+        "TILES → TALES: change letter 2, I to A.",
+        "TALES → TALKS: change letter 4, E to K.",
+        "TALKS → TASKS: change letter 3, L to S."
+      ],
+      "hint": "Begin by changing letter 4 of FILMS, the M. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 107,
+      "setting": "the mountain tea hut"
+    },
+    {
+      "band": "Expert",
+      "start": "stars",
+      "end": "peace",
+      "bank": [
+        "peach",
+        "place",
+        "plane",
+        "plate",
+        "share",
+        "skate",
+        "slate",
+        "spare",
+        "stage",
+        "stare",
+        "start",
+        "state",
+        "stays",
+        "store"
+      ],
+      "path": [
+        "stars",
+        "stare",
+        "state",
+        "slate",
+        "plate",
+        "place",
+        "peace"
+      ],
+      "shortest": 6,
+      "branching": 13,
+      "steps": [
+        "STARS → STARE: change letter 5, S to E.",
+        "STARE → STATE: change letter 4, R to T.",
+        "STATE → SLATE: change letter 2, T to L.",
+        "SLATE → PLATE: change letter 1, S to P.",
+        "PLATE → PLACE: change letter 4, T to C.",
+        "PLACE → PEACE: change letter 2, L to E."
+      ],
+      "hint": "Begin by changing letter 5 of STARS, the S. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 108,
+      "setting": "the sledge shed"
+    },
+    {
+      "band": "Expert",
+      "start": "rings",
+      "end": "lives",
+      "bank": [
+        "gives",
+        "kings",
+        "likes",
+        "lined",
+        "liner",
+        "lines",
+        "links",
+        "lived",
+        "minds",
+        "mines",
+        "minus",
+        "sings",
+        "winds",
+        "wings"
+      ],
+      "path": [
+        "rings",
+        "wings",
+        "winds",
+        "minds",
+        "mines",
+        "lines",
+        "lives"
+      ],
+      "shortest": 6,
+      "branching": 13,
+      "steps": [
+        "RINGS → WINGS: change letter 1, R to W.",
+        "WINGS → WINDS: change letter 4, G to D.",
+        "WINDS → MINDS: change letter 1, W to M.",
+        "MINDS → MINES: change letter 4, D to E.",
+        "MINES → LINES: change letter 1, M to L.",
+        "LINES → LIVES: change letter 3, N to V."
+      ],
+      "hint": "Begin by changing letter 1 of RINGS, the R. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 109,
+      "setting": "the upper meadow hut"
+    },
+    {
+      "band": "Expert",
+      "start": "spice",
+      "end": "thick",
+      "bank": [
+        "check",
+        "chick",
+        "click",
+        "clock",
+        "slice",
+        "slick",
+        "slide",
+        "space",
+        "spicy",
+        "spike",
+        "stick",
+        "think",
+        "trick"
+      ],
+      "path": [
+        "spice",
+        "slice",
+        "slick",
+        "click",
+        "chick",
+        "thick"
+      ],
+      "shortest": 5,
+      "branching": 9,
+      "steps": [
+        "SPICE → SLICE: change letter 2, P to L.",
+        "SLICE → SLICK: change letter 5, E to K.",
+        "SLICK → CLICK: change letter 1, S to C.",
+        "CLICK → CHICK: change letter 2, L to H.",
+        "CHICK → THICK: change letter 1, C to T."
+      ],
+      "hint": "Begin by changing letter 2 of SPICE, the P. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 110,
+      "setting": "the snowshoe lodge"
+    },
+    {
+      "band": "Expert",
+      "start": "deeds",
+      "end": "lakes",
+      "bank": [
+        "bands",
+        "feeds",
+        "hands",
+        "lands",
+        "lanes",
+        "likes",
+        "makes",
+        "needs",
+        "sands",
+        "seeds",
+        "seeks",
+        "seems",
+        "sends",
+        "tends"
+      ],
+      "path": [
+        "deeds",
+        "seeds",
+        "sends",
+        "sands",
+        "lands",
+        "lanes",
+        "lakes"
+      ],
+      "shortest": 6,
+      "branching": 13,
+      "steps": [
+        "DEEDS → SEEDS: change letter 1, D to S.",
+        "SEEDS → SENDS: change letter 3, E to N.",
+        "SENDS → SANDS: change letter 2, E to A.",
+        "SANDS → LANDS: change letter 1, S to L.",
+        "LANDS → LANES: change letter 4, D to E.",
+        "LANES → LAKES: change letter 3, N to K."
+      ],
+      "hint": "Begin by changing letter 1 of DEEDS, the D. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 111,
+      "setting": "Summit Ridge hut"
+    },
+    {
+      "band": "Expert",
+      "start": "store",
+      "end": "spicy",
+      "bank": [
+        "share",
+        "shore",
+        "space",
+        "spare",
+        "spark",
+        "spice",
+        "stare",
+        "stars",
+        "start",
+        "stoke",
+        "storm",
+        "story",
+        "stove"
+      ],
+      "path": [
+        "store",
+        "stare",
+        "spare",
+        "space",
+        "spice",
+        "spicy"
+      ],
+      "shortest": 5,
+      "branching": 10,
+      "steps": [
+        "STORE → STARE: change letter 3, O to A.",
+        "STARE → SPARE: change letter 2, T to P.",
+        "SPARE → SPACE: change letter 4, R to C.",
+        "SPACE → SPICE: change letter 3, A to I.",
+        "SPICE → SPICY: change letter 5, E to Y."
+      ],
+      "hint": "Begin by changing letter 3 of STORE, the O. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 112,
+      "setting": "the ranger's cabin"
+    },
+    {
+      "band": "Expert",
+      "start": "heads",
+      "end": "meant",
+      "bank": [
+        "beams",
+        "beans",
+        "beard",
+        "bears",
+        "heard",
+        "hears",
+        "heart",
+        "jeans",
+        "leads",
+        "meals",
+        "means",
+        "reads",
+        "wears"
+      ],
+      "path": [
+        "heads",
+        "hears",
+        "bears",
+        "beans",
+        "means",
+        "meant"
+      ],
+      "shortest": 5,
+      "branching": 12,
+      "steps": [
+        "HEADS → HEARS: change letter 4, D to R.",
+        "HEARS → BEARS: change letter 1, H to B.",
+        "BEARS → BEANS: change letter 4, R to N.",
+        "BEANS → MEANS: change letter 1, B to M.",
+        "MEANS → MEANT: change letter 5, S to T."
+      ],
+      "hint": "Begin by changing letter 4 of HEADS, the D. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 113,
+      "setting": "the High Pass shelter"
+    },
+    {
+      "band": "Expert",
+      "start": "stone",
+      "end": "slice",
+      "bank": [
+        "slack",
+        "slick",
+        "slide",
+        "space",
+        "spare",
+        "spice",
+        "spicy",
+        "spike",
+        "spoke",
+        "stare",
+        "stoke",
+        "store",
+        "stove"
+      ],
+      "path": [
+        "stone",
+        "stoke",
+        "spoke",
+        "spike",
+        "spice",
+        "slice"
+      ],
+      "shortest": 5,
+      "branching": 8,
+      "steps": [
+        "STONE → STOKE: change letter 4, N to K.",
+        "STOKE → SPOKE: change letter 2, T to P.",
+        "SPOKE → SPIKE: change letter 3, O to I.",
+        "SPIKE → SPICE: change letter 4, K to C.",
+        "SPICE → SLICE: change letter 2, P to L."
+      ],
+      "hint": "Begin by changing letter 4 of STONE, the N. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 114,
+      "setting": "Pine Hollow camp"
+    },
+    {
+      "band": "Expert",
+      "start": "homes",
+      "end": "risen",
+      "bank": [
+        "comes",
+        "holds",
+        "holes",
+        "hopes",
+        "poles",
+        "poses",
+        "rides",
+        "rises",
+        "roles",
+        "rolls",
+        "roses",
+        "rules",
+        "sides"
+      ],
+      "path": [
+        "homes",
+        "holes",
+        "roles",
+        "roses",
+        "rises",
+        "risen"
+      ],
+      "shortest": 5,
+      "branching": 10,
+      "steps": [
+        "HOMES → HOLES: change letter 3, M to L.",
+        "HOLES → ROLES: change letter 1, H to R.",
+        "ROLES → ROSES: change letter 3, L to S.",
+        "ROSES → RISES: change letter 2, O to I.",
+        "RISES → RISEN: change letter 5, S to N."
+      ],
+      "hint": "Begin by changing letter 3 of HOMES, the M. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 115,
+      "setting": "the observatory"
+    },
+    {
+      "band": "Expert",
+      "start": "hills",
+      "end": "mixed",
+      "bank": [
+        "falls",
+        "filed",
+        "files",
+        "fills",
+        "films",
+        "fires",
+        "firms",
+        "fixed",
+        "halls",
+        "tales",
+        "tiles",
+        "tires",
+        "wires"
+      ],
+      "path": [
+        "hills",
+        "fills",
+        "files",
+        "filed",
+        "fixed",
+        "mixed"
+      ],
+      "shortest": 5,
+      "branching": 6,
+      "steps": [
+        "HILLS → FILLS: change letter 1, H to F.",
+        "FILLS → FILES: change letter 4, L to E.",
+        "FILES → FILED: change letter 5, S to D.",
+        "FILED → FIXED: change letter 3, L to X.",
+        "FIXED → MIXED: change letter 1, F to M."
+      ],
+      "hint": "Begin by changing letter 1 of HILLS, the H. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 116,
+      "setting": "the trail cabin"
+    },
+    {
+      "band": "Expert",
+      "start": "river",
+      "end": "aided",
+      "bank": [
+        "added",
+        "aimed",
+        "aired",
+        "rider",
+        "rides",
+        "rises",
+        "rover",
+        "sided",
+        "sides",
+        "sites",
+        "sized",
+        "sizes",
+        "wider"
+      ],
+      "path": [
+        "river",
+        "rider",
+        "rides",
+        "sides",
+        "sided",
+        "aided"
+      ],
+      "shortest": 5,
+      "branching": 9,
+      "steps": [
+        "RIVER → RIDER: change letter 3, V to D.",
+        "RIDER → RIDES: change letter 5, R to S.",
+        "RIDES → SIDES: change letter 1, R to S.",
+        "SIDES → SIDED: change letter 5, S to D.",
+        "SIDED → AIDED: change letter 1, S to A."
+      ],
+      "hint": "Begin by changing letter 3 of RIVER, the V. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 117,
+      "setting": "the mountain tea hut"
+    },
+    {
+      "band": "Expert",
+      "start": "needs",
+      "end": "handy",
+      "bank": [
+        "bands",
+        "candy",
+        "deeds",
+        "feeds",
+        "hands",
+        "hardy",
+        "lands",
+        "sands",
+        "seeds",
+        "seeks",
+        "seems",
+        "sends",
+        "tends"
+      ],
+      "path": [
+        "needs",
+        "seeds",
+        "sends",
+        "sands",
+        "hands",
+        "handy"
+      ],
+      "shortest": 5,
+      "branching": 13,
+      "steps": [
+        "NEEDS → SEEDS: change letter 1, N to S.",
+        "SEEDS → SENDS: change letter 3, E to N.",
+        "SENDS → SANDS: change letter 2, E to A.",
+        "SANDS → HANDS: change letter 1, S to H.",
+        "HANDS → HANDY: change letter 5, S to Y."
+      ],
+      "hint": "Begin by changing letter 1 of NEEDS, the N. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 118,
+      "setting": "the sledge shed"
+    },
+    {
+      "band": "Expert",
+      "start": "roads",
+      "end": "teams",
+      "bank": [
+        "beams",
+        "beans",
+        "bears",
+        "heads",
+        "heard",
+        "hears",
+        "heart",
+        "leads",
+        "loads",
+        "reads",
+        "ready",
+        "terms",
+        "wears",
+        "years"
+      ],
+      "path": [
+        "roads",
+        "reads",
+        "heads",
+        "hears",
+        "bears",
+        "beams",
+        "teams"
+      ],
+      "shortest": 6,
+      "branching": 13,
+      "steps": [
+        "ROADS → READS: change letter 2, O to E.",
+        "READS → HEADS: change letter 1, R to H.",
+        "HEADS → HEARS: change letter 4, D to R.",
+        "HEARS → BEARS: change letter 1, H to B.",
+        "BEARS → BEAMS: change letter 4, R to M.",
+        "BEAMS → TEAMS: change letter 1, B to T."
+      ],
+      "hint": "Begin by changing letter 2 of ROADS, the O. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 119,
+      "setting": "the upper meadow hut"
+    },
+    {
+      "band": "Expert",
+      "start": "clock",
+      "end": "trace",
+      "bank": [
+        "block",
+        "brace",
+        "brick",
+        "check",
+        "chick",
+        "click",
+        "slick",
+        "thick",
+        "think",
+        "track",
+        "tract",
+        "trade",
+        "trick",
+        "truck"
+      ],
+      "path": [
+        "clock",
+        "click",
+        "chick",
+        "thick",
+        "trick",
+        "track",
+        "trace"
+      ],
+      "shortest": 6,
+      "branching": 11,
+      "steps": [
+        "CLOCK → CLICK: change letter 3, O to I.",
+        "CLICK → CHICK: change letter 2, L to H.",
+        "CHICK → THICK: change letter 1, C to T.",
+        "THICK → TRICK: change letter 2, H to R.",
+        "TRICK → TRACK: change letter 3, I to A.",
+        "TRACK → TRACE: change letter 5, K to E."
+      ],
+      "hint": "Begin by changing letter 3 of CLOCK, the O. Only one shortest ladder exists, and its first change is in that position.",
+      "num": 120,
+      "setting": "the snowshoe lodge"
+    }
+  ]
+}

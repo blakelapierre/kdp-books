@@ -102,6 +102,7 @@ Current books:
 | 14 | *The Icicles of Frostwood*: 160 Futoshiki Logic Puzzles (Easy to Expert) | Futoshiki / More or Less (paperback) | Draft, print-ready paperback. Not yet published or submitted to KDP | 160 | $9.99 | $3.07 | [14-icicles-of-frostwood/README.md](series/frostwood/14-icicles-of-frostwood/README.md) |
 | 17 | *Frosted Windows of Frostwood*: 160 Hitori Logic Puzzles (Easy to Expert) | Hitori (paperback) | Draft, print-ready paperback. Not yet published or submitted to KDP | 160 | $9.99 | $3.07 | [17-frosted-windows-of-frostwood/README.md](series/frostwood/17-frosted-windows-of-frostwood/README.md) |
 | 18 | *The Scales of Frostwood*: 120 Balance Scale Logic Puzzles (Kindle) | Balance scale / weighing logic (no grids) | Draft, ebook-ready. Not yet published or submitted to KDP | — (ebook) | $3.99 | $2.65† | [18-the-scales-of-frostwood/README.md](series/frostwood/18-the-scales-of-frostwood/README.md) |
+| 21 | *The Word Ladders of Frostwood*: 120 Cozy Word Ladder Puzzles (Kindle) | Word ladders / one-letter-change word chains (Kindle ebook; no grids) | Draft, ebook-ready. Not yet published or submitted to KDP | — (ebook) | $3.99 | $2.64† | [21-the-word-ladders-of-frostwood/README.md](series/frostwood/21-the-word-ladders-of-frostwood/README.md) |
 
 ### Standalone ([standalone/](standalone/))
 
