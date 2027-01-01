@@ -1373,3 +1373,26 @@ Followers **2** (no change), lifetime likes **45** (no change).
 TikTok Studio, last 7 days (Dec 21–27): video views **783** (+76 vs the Dec 24 check's 707; Studio shows +759, +3,162.5% vs the prior 7 days), profile views **1**, likes **4** (+1 vs 3), comments none shown, shares 0, net followers 0, est. rewards $0.00. Traffic: **For You 93.5%**, Search 6.3%, Personal profile 0.3%. Top search queries: "24lik backdoor key" 8.7%, "Myster paperread paragraph who did what" 8.7%, "codeword puzzle book" 8.7%, "blue drums mystery solved" 4.3%, "luana and bruno detective game answers" 4.3%.
 Newest posts (Studio): 92 total, 0 drafts. Newest 15, including the three reposts, are "Everyone"; none stuck in review, Only me, or flagged. Overheard at Our House is public but still at 0 views. No new viewer comments since Dec 24 (only our own pinned Advent Clock comment).
 Part 2 / Part 1: top hat 50/46 (109%), C30 80/106 = 75%, C28 118/166 = 71%, C27 100/209 = 48%. Unchanged from Dec 24. Cocoa tin: older Part 1 82, reposted Part 2 answer 35.
+
+## 2026-12-31, ~6:30 PM PT (YouTube Studio analytics + Data API; TikTok Studio analytics + public counts)
+
+Compared with the Dec 28 check. Pulls in `/workspace/tidewhistle-stats/2026-12-31/`. Since Dec 28 the spaced reposts were already finished. New since then: the first of the 38 new promo Shorts, bridges-pond-p1, posted Dec 31 ~4:53 PM PT on YouTube (`JxBItTuu-QU`) and TikTok (`7725636274593287437`).
+
+### YouTube
+Channel Shorts list: **3185** views (**+7** vs 3178; public Data API uploads batch) on 112 posts. The new Bridges pond Part 1 is **0** in that batch, **3** on a direct Data API lookup, and **5** in YouTube Studio's Shorts list (so Studio would put the Shorts total near 3190).
+Movers among kept Shorts: Porch Swing Crosswords 24 (**+2** vs 22), Case 21 Spanish Coin answer 11 (**+2** vs 9), Fences of Frostwood 9 (**+2** vs 7), cocoa tin Part 2 67 (**+1** vs 66). Unchanged recent promos: Overheard at Our House 14, Stars over Frostwood 10, Tents in Frostwood 6, cocoa tin Part 1 repost 0, Thimble Hill Word Search 16, Window Seat Codewords 21, Advent Door 1 P1 repost 2, Advent Door 1 P2 282.
+Wide videos (Videos tab): **8062** (no change vs 8062) on 134. Tidewhistle wide case videos **60** across 27 (no change).
+Subscribers **30** (no change; channel lifetime views 14,713, +8 vs 14,705).
+YouTube Studio (data through Dec 30; Dec 31 not counted yet), last 7 days (Dec 24–30): **61** views (−40 vs Dec 21–27's 101), 0.1 watch hours, 0 subscribers, 277 thumbnail impressions, 1.1% CTR. Traffic (7d): Shorts feed 77.1%, YouTube search 14.8%, Browse features 3.3%, Direct or unknown 1.6%, Other YouTube features 1.6%, External 1.6%. Last 28 days (Dec 3–30): **224** views, 0.4 watch hours, 0 subscribers, 1,172 impressions, 0.8% CTR.
+Shorts: last 7 days **58** views (22 engaged views, 0 likes, 0 subs), average view duration **0:13**. Last 28 days **218** views (65 engaged views). Stayed to watch **26.6%** / swiped away 73.4% (28-day; 25.8% on Dec 28). Shorts traffic (28d): Shorts feed 77.1%, YouTube search 15.6%, Browse features 2.3%, Other YouTube features 1.8%, Direct or unknown 1.4%.
+Newest 15 Shorts (Studio): all Public, no notices. The new Bridges pond Part 1 is Public. New viewer comments since Dec 28: none.
+YouTube Part 2 / Part 1 (Shorts): top hat 8/7 (114%), prize cake 61/82 = 74%, prize marrow 8/35 = 23%, train track 7/47 = 15%, cinnamon buns 73/34. Cocoa tin P2 67 vs reposted P1 0. Door 1 P2 282 vs reposted Door 1 P1 2. Otherwise unchanged from Dec 28. Bridges pond Part 2 is scheduled for Jan 1, so no carry-through yet.
+
+### TikTok (@shortmysterycases)
+Public total **5982** views (**+25** vs 5957) on 93 posts (1 new).
+New post: Bridges pond Part 1 (Dec 31, ~4:54 PM PT) **0**. Studio lists it as Everyone; it is not under review or Only me.
+Movers among kept posts: Fences of Frostwood 103 (**+5** vs 98), Case 14 answer 80 (**+5** vs 75), Case 25 answer 36 (**+3** vs 33), and +2 each on Advent Door 1 Short 38 and prize marrow Part 2 88. +1 each on cocoa tin Part 2 answer 36, Window Seat Codewords 99, Tents 97, Stars 24, Case 28 Part 1 167, Frostwood Express Part 2 96, Case 27 answer 101, Stories We Keep older post 43. Overheard at Our House repost still **0**. Tidewhistle book promo unchanged at 19. Backseat Detectives unchanged at 30.
+Followers **2** (no change), lifetime likes **45** (no change).
+TikTok Studio, last 7 days (Dec 24–30): video views **147** (−560, −79.2% vs the prior 7 days; the Dec 28 check's 7-day figure was 783), profile views **0**, likes **1**, comments none shown, shares 0, net followers 0, est. rewards $0.00. Traffic: **For You 74.6%**, Search 25.4%. Top search queries: "24lik backdoor key" 6.7%, "how to solve a whodunit mystery" 6.7%, "codeword puzzle book" 6.7%, "tudy who is the prize" 6.7%, "Olvo and star puzzle" 3.3%.
+Newest posts (Studio): 93 total, 0 drafts. Newest 15 are "Everyone". Filtering by Only me and Friends returned no results. No under-review status or flag on the newest 20. No new viewer comments since Dec 28 (only our own pinned comment from a month ago).
+Part 2 / Part 1: top hat 50/46 (109%), C30 80/106 = 75%, C28 118/167 = 71%, C27 101/209 = 48%. Cocoa tin: older Part 1 82, reposted Part 2 answer 36.
